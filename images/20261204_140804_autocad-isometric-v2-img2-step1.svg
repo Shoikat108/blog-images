@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f1f5f9"/>
+  <rect x="40" y="32" width="1120" height="610" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="40" y="32" width="8" height="610" fill="#1d4ed8"/>
+
+  <text x="72" y="76" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" letter-spacing="1.2">STEP 1: ISOMETRIC GRID &amp; ISOPLANE SWITCHING</text>
+  <text x="72" y="112" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">ISODRAFT Setup + F5 Plane Cycle + F8 Ortho Lock</text>
+  <line x1="72" y1="130" x2="1128" y2="130" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  
+  <rect x="72" y="152" width="230" height="76" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="90" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">1. UNITS</text>
+  <text x="90" y="206" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">Decimal 0.00 mm</text>
+
+  <line x1="302" y1="190" x2="338" y2="190" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="338,184 352,190 338,196" fill="#dc2626"/>
+
+  <rect x="352" y="152" width="230" height="76" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="370" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">2. ISODRAFT</text>
+  <text x="370" y="206" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">SNAPSTYL = 1 (On)</text>
+
+  <line x1="582" y1="190" x2="618" y2="190" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="618,184 632,190 618,196" fill="#dc2626"/>
+
+  <rect x="632" y="152" width="230" height="76" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="650" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">3. PRESS F5</text>
+  <text x="650" y="206" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">Left / Top / Right</text>
+
+  <line x1="862" y1="190" x2="898" y2="190" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="898,184 912,190 898,196" fill="#dc2626"/>
+
+  <rect x="912" y="152" width="216" height="76" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="930" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">4. PRESS F8</text>
+  <text x="930" y="206" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">Ortho ON (30/90/150)</text>
+
+  
+  
+  <rect x="72" y="256" width="332" height="314" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="92" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">ISOPLANE LEFT (F5)</text>
+  <text x="92" y="308" font-family="Arial, sans-serif" font-size="13" fill="#475569">Axes: 90 deg Vertical &amp; 150 deg Left</text>
+  <polygon points="238,342 328,394 238,446 148,394" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <polygon points="148,394 238,446 238,536 148,484" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="238,446 328,394 328,484 238,536" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="238" y1="446" x2="238" y2="334" stroke="#dc2626" stroke-width="2"/>
+  <line x1="238" y1="446" x2="128" y2="382" stroke="#dc2626" stroke-width="2"/>
+  <text x="92" y="554" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626">Cursor Crosshairs: 90 &amp; 150 deg</text>
+
+  
+  <rect x="434" y="256" width="332" height="314" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="454" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">ISOPLANE TOP (F5)</text>
+  <text x="454" y="308" font-family="Arial, sans-serif" font-size="13" fill="#475569">Axes: 30 deg Right &amp; 150 deg Left</text>
+  <polygon points="600,342 690,394 600,446 510,394" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="510,394 600,446 600,536 510,484" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <polygon points="600,446 690,394 690,484 600,536" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="600" y1="394" x2="705" y2="334" stroke="#dc2626" stroke-width="2"/>
+  <line x1="600" y1="394" x2="495" y2="334" stroke="#dc2626" stroke-width="2"/>
+  <text x="454" y="554" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626">Cursor Crosshairs: 30 &amp; 150 deg</text>
+
+  
+  <rect x="796" y="256" width="332" height="314" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="816" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">ISOPLANE RIGHT (F5)</text>
+  <text x="816" y="308" font-family="Arial, sans-serif" font-size="13" fill="#475569">Axes: 30 deg Right &amp; 90 deg Vertical</text>
+  <polygon points="962,342 1052,394 962,446 872,394" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <polygon points="872,394 962,446 962,536 872,484" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <polygon points="962,446 1052,394 1052,484 962,536" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <line x1="962" y1="446" x2="962" y2="334" stroke="#dc2626" stroke-width="2"/>
+  <line x1="962" y1="446" x2="1072" y2="382" stroke="#dc2626" stroke-width="2"/>
+  <text x="816" y="554" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626">Cursor Crosshairs: 30 &amp; 90 deg</text>
+
+  <line x1="72" y1="594" x2="1128" y2="594" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="72" y="622" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">M.Saikat Academy</text>
+  <text x="1128" y="622" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748b">Step 1: Verify Command Prompt Isoplane Readout</text>
+</svg>
