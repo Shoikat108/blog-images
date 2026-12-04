@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="smallGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.7" opacity="0.32" />
+    </pattern>
+    <pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#smallGrid)" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.16" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#majorGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1.2" />
+  <rect x="16" y="5" width="76" height="22" rx="4" fill="#0f294a" stroke="#38bdf8" stroke-width="1" />
+  <text x="54" y="20" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#38bdf8">OVERVIEW</text>
+  <text x="128" y="20" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">2D RATIOS</text>
+  <text x="218" y="20" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">CIRCLES</text>
+  <text x="296" y="20" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">3D SOLIDS</text>
+  <text x="386" y="20" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">10-SEC AUDIT</text>
+  <text x="1182" y="20" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748b">SMART STUDY | CAD-BLUEPRINT 16:9</text>
+
+  
+  <g transform="translate(1148, 76)">
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45" />
+    <text x="0" y="-31" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#facc15">N</text>
+    <text x="0" y="38" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">S</text>
+    <text x="34" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">E</text>
+    <text x="-34" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">W</text>
+    <rect x="-17" y="-17" width="34" height="34" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1.4" />
+    <text x="0" y="4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#e0f2fe">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 592)">
+    <line x1="0" y1="0" x2="0" y2="-36" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-40 -4,-33 4,-33" fill="#10b981" />
+    <text x="0" y="-44" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">Y</text>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="40,0 33,-4 33,4" fill="#ef4444" />
+    <text x="46" y="4" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#ef4444">X</text>
+    <line x1="0" y1="0" x2="22" y2="-22" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="3,2" />
+    <text x="29" y="-25" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">Z</text>
+    <circle cx="0" cy="0" r="3" fill="#f8fafc" />
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="30" font-weight="800" fill="#facc15" letter-spacing="0.8">GEOMETRY &amp; MENSURATION MATH SHORTCUTS</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="700">
+    <tspan fill="#38bdf8">4-STEP TECHNICAL EXAM ROADMAP  |  </tspan>
+    <tspan fill="#f8fafc">RAPID 2D RATIOS · CIRCLES · 3D SOLIDS · 10-SEC AUDIT</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">STEP 1: 2D TRIANGLE &amp; POLYGON RATIOS</text>
+  <line x1="98" y1="167" x2="556" y2="167" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(116, 186)">
+    <polygon points="0,112 118,112 0,24" fill="#13294b" stroke="#38bdf8" stroke-width="2" />
+    <rect x="0" y="98" width="14" height="14" fill="none" stroke="#10b981" stroke-width="1.5" />
+    <text x="-14" y="74" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">3k</text>
+    <text x="58" y="128" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">4k</text>
+    <text x="72" y="60" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38bdf8">5k</text>
+  </g>
+  
+  <g font-family="Consolas, monospace" font-size="13" fill="#e2e8f0">
+    <text x="272" y="198" fill="#38bdf8" font-weight="700">Triplets:</text>
+    <text x="352" y="198">3-4-5 | 5-12-13 | 8-15-17</text>
+    <text x="272" y="224" fill="#38bdf8" font-weight="700">30-60-90:</text>
+    <text x="352" y="224">1 : √3 : 2</text>
+    <text x="272" y="250" fill="#38bdf8" font-weight="700">45-45-90:</text>
+    <text x="352" y="250">1 : 1 : √2</text>
+    <text x="272" y="276" fill="#38bdf8" font-weight="700">Equilat.:</text>
+    <text x="352" y="276">Area = (√3/4)a² ≈ 0.433a²</text>
+    <text x="272" y="302" fill="#38bdf8" font-weight="700">Polygon :</text>
+    <text x="352" y="302">Sum = (n - 2) × 180°</text>
+  </g>
+  <rect x="147" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">SPOT SCALED TRIPLETS &amp; SPECIAL RATIOS</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">STEP 2: CIRCLE, SECTOR &amp; CHORD SHORTCUTS</text>
+  <line x1="622" y1="167" x2="1080" y2="167" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(696, 244)">
+    <circle cx="0" cy="0" r="54" fill="#13294b" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="0" cy="0" r="3" fill="#facc15" />
+    <line x1="0" y1="0" x2="-40" y2="36" stroke="#facc15" stroke-width="1.6" />
+    <line x1="0" y1="0" x2="40" y2="36" stroke="#facc15" stroke-width="1.6" />
+    <line x1="0" y1="-54" x2="-40" y2="36" stroke="#10b981" stroke-width="1.5" />
+    <line x1="0" y1="-54" x2="40" y2="36" stroke="#10b981" stroke-width="1.5" />
+    <text x="0" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">2θ</text>
+    <text x="0" y="-30" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#10b981">θ</text>
+  </g>
+  
+  <g font-family="Consolas, monospace" font-size="13" fill="#e2e8f0">
+    <text x="774" y="198" fill="#38bdf8" font-weight="700">Angles :</text>
+    <text x="846" y="198">Central = 2 × Inscribed</text>
+    <text x="774" y="224" fill="#38bdf8" font-weight="700">Tangent:</text>
+    <text x="846" y="224">Radius ⊥ Tangent (90°)</text>
+    <text x="774" y="250" fill="#38bdf8" font-weight="700">Chords :</text>
+    <text x="846" y="250">Power Rule: a × b = c × d</text>
+    <text x="774" y="276" fill="#38bdf8" font-weight="700">Arc L  :</text>
+    <text x="846" y="276">(θ / 360°) × 2πr</text>
+    <text x="774" y="302" fill="#38bdf8" font-weight="700">Sector :</text>
+    <text x="846" y="302">(θ / 360°) × πr² = ½Lr</text>
+  </g>
+  <rect x="671" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">USE ANGLE INVARIANTS &amp; CHORD POWER</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">STEP 3: 3D PRISM, CONE &amp; SPHERE VOLUMES</text>
+  <line x1="98" y1="413" x2="556" y2="413" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(108, 434)">
+    
+    <polygon points="30,10 6,84 54,84" fill="#13294b" stroke="#38bdf8" stroke-width="1.8" />
+    <ellipse cx="30" cy="84" rx="24" ry="7" fill="#0b132b" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="30" y="106" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">1</text>
+    
+    <circle cx="96" cy="48" r="34" fill="#13294b" stroke="#10b981" stroke-width="1.8" />
+    <ellipse cx="96" cy="48" rx="34" ry="10" fill="none" stroke="#10b981" stroke-width="1.2" stroke-dasharray="4,3" />
+    <text x="96" y="106" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">2</text>
+    
+    <rect x="142" y="14" width="48" height="70" fill="#13294b" stroke="#38bdf8" stroke-width="1.8" />
+    <ellipse cx="166" cy="14" rx="24" ry="7" fill="#1c2541" stroke="#38bdf8" stroke-width="1.5" />
+    <ellipse cx="166" cy="84" rx="24" ry="7" fill="#0b132b" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="166" y="106" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">3</text>
+  </g>
+  
+  <g font-family="Consolas, monospace" font-size="12.8" fill="#e2e8f0">
+    <text x="318" y="446" fill="#38bdf8" font-weight="700">Prism / Cyl:</text>
+    <text x="412" y="446">V = Base × h</text>
+    <text x="318" y="472" fill="#38bdf8" font-weight="700">Cone Ratio :</text>
+    <text x="412" y="472">1/3 of Cylinder</text>
+    <text x="318" y="498" fill="#38bdf8" font-weight="700">Sphere     :</text>
+    <text x="412" y="498">2/3 of Cylinder</text>
+    <text x="318" y="524" fill="#38bdf8" font-weight="700">Area Scale :</text>
+    <text x="412" y="524">k² (×2 → ×4)</text>
+    <text x="318" y="548" fill="#38bdf8" font-weight="700">Vol Scale  :</text>
+    <text x="412" y="548">k³ (×2 → ×8)</text>
+  </g>
+  <rect x="147" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">1:2:3 VOLUME RATIO &amp; k²/k³ SCALING</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">STEP 4: 10-SECOND UNIT &amp; SANITY AUDIT</text>
+  <line x1="622" y1="413" x2="1080" y2="413" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(626, 434)">
+    <rect x="0" y="0" width="134" height="58" rx="6" fill="#13294b" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="67" y="23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#facc15">1. UNIT CHECK</text>
+    <text x="67" y="44" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">m vs m² vs m³</text>
+
+    <line x1="134" y1="29" x2="156" y2="29" stroke="#10b981" stroke-width="2" />
+    <polygon points="159,29 152,25 152,33" fill="#10b981" />
+
+    <rect x="160" y="0" width="134" height="58" rx="6" fill="#13294b" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="227" y="23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#facc15">2. π CHOICE</text>
+    <text x="227" y="44" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">22/7 vs 3.1416</text>
+
+    <line x1="294" y1="29" x2="316" y2="29" stroke="#10b981" stroke-width="2" />
+    <polygon points="319,29 312,25 312,33" fill="#10b981" />
+
+    <rect x="320" y="0" width="134" height="58" rx="6" fill="#13294b" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="387" y="23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#facc15">3. BOUNDS</text>
+    <text x="387" y="44" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">Circle ≈ 78.5%</text>
+  </g>
+  <text x="851" y="520" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" fill="#e2e8f0">Trap Scan: Radius vs Diameter  |  CSA vs TSA  |  1 m³ = 10⁶ cm³</text>
+  <text x="851" y="544" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" fill="#10b981" font-weight="700">RESULT: FASTER SOLVING + ZERO SILLY CALCULATION LOSSES</text>
+  <rect x="671" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">VERIFY UNITS &amp; BOUNDS IN 10 SECONDS</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" opacity="0.55" />
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#38bdf8">COMMAND:</text>
+  <text x="92" y="637" font-family="Consolas, monospace" font-size="12.5" fill="#f8fafc">TRIPLET_SCALE  |  CHORD_POWER  |  RATIO_1_2_3  |  SCALE_K2_K3  |  UNIT_AUDIT_10S</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0" letter-spacing="0.6">M.Saikat Academy</text>
+</svg>
