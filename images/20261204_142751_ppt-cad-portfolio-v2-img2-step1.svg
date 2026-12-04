@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fafafa"/>
+  <rect x="36" y="28" width="1128" height="619" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="64" y="52" width="196" height="28" rx="14" fill="#eef2ff"/>
+  <text x="162" y="71" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#312e81" text-anchor="middle" letter-spacing="1.1">STEP 1: SLIDE MASTER</text>
+  <text x="64" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#312e81">16:9 Engineering Slide Master Anatomy (13.333 x 7.5 in)</text>
+  <text x="64" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#475569">Lock safe alignment guides once and reuse two master layouts across the entire deck</text>
+
+  
+  <rect x="64" y="176" width="676" height="390" rx="12" fill="#f8fafc" stroke="#312e81" stroke-width="2.5"/>
+  
+  <text x="402" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#312e81" text-anchor="middle">Width: 13.333 in (1920 px @ 16:9)</text>
+
+  
+  <line x1="108" y1="180" x2="108" y2="562" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <line x1="696" y1="180" x2="696" y2="562" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <line x1="68" y1="258" x2="736" y2="258" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <line x1="68" y1="528" x2="736" y2="528" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="6 4"/>
+  
+  <line x1="472" y1="258" x2="472" y2="528" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  
+  <rect x="70" y="370" width="34" height="24" rx="4" fill="#ffe4e6"/>
+  <text x="87" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#be123c" text-anchor="middle">0.65"</text>
+  <rect x="700" y="370" width="34" height="24" rx="4" fill="#ffe4e6"/>
+  <text x="717" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#be123c" text-anchor="middle">0.65"</text>
+
+  
+  <rect x="120" y="210" width="564" height="38" rx="6" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="136" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#312e81">Action Headline Zone (24pt to 28pt Bold)</text>
+
+  
+  <rect x="120" y="272" width="340" height="242" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="148" y="302" width="284" height="164" fill="none" stroke="#312e81" stroke-width="2"/>
+  <line x1="148" y1="384" x2="432" y2="384" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="290" y1="302" x2="290" y2="466" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="290" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">62% Golden-Ratio CAD Visual Zone</text>
+
+  
+  <rect x="484" y="272" width="200" height="114" rx="8" fill="#312e81"/>
+  <text x="584" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#fda4af" text-anchor="middle">18% Lighter</text>
+  <text x="584" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e0e7ff" text-anchor="middle">Metric Callout Box</text>
+  <rect x="484" y="400" width="200" height="114" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="502" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e1b4b">Key Takeaways (18pt+)</text>
+  <rect x="502" y="448" width="156" height="8" rx="3" fill="#94a3b8"/>
+  <rect x="502" y="468" width="132" height="8" rx="3" fill="#94a3b8"/>
+  <rect x="502" y="488" width="144" height="8" rx="3" fill="#94a3b8"/>
+
+  
+  <text x="120" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b">Project Title | Section 02</text>
+  <text x="684" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="end">Slide 04</text>
+
+  
+  <rect x="768" y="176" width="368" height="184" rx="12" fill="#1e1b4b"/>
+  <text x="792" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#fda4af" letter-spacing="1">MASTER LAYOUT A</text>
+  <text x="792" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Dark Navy Cover &amp; Divider</text>
+  <text x="792" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#c7d2fe">Use for title slide and major chapter breaks.</text>
+  <rect x="792" y="298" width="110" height="34" rx="6" fill="#f43f5e"/>
+  <text x="847" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">SECTION 01</text>
+
+  <rect x="768" y="382" width="368" height="184" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="792" y="416" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#f43f5e" letter-spacing="1">MASTER LAYOUT B</text>
+  <text x="792" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#312e81">High-Contrast Light Content</text>
+  <text x="792" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569">Pure white canvas for CAD plots and tables.</text>
+  <rect x="792" y="504" width="320" height="38" rx="6" fill="#eef2ff"/>
+  <text x="952" y="528" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#312e81" text-anchor="middle">Zero background tint behind line drawings</text>
+
+  <text x="64" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b">View &gt; Slide Master: Set guides once for pixel-steady slides</text>
+  <text x="1136" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#312e81" text-anchor="end">M.Saikat Academy</text>
+</svg>
