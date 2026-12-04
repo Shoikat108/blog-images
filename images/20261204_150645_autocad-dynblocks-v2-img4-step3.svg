@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f0f9ff"/>
+  <rect x="44" y="34" width="1112" height="588" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+  <text x="80" y="84" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#0f172a">Step 3 Comparison: Visibility States &amp; Geometric Constraints</text>
+  <text x="80" y="112" font-family="Arial,sans-serif" font-size="15" fill="#0369a1">Switch 3 architectural door types inside 1 dynamic block while locking hinges with parametric constraints</text>
+
+  
+  <rect x="76" y="142" width="1048" height="58" rx="10" fill="#0284c7"/>
+  <polygon points="114,162 140,162 127,182" fill="#ffffff"/>
+  <text x="158" y="177" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Visibility States Dropdown (BVHIDE / BVSHOW): 1 Block = 3 Configurations</text>
+
+  
+  <rect x="76" y="218" width="332" height="234" rx="12" fill="#f8fafc" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="96" y="236" width="142" height="28" rx="6" fill="#0284c7"/>
+  <text x="167" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Single Swing</text>
+  <rect x="148" y="392" width="14" height="26" fill="#0f172a"/>
+  <rect x="292" y="392" width="14" height="26" fill="#0f172a"/>
+  <rect x="162" y="290" width="10" height="102" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <path d="M 172 290 A 120 120 0 0 1 292 392" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="242" y="438" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#334155">Standard 900 mm Room Door</text>
+
+  
+  <rect x="434" y="218" width="332" height="234" rx="12" fill="#f8fafc" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="454" y="236" width="142" height="28" rx="6" fill="#0284c7"/>
+  <text x="525" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Double Leaf</text>
+  <rect x="488" y="392" width="14" height="26" fill="#0f172a"/>
+  <rect x="698" y="392" width="14" height="26" fill="#0f172a"/>
+  <rect x="502" y="302" width="10" height="90" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="688" y="302" width="10" height="90" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <path d="M 512 302 A 90 90 0 0 1 600 392" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M 688 302 A 90 90 0 0 0 600 392" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="600" y="438" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#334155">Main Entry / Hallway Pair</text>
+
+  
+  <rect x="792" y="218" width="332" height="234" rx="12" fill="#f8fafc" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="812" y="236" width="142" height="28" rx="6" fill="#0284c7"/>
+  <text x="883" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Sliding Door</text>
+  <rect x="840" y="352" width="14" height="30" fill="#0f172a"/>
+  <rect x="1062" y="352" width="14" height="30" fill="#0f172a"/>
+  <rect x="854" y="346" width="108" height="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="954" y="362" width="108" height="12" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+  <line x1="876" y1="322" x2="938" y2="322" stroke="#0284c7" stroke-width="2.5"/>
+  <polygon points="948,322 936,315 936,329" fill="#0284c7"/>
+  <text x="958" y="438" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#334155">Patio &amp; Compact Closet Track</text>
+
+  
+  <rect x="76" y="472" width="510" height="122" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+  <circle cx="122" cy="533" r="24" fill="#0284c7"/>
+  <circle cx="122" cy="533" r="8" fill="#ffffff"/>
+  <text x="166" y="514" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Coincident Constraint (GCCOINCIDENT)</text>
+  <text x="166" y="538" font-family="Arial,sans-serif" font-size="13" fill="#334155">Welds leaf hinge vertex to inner jamb corner.</text>
+  <text x="166" y="560" font-family="Arial,sans-serif" font-size="13" fill="#0369a1">Prevents gaps when Stretch actions resize openings.</text>
+
+  <rect x="614" y="472" width="510" height="122" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+  <circle cx="660" cy="533" r="24" fill="none" stroke="#0284c7" stroke-width="4"/>
+  <circle cx="660" cy="533" r="11" fill="#0284c7"/>
+  <text x="704" y="514" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Concentric Constraint (GCCONCENTRIC)</text>
+  <text x="704" y="538" font-family="Arial,sans-serif" font-size="13" fill="#334155">Locks swing arc center directly to hinge pivot.</text>
+  <text x="704" y="560" font-family="Arial,sans-serif" font-size="13" fill="#0369a1">Pair with Fix constraint at origin for zero drift.</text>
+
+  <text x="600" y="652" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0369a1">M.Saikat Academy</text>
+</svg>
