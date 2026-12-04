@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
+    <path d="M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/>
+  </g>
+  <rect x="28" y="28" width="1144" height="619" rx="10" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+  <rect x="56" y="52" width="170" height="32" rx="5" fill="#b91c1c"/>
+  <text x="141" y="73" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">STEP 1 WORKFLOW</text>
+  <text x="242" y="76" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#1e3a5f">Calibrate True Drawing Scale on Vector PDFs</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="56" y="114" width="246" height="190" rx="8" fill="#ffffff" stroke="#1e3a5f" stroke-width="2"/>
+    <circle cx="90" cy="148" r="16" fill="#1e3a5f"/>
+    <text x="90" y="154" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+    <text x="118" y="154" font-size="16" font-weight="700" fill="#1e3a5f">Pick Known Span</text>
+    <text x="74" y="188" font-size="14" fill="#334155">Use a 1:100 or 1:50 scale</text>
+    <text x="74" y="210" font-size="14" fill="#334155">bar, 900 mm single door,</text>
+    <text x="74" y="232" font-size="14" fill="#334155">or 6000 mm grid bay.</text>
+    <rect x="74" y="254" width="210" height="32" rx="5" fill="#eff6ff" stroke="#2563eb"/>
+    <text x="179" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">Avoid small text leaders</text>
+
+    <line x1="302" y1="209" x2="338" y2="209" stroke="#1e3a5f" stroke-width="3"/>
+    <polygon points="338,209 326,202 326,216" fill="#1e3a5f"/>
+
+    <rect x="338" y="114" width="246" height="190" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="372" cy="148" r="16" fill="#2563eb"/>
+    <text x="372" y="154" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+    <text x="400" y="154" font-size="16" font-weight="700" fill="#1e3a5f">Snap Vector Ends</text>
+    <text x="356" y="188" font-size="14" fill="#334155">Enable endpoint snapping</text>
+    <text x="356" y="210" font-size="14" fill="#334155">so clicks lock directly to</text>
+    <text x="356" y="232" font-size="14" fill="#334155">CAD vector intersections.</text>
+    <rect x="356" y="254" width="210" height="32" rx="5" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="461" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a5f">Zero pixel guessing</text>
+
+    <line x1="584" y1="209" x2="620" y2="209" stroke="#1e3a5f" stroke-width="3"/>
+    <polygon points="620,209 608,202 608,216" fill="#1e3a5f"/>
+
+    <rect x="620" y="114" width="246" height="190" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="654" cy="148" r="16" fill="#dc2626"/>
+    <text x="654" y="154" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+    <text x="682" y="154" font-size="16" font-weight="700" fill="#1e3a5f">Set Units &amp; Range</text>
+    <text x="638" y="188" font-size="14" fill="#334155">Enter exact length (e.g.,</text>
+    <text x="638" y="210" font-size="14" fill="#334155">900 mm) and assign 1 mm</text>
+    <text x="638" y="232" font-size="14" fill="#334155">precision per viewport.</text>
+    <rect x="638" y="254" width="210" height="32" rx="5" fill="#fef2f2" stroke="#dc2626"/>
+    <text x="743" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">Separate 1:20 details</text>
+
+    <line x1="866" y1="209" x2="902" y2="209" stroke="#1e3a5f" stroke-width="3"/>
+    <polygon points="902,209 890,202 890,216" fill="#1e3a5f"/>
+
+    <rect x="902" y="114" width="242" height="190" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+    <circle cx="936" cy="148" r="16" fill="#16a34a"/>
+    <text x="936" y="154" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+    <text x="964" y="154" font-size="16" font-weight="700" fill="#15803d">Verify &amp; Lock</text>
+    <text x="920" y="188" font-size="14" fill="#14532d">Run one check measure</text>
+    <text x="920" y="210" font-size="14" fill="#14532d">on an orthogonal grid bay</text>
+    <text x="920" y="232" font-size="14" fill="#14532d">before measuring areas.</text>
+    <rect x="920" y="254" width="206" height="32" rx="5" fill="#16a34a"/>
+    <text x="1023" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PASS: WITHIN 1%</text>
+  </g>
+
+  <rect x="56" y="332" width="1088" height="232" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="82" y="366" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#1e3a5f">LIVE CALIBRATION EXAMPLE: DOOR LEAF CHECK vs. GRAPHIC SCALE BAR</text>
+
+  <rect x="82" y="390" width="460" height="146" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <line x1="120" y1="440" x2="210" y2="440" stroke="#334155" stroke-width="6"/>
+  <line x1="300" y1="440" x2="400" y2="440" stroke="#334155" stroke-width="6"/>
+  <line x1="210" y1="440" x2="210" y2="395" stroke="#1e3a5f" stroke-width="3"/>
+  <path d="M210 395 A90 90 0 0 1 300 440" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="210" y1="468" x2="300" y2="468" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="210" cy="468" r="4" fill="#dc2626"/>
+  <circle cx="300" cy="468" r="4" fill="#dc2626"/>
+  <text x="255" y="492" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#b91c1c">900 mm Door Opening</text>
+  <text x="442" y="438" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" fill="#475569">Snap Points</text>
+  <text x="442" y="458" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#15803d">Matched 1:100</text>
+
+  <rect x="576" y="390" width="540" height="146" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="602" y="422" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#1e3a5f">SCALE BAR 1:100 (0 TO 5 METERS)</text>
+  <rect x="602" y="446" width="90" height="16" fill="#1e3a5f"/>
+  <rect x="692" y="446" width="90" height="16" fill="#ffffff" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="782" y="446" width="90" height="16" fill="#1e3a5f"/>
+  <rect x="872" y="446" width="90" height="16" fill="#ffffff" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="962" y="446" width="90" height="16" fill="#1e3a5f"/>
+  <text x="602" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">0m</text>
+  <text x="692" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">1m</text>
+  <text x="782" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">2m</text>
+  <text x="872" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">3m</text>
+  <text x="962" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">4m</text>
+  <text x="1052" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">5m</text>
+  <text x="602" y="518" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#15803d" font-weight="700">Tip: Calibrating on full 5000 mm bar cuts measurement drift by 5x.</text>
+
+  <line x1="56" y1="588" x2="1144" y2="588" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="56" y="622" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#1e3a5f">M.Saikat Academy</text>
+  <text x="1144" y="622" text-anchor="end" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" fill="#475569">Step 1: Scale Calibration Diagram</text>
+</svg>
