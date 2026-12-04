@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111d3a" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+    <pattern id="bpGrid4" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad4)" />
+  <rect width="1200" height="675" fill="url(#bpGrid4)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <text x="45" y="20" fill="#94a3b8" text-anchor="middle">Home</text>
+    <text x="108" y="20" fill="#94a3b8" text-anchor="middle">Insert</text>
+    <rect x="148" y="6" width="104" height="20" rx="3" fill="#0284c7" />
+    <text x="200" y="20" fill="#ffffff" text-anchor="middle">Layout Viewports</text>
+    <text x="296" y="20" fill="#94a3b8" text-anchor="middle">Properties</text>
+    <text x="366" y="20" fill="#94a3b8" text-anchor="middle">Output</text>
+    <text x="1184" y="20" fill="#64748b" text-anchor="end" font-family="Consolas, monospace">STEP 03 / MVIEW SCALE, LOCK &amp; VPLAYER</text>
+  </g>
+
+  
+  <g transform="translate(1118, 42)">
+    <circle cx="34" cy="34" r="31" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45" />
+    <rect x="16" y="16" width="36" height="36" rx="4" fill="#111d3a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="34" y="38" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">TOP</text>
+    <text x="34" y="11" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">N</text>
+    <text x="34" y="65" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">S</text>
+    <text x="7" y="37" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">W</text>
+    <text x="61" y="37" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">E</text>
+  </g>
+
+  
+  <text x="600" y="76" fill="#facc15" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="27" font-weight="800" text-anchor="middle" letter-spacing="0.8">STEP 3: CREATE, SCALE &amp; LOCK VIEWPORTS</text>
+  <text x="600" y="106" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">
+    <tspan fill="#38bdf8">MVIEW &amp; VPCLIP BOUNDARIES</tspan>
+    <tspan fill="#64748b">  |  </tspan>
+    <tspan fill="#f8fafc">1:100 &amp; 1/4&quot;=1'-0&quot; SCALING, DISPLAY LOCK &amp; VPLAYER</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad4)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">1. RECTANGULAR, POLYGONAL &amp; VPCLIP</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="104" y="178" width="190" height="122" fill="#070d1f" stroke="#38bdf8" stroke-width="1.2" />
+  
+  <rect x="114" y="188" width="76" height="102" fill="#0f2942" stroke="#e879f9" stroke-width="1.6" stroke-dasharray="4,2" />
+  <text x="152" y="236" fill="#f8fafc" font-family="Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle">RECTANGULAR</text>
+  <text x="152" y="252" fill="#38bdf8" font-family="Consolas, monospace" font-size="9" text-anchor="middle">MVIEW</text>
+  
+  <polygon points="200,188 284,188 284,254 242,254 242,290 200,290" fill="#0d2620" stroke="#10b981" stroke-width="1.6" stroke-dasharray="4,2" />
+  <text x="242" y="220" fill="#facc15" font-family="Consolas, monospace" font-size="9" font-weight="700" text-anchor="middle">POLYGONAL</text>
+  <text x="242" y="236" fill="#10b981" font-family="Consolas, monospace" font-size="8.5" text-anchor="middle">VPCLIP</text>
+  <rect x="248" y="260" width="36" height="30" fill="#1e293b" stroke="#facc15" stroke-width="0.9" />
+  <text x="266" y="278" fill="#facc15" font-family="Consolas, monospace" font-size="7.5" text-anchor="middle">TB</text>
+  
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">
+    <text x="310" y="198"><tspan fill="#e879f9" font-weight="700">&gt;</tspan> Set A-VPORT layer current</text>
+    <text x="310" y="222"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> MVIEW: 2-corner rectangle</text>
+    <text x="310" y="246"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> MVIEW &gt; P: Polygonal frame</text>
+    <text x="310" y="270"><tspan fill="#10b981" font-weight="700">&gt;</tspan> VPCLIP: Clip to closed PLINE</text>
+    <text x="310" y="294"><tspan fill="#facc15" font-weight="700">&gt;</tspan> Zero frame lines on PDF</text>
+  </g>
+  <rect x="132" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="330" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">MVIEW | POLYGONAL | VPCLIP BOUNDARY</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad4)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">2. METRIC &amp; IMPERIAL VIEWPORT SCALES</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="626" y="176" width="450" height="24" fill="#070d1f" stroke="#38bdf8" stroke-width="0.9" />
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">
+    <text x="638" y="192">DRAWING TYPE</text>
+    <text x="772" y="192">METRIC (XP)</text>
+    <text x="920" y="192">IMPERIAL (RATIO)</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="11">
+    <rect x="626" y="200" width="450" height="26" fill="#0d2620" stroke="#10b981" stroke-width="0.9" />
+    <text x="638" y="217" fill="#facc15" font-weight="700">Floor Plans</text>
+    <text x="772" y="217" fill="#10b981" font-weight="700">1:100 (1/100XP)</text>
+    <text x="920" y="217" fill="#f8fafc">1/8&quot;=1'-0&quot; (1:96)</text>
+
+    <rect x="626" y="226" width="450" height="26" fill="#0d1936" stroke="#1e3a5f" stroke-width="0.7" />
+    <text x="638" y="243" fill="#f8fafc">Enlarged Plans</text>
+    <text x="772" y="243" fill="#38bdf8">1:50  (1/50XP)</text>
+    <text x="920" y="243" fill="#facc15">1/4&quot;=1'-0&quot; (1:48)</text>
+
+    <rect x="626" y="252" width="450" height="26" fill="#0b132b" stroke="#1e3a5f" stroke-width="0.7" />
+    <text x="638" y="269" fill="#f8fafc">Detail Sections</text>
+    <text x="772" y="269" fill="#38bdf8">1:20  (1/20XP)</text>
+    <text x="920" y="269" fill="#e2e8f0">1/2&quot;=1'-0&quot; (1:24)</text>
+
+    <rect x="626" y="278" width="450" height="24" fill="#0d1936" stroke="#1e3a5f" stroke-width="0.7" />
+    <text x="638" y="294" fill="#f8fafc">Site Plans</text>
+    <text x="772" y="294" fill="#38bdf8">1:200 (1/200XP)</text>
+    <text x="920" y="294" fill="#e2e8f0">1&quot;=20'-0&quot; (1:240)</text>
+  </g>
+  <rect x="656" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="330" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">ZOOM 1/100XP (METRIC) | 1/4&quot;=1'-0&quot; (IMP)</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad4)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">3. LOCK VIEWPORT DISPLAY (PROPERTIES)</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="102" y="424" width="246" height="122" rx="5" fill="#070d1f" stroke="#38bdf8" stroke-width="1.2" />
+  <rect x="102" y="424" width="246" height="24" rx="4" fill="#1e293b" />
+  <text x="114" y="440" fill="#facc15" font-family="Consolas, monospace" font-size="11" font-weight="700">PROPERTIES &gt; MISC</text>
+  <g font-family="Consolas, monospace" font-size="11">
+    <text x="114" y="466" fill="#94a3b8">On:</text><text x="242" y="466" fill="#e2e8f0">Yes</text>
+    <rect x="106" y="476" width="238" height="24" rx="3" fill="#0d2620" stroke="#10b981" stroke-width="1.1" />
+    <text x="114" y="492" fill="#f8fafc" font-weight="700">Display locked:</text><text x="242" y="492" fill="#10b981" font-weight="700">Yes</text>
+    <text x="114" y="516" fill="#94a3b8">Standard scale:</text><text x="242" y="516" fill="#38bdf8">1:100</text>
+    <text x="114" y="536" fill="#94a3b8">Custom scale:</text><text x="242" y="536" fill="#e2e8f0">0.0100</text>
+  </g>
+  
+  <rect x="364" y="424" width="188" height="122" rx="5" fill="#0d2620" stroke="#10b981" stroke-width="1.3" />
+  <rect x="442" y="456" width="32" height="26" rx="4" fill="#10b981" />
+  <path d="M 448 456 L 448 446 A 10 10 0 0 1 468 446 L 468 456" fill="none" stroke="#10b981" stroke-width="3.5" />
+  <text x="458" y="504" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">SCALE PROTECTED</text>
+  <text x="458" y="522" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" text-anchor="middle">Mouse wheel zooms sheet,</text>
+  <text x="458" y="536" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" text-anchor="middle">never alters 1:100 ratio</text>
+  <rect x="132" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="576" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">DISPLAY LOCKED: YES | ZERO ZOOM DRIFT</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad4)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">4. VPLAYER FREEZE (PER-SHEET CONTROL)</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="626" y="424" width="218" height="122" rx="5" fill="#070d1f" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="735" y="444" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">VP-1: ARCHITECTURAL PLAN</text>
+  <g font-family="Consolas, monospace" font-size="11">
+    <text x="640" y="468" fill="#10b981">[ON]  A-WALL / A-DOOR</text>
+    <text x="640" y="490" fill="#10b981">[ON]  A-FURN / A-ANNO</text>
+    <text x="640" y="512" fill="#ef4444">[VP-F] S-BEAM / S-REBAR</text>
+    <text x="640" y="534" fill="#ef4444">[VP-F] M-HVAC-DUCT</text>
+  </g>
+  <rect x="858" y="424" width="218" height="122" rx="5" fill="#070d1f" stroke="#10b981" stroke-width="1.2" />
+  <text x="967" y="444" fill="#10b981" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">VP-2: STRUCTURAL PLAN</text>
+  <g font-family="Consolas, monospace" font-size="11">
+    <text x="872" y="468" fill="#10b981">[ON]  S-GRID / S-COLS</text>
+    <text x="872" y="490" fill="#10b981">[ON]  S-BEAM / S-SLAB</text>
+    <text x="872" y="512" fill="#ef4444">[VP-F] A-FURN / A-HATCH</text>
+    <text x="872" y="534" fill="#ef4444">[VP-F] A-DOOR-SWING</text>
+  </g>
+  <rect x="656" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="576" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">VPLAYER &gt; FREEZE | INDEPENDENT SHEETS</text>
+
+  
+  <g transform="translate(22, 548)">
+    <line x1="12" y1="54" x2="12" y2="10" stroke="#10b981" stroke-width="2" />
+    <polygon points="8,14 12,4 16,14" fill="#10b981" />
+    <text x="12" y="0" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">Y</text>
+    <line x1="12" y1="54" x2="54" y2="54" stroke="#ef4444" stroke-width="2" />
+    <polygon points="50,50 60,54 50,58" fill="#ef4444" />
+    <text x="64" y="58" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <circle cx="12" cy="54" r="3.5" fill="#38bdf8" />
+    <text x="2" y="64" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="22" y="637" font-family="Consolas, Courier New, monospace" font-size="12.5">
+    <tspan fill="#facc15" font-weight="700">Command: </tspan>
+    <tspan fill="#38bdf8">MVIEW</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">MSPACE</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">ZOOM 1/100XP</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">PSPACE</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">VPCLIP</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">VPLAYER (Freeze)</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#10b981" font-weight="700">Display Locked: YES</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050914" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
