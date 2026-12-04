@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="627" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+
+  <rect x="64" y="54" width="204" height="30" rx="15" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.5"/>
+  <text x="166" y="74" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7c3aed">STEP 3: SAFE EXPERIMENTS</text>
+  <text x="288" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#24292f">Feature Branch Isolation, PR Diff Review &amp; Safe Revert</text>
+
+  <rect x="64" y="116" width="1072" height="260" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="90" y="138" width="90" height="28" rx="14" fill="#24292f"/>
+  <text x="135" y="157" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff">main</text>
+  <rect x="90" y="276" width="194" height="28" rx="14" fill="#7c3aed"/>
+  <text x="187" y="295" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ffffff">feature/rebar-script</text>
+
+  <line x1="150" y1="196" x2="1080" y2="196" stroke="#24292f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 300 196 C 350 196, 360 290, 415 290 L 665 290 C 720 290, 730 196, 780 196" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round"/>
+
+  <circle cx="180" cy="196" r="15" fill="#24292f" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="300" cy="196" r="15" fill="#24292f" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="445" cy="290" r="15" fill="#7c3aed" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="625" cy="290" r="15" fill="#7c3aed" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="780" cy="196" r="17" fill="#16a34a" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="980" cy="196" r="15" fill="#24292f" stroke="#ffffff" stroke-width="3"/>
+
+  <text x="300" y="168" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#24292f">git checkout -b</text>
+  <text x="535" y="334" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#7c3aed">Isolated Tests (main stays unbroken)</text>
+  <rect x="706" y="136" width="148" height="28" rx="14" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+  <text x="780" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#16a34a">PR DIFF MERGED</text>
+  <rect x="900" y="224" width="160" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="980" y="243" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#24292f">git revert a1b2c3d</text>
+
+  <rect x="64" y="400" width="522" height="176" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <rect x="86" y="420" width="174" height="26" rx="13" fill="#dcfce7"/>
+  <text x="173" y="438" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#16a34a">PULL REQUEST DIFF CHECK</text>
+  <rect x="86" y="460" width="478" height="94" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="104" y="486" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#be123c">- spacing = bar_dia * 12</text>
+  <text x="104" y="512" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#16a34a">+ spacing = min(d / 2, bar_dia * 12)</text>
+  <text x="104" y="538" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Verified against ACI 318 clause before merging</text>
+
+  <rect x="614" y="400" width="522" height="176" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="636" y="420" width="214" height="26" rx="13" fill="#f3e8ff"/>
+  <text x="743" y="438" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c3aed">GIT REVERT VS GIT RESET</text>
+  <text x="636" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16a34a">git revert &lt;hash&gt; (Recommended)</text>
+  <text x="636" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">Adds a clean inverse commit; preserves audit trail.</text>
+  <text x="636" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#24292f">git reset --hard (Local Only)</text>
+  <text x="636" y="558" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">Erases history; avoid on shared remote branches.</text>
+
+  <text x="600" y="622" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#57606a">M.Saikat Academy</text>
+</svg>
