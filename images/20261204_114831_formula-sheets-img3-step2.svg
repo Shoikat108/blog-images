@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.55" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.16" />
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="1200" height="675" fill="url(#grid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e293b" stroke-width="1" />
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700">
+    <text x="58" y="20" text-anchor="middle" fill="#94a3b8">OVERVIEW</text>
+    <text x="148" y="20" text-anchor="middle" fill="#94a3b8">A4-GRID</text>
+    <rect x="192" y="5" width="94" height="22" rx="3" fill="#0f2544" stroke="#38bdf8" stroke-width="1" />
+    <text x="239" y="20" text-anchor="middle" fill="#38bdf8">EQUATIONS</text>
+    <text x="330" y="20" text-anchor="middle" fill="#94a3b8">DIAGRAMS</text>
+    <text x="412" y="20" text-anchor="middle" fill="#94a3b8">REDRAW</text>
+    <text x="1115" y="20" text-anchor="end" fill="#64748b">STEP 2 // EQUATION METADATA</text>
+  </g>
+
+  
+  <g transform="translate(1134, 76)">
+    <circle cx="0" cy="0" r="32" fill="#070d1f" stroke="#38bdf8" stroke-width="1.2" opacity="0.88" />
+    <text x="0" y="-21" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#38bdf8">N</text>
+    <text x="0" y="29" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#64748b">S</text>
+    <text x="24" y="3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#64748b">E</text>
+    <text x="-24" y="3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#64748b">W</text>
+    <rect x="-14" y="-14" width="28" height="28" rx="3" fill="#132244" stroke="#facc15" stroke-width="1.3" />
+    <text x="0" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <text x="580" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#facc15" letter-spacing="0.6">STEP 2: HIGH-YIELD EQUATIONS &amp; BOUNDARY TAGS</text>
+  <text x="580" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.5" font-weight="700">
+    <tspan fill="#38bdf8">FORMULA ANATOMY: </tspan>
+    <tspan fill="#f8fafc">BASE EQUATION, SI UNITS, VALIDITY LIMITS &amp; SIGN TRAPS</tspan>
+  </text>
+
+  
+  <g>
+    <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="82" y="132" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="82" y1="162" x2="572" y2="162" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="98" y="152" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">1. BASE FORMULA EXTRACTION FILTER</text>
+
+    
+    <polygon points="116,178 366,178 342,212 140,212" fill="#1e293b" stroke="#64748b" stroke-width="1.2" />
+    <text x="241" y="199" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">40+ TEXTBOOK DERIVATIONS (CUT)</text>
+
+    <polygon points="146,220 336,220 314,254 168,254" fill="#0c243a" stroke="#38bdf8" stroke-width="1.3" />
+    <text x="241" y="241" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">12 SYLLABUS LAWS</text>
+
+    <polygon points="174,262 308,262 294,296 188,296" fill="#0b2922" stroke="#10b981" stroke-width="1.5" />
+    <text x="241" y="283" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">6-8 BASE FORMS</text>
+
+    
+    <rect x="384" y="178" width="166" height="118" rx="5" fill="#071022" stroke="#334155" stroke-width="1.2" />
+    <text x="467" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#facc15">CANONICAL FORM</text>
+    <text x="398" y="220" font-family="Consolas, monospace" font-size="12" fill="#f8fafc">&#964; = (V &#183; Q) / (I &#183; t)</text>
+    <text x="398" y="246" font-family="Consolas, monospace" font-size="12" fill="#f8fafc">V = L &#183; (dI / dt)</text>
+    <text x="398" y="272" font-family="Consolas, monospace" font-size="12" fill="#f8fafc">P &#183; V = n &#183; R &#183; T</text>
+    <text x="398" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">No redundant algebra</text>
+
+    <rect x="192" y="316" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="327" y="332" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">KEEP BASE LAWS | CUT DERIVATIONS</text>
+  </g>
+
+  
+  <g>
+    <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="606" y="132" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="606" y1="162" x2="1096" y2="162" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="622" y="152" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">2. SI UNIT &amp; DIMENSIONAL VERIFICATION TAGS</text>
+
+    
+    <rect x="628" y="176" width="446" height="126" rx="5" fill="#071022" stroke="#38bdf8" stroke-width="1.2" />
+    <rect x="628" y="176" width="446" height="24" rx="4" fill="#102542" />
+    <g font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">
+      <text x="642" y="192">QUANTITY</text>
+      <text x="772" y="192">SYM</text>
+      <text x="844" y="192">SI UNIT</text>
+      <text x="954" y="192">BASE DIM</text>
+    </g>
+    <g font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">
+      <line x1="628" y1="224" x2="1074" y2="224" stroke="#1e293b" stroke-width="1" />
+      <text x="642" y="216">Force</text>
+      <text x="776" y="216" fill="#facc15">F</text>
+      <text x="844" y="216" fill="#38bdf8">N</text>
+      <text x="954" y="216">kg&#183;m / s^2</text>
+
+      <line x1="628" y1="248" x2="1074" y2="248" stroke="#1e293b" stroke-width="1" />
+      <text x="642" y="241">Stress</text>
+      <text x="776" y="241" fill="#facc15">&#963;</text>
+      <text x="844" y="241" fill="#38bdf8">Pa (N/m^2)</text>
+      <text x="954" y="241">kg / m&#183;s^2</text>
+
+      <line x1="628" y1="274" x2="1074" y2="274" stroke="#1e293b" stroke-width="1" />
+      <text x="642" y="266">Power</text>
+      <text x="776" y="266" fill="#facc15">P</text>
+      <text x="844" y="266" fill="#38bdf8">W (J/s)</text>
+      <text x="954" y="266">kg&#183;m^2/s^3</text>
+
+      <text x="642" y="292">Moment Area</text>
+      <text x="776" y="292" fill="#facc15">I</text>
+      <text x="844" y="292" fill="#38bdf8">m^4</text>
+      <text x="954" y="292">L^4 (10^-12 mm^4)</text>
+    </g>
+
+    <rect x="716" y="316" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="851" y="332" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">TAG EVERY VARIABLE IN BLUE INK</text>
+  </g>
+
+  
+  <g>
+    <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="82" y="378" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="82" y1="408" x2="572" y2="408" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="98" y="398" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">3. PHYSICAL VALIDITY &amp; BOUNDARY TAGS</text>
+
+    <rect x="104" y="422" width="446" height="36" rx="5" fill="#0b2922" stroke="#10b981" stroke-width="1.2" />
+    <text x="118" y="445" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#10b981">HOOKE'S LAW:</text>
+    <text x="220" y="445" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#e2e8f0">Valid only if &#963; &lt;= &#963;y, isotropic &amp; linear elastic</text>
+
+    <rect x="104" y="466" width="446" height="36" rx="5" fill="#0c243a" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="118" y="489" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#38bdf8">BERNOULLI:</text>
+    <text x="220" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#e2e8f0">Steady, inviscid, incompressible, along streamline</text>
+
+    <rect x="104" y="510" width="446" height="36" rx="5" fill="#1a2238" stroke="#facc15" stroke-width="1.2" />
+    <text x="118" y="533" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#facc15">SMALL ANGLE:</text>
+    <text x="220" y="533" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#e2e8f0">sin(&#952;) &#8776; &#952; (rad) valid strictly for &#952; &lt; 10 deg</text>
+
+    <rect x="192" y="562" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="327" y="578" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">BRACKET [LIMIT] UNDER EVERY LAW</text>
+  </g>
+
+  
+  <g>
+    <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="606" y="378" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="606" y1="408" x2="1096" y2="408" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="622" y="398" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">4. HIGH-FREQUENCY SIGN &amp; CONVERSION TRAPS</text>
+
+    <rect x="628" y="422" width="214" height="56" rx="5" fill="#2d1220" stroke="#f43f5e" stroke-width="1.3" />
+    <text x="640" y="442" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fb7185">[!] THERMO WORK</text>
+    <text x="640" y="462" font-family="Consolas, monospace" font-size="11" fill="#ffe4e6">&#916;U = Q - W (+W Out)</text>
+
+    <rect x="858" y="422" width="214" height="56" rx="5" fill="#2d1220" stroke="#f43f5e" stroke-width="1.3" />
+    <text x="870" y="442" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fb7185">[!] KELVIN OFFSET</text>
+    <text x="870" y="462" font-family="Consolas, monospace" font-size="11" fill="#ffe4e6">T(K) = T(C) + 273.15</text>
+
+    <rect x="628" y="488" width="214" height="56" rx="5" fill="#2d1220" stroke="#f43f5e" stroke-width="1.3" />
+    <text x="640" y="508" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fb7185">[!] RADIANS vs DEG</text>
+    <text x="640" y="528" font-family="Consolas, monospace" font-size="11" fill="#ffe4e6">&#969; = 2&#960;f (rad/s ONLY)</text>
+
+    <rect x="858" y="488" width="214" height="56" rx="5" fill="#2d1220" stroke="#f43f5e" stroke-width="1.3" />
+    <text x="870" y="508" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fb7185">[!] MOMENT SIGN</text>
+    <text x="870" y="528" font-family="Consolas, monospace" font-size="11" fill="#ffe4e6">+CCW / -CW (+Sagging)</text>
+
+    <rect x="716" y="562" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="851" y="578" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">FLAG ALL SIGN TRAPS IN RED INK</text>
+  </g>
+
+  
+  <g transform="translate(36, 586)">
+    <line x1="0" y1="0" x2="28" y2="0" stroke="#f43f5e" stroke-width="2" marker-end="url(#arrowRed)" />
+    <line x1="0" y1="0" x2="0" y2="-28" stroke="#10b981" stroke-width="2" marker-end="url(#arrowGreen)" />
+    <line x1="0" y1="0" x2="-16" y2="16" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowCyan)" />
+    <text x="34" y="4" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#f43f5e">X</text>
+    <text x="-4" y="-34" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">Y</text>
+    <text x="-26" y="24" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#1e293b" stroke-width="1" />
+  <text x="20" y="637" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">
+    <tspan fill="#38bdf8">CMD: </tspan>
+    <tspan fill="#e2e8f0">EXTRACT_BASE_EQ  |  TAG_SI_UNITS  |  LOG_VALIDITY_BOUNDS  |  MARK_SIGN_TRAPS</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050914" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#0f172a" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#94a3b8" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
