@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f5f3ff"/>
+  <rect x="36" y="32" width="1128" height="611" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="3"/>
+  <text x="72" y="88" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#4c1d95">Step 3 Reference: Algebraic Identities vs. Vieta's Shortcuts</text>
+  <rect x="944" y="56" width="184" height="34" rx="17" fill="#0d9488"/>
+  <text x="1036" y="79" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">FORMULA MATRIX</text>
+
+  <rect x="68" y="130" width="516" height="426" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+  <rect x="68" y="130" width="516" height="54" rx="16" fill="#4c1d95"/>
+  <rect x="68" y="162" width="516" height="22" fill="#4c1d95"/>
+  <text x="326" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">Mental Product &amp; Square Identities</text>
+
+  <rect x="96" y="206" width="460" height="88" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="118" y="236" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#4c1d95">Difference of Squares: a^2 - b^2 = (a + b)(a - b)</text>
+  <text x="118" y="268" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#0f766e">47 x 53 = (50 - 3)(50 + 3) = 2500 - 9 = 2491</text>
+
+  <rect x="96" y="312" width="460" height="88" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="118" y="342" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#4c1d95">Sum &amp; Product Bridge: (a+b)^2 - 2ab = a^2 + b^2</text>
+  <text x="118" y="374" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#0f766e">If a + b = 10 and ab = 21, then a^2 + b^2 = 100 - 42 = 58</text>
+
+  <rect x="96" y="418" width="460" height="110" rx="12" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+  <text x="118" y="450" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#4c1d95">4ab Pivot Identity</text>
+  <text x="118" y="480" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e1b4b">(a + b)^2 - (a - b)^2 = 4ab</text>
+  <text x="118" y="510" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#0f766e">Jump between (a + b) and (a - b) without solving a or b.</text>
+
+  <rect x="616" y="130" width="516" height="426" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="616" y="130" width="516" height="54" rx="16" fill="#0d9488"/>
+  <rect x="616" y="162" width="516" height="22" fill="#0d9488"/>
+  <text x="874" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">Vieta's Quadratic Root Shortcuts</text>
+
+  <rect x="644" y="206" width="460" height="88" rx="12" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="666" y="236" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0f766e">Standard Quadratic: ax^2 + bx + c = 0</text>
+  <text x="666" y="268" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#4c1d95">Sum: r1 + r2 = -b / a   |   Product: r1 * r2 = c / a</text>
+
+  <rect x="644" y="312" width="460" height="88" rx="12" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="666" y="342" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0f766e">Reciprocal Sum: 1/r1 + 1/r2 = (r1 + r2) / (r1 * r2)</text>
+  <text x="666" y="374" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#4c1d95">Simplifies straight to -b / c without finding roots!</text>
+
+  <rect x="644" y="418" width="460" height="110" rx="12" fill="#ccfbf1" stroke="#5eead4" stroke-width="1.5"/>
+  <text x="666" y="450" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0f766e">Worked Example: 2x^2 - 10x + 6 = 0</text>
+  <text x="666" y="480" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1e1b4b">Sum = 10/2 = 5   |   Product = 6/2 = 3</text>
+  <text x="666" y="510" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#4c1d95">r1^2 + r2^2 = 5^2 - 2(3) = 19  |  1/r1 + 1/r2 = 5/3</text>
+
+  <line x1="68" y1="586" x2="1132" y2="586" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="68" y="618" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#4c1d95">Use Vieta's relations whenever questions ask for symmetric root expressions.</text>
+  <text x="1132" y="618" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#0d9488" text-anchor="end">M.Saikat Academy</text>
+</svg>
