@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fffdf7"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#064e3b"/>
+  <rect x="48" y="42" width="220" height="32" rx="16" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="158" y="63" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b" text-anchor="middle">SMART STUDY BLUEPRINT</text>
+  <text x="48" y="120" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" fill="#064e3b">Deep Work, Time-Blocking &amp; Pomodoro System</text>
+  <text x="48" y="154" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="19" fill="#4b5563">Master tough exams in 4 repeatable steps without cramming or burnout</text>
+
+  
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    
+    <rect x="48" y="192" width="262" height="236" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+    <rect x="48" y="192" width="262" height="44" rx="16" fill="#064e3b"/>
+    <rect x="48" y="218" width="262" height="18" fill="#064e3b"/>
+    <text x="68" y="220" font-size="15" font-weight="700" fill="#ffffff">STEP 1: ENERGY MAP</text>
+    <rect x="68" y="254" width="222" height="36" rx="8" fill="#ecfdf5"/>
+    <text x="78" y="277" font-size="14" font-weight="700" fill="#064e3b">90m Peak: Hard Math / CAD</text>
+    <rect x="68" y="302" width="222" height="36" rx="8" fill="#f3f4f6"/>
+    <text x="78" y="325" font-size="14" font-weight="600" fill="#374151">Low Dip: Notes &amp; Review</text>
+    <rect x="68" y="350" width="222" height="36" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="78" y="373" font-size="14" font-weight="700" fill="#b45309">2x Weekly Buffer Slots</text>
+    <text x="68" y="410" font-size="13" fill="#6b7280">Align task load to brain alertness</text>
+
+    
+    <rect x="330" y="192" width="262" height="236" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+    <rect x="330" y="192" width="262" height="44" rx="16" fill="#064e3b"/>
+    <rect x="330" y="218" width="262" height="18" fill="#064e3b"/>
+    <text x="350" y="220" font-size="15" font-weight="700" fill="#ffffff">STEP 2: 50/10 CYCLES</text>
+    <circle cx="404" cy="312" r="46" fill="#ecfdf5" stroke="#064e3b" stroke-width="10"/>
+    <path d="M404 266 A46 46 0 0 1 446 293" fill="none" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <text x="404" y="317" font-size="16" font-weight="800" fill="#064e3b" text-anchor="middle">50/10</text>
+    <text x="466" y="282" font-size="13" font-weight="700" fill="#064e3b">Phone Away</text>
+    <text x="466" y="304" font-size="13" font-weight="700" fill="#064e3b">Focus Mode</text>
+    <text x="466" y="326" font-size="13" font-weight="700" fill="#064e3b">Single Tab</text>
+    <text x="466" y="348" font-size="13" font-weight="700" fill="#d97706">Micro-Goal</text>
+    <text x="350" y="410" font-size="13" fill="#6b7280">Zero pings inside sprint arc</text>
+
+    
+    <rect x="612" y="192" width="262" height="236" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+    <rect x="612" y="192" width="262" height="44" rx="16" fill="#064e3b"/>
+    <rect x="612" y="218" width="262" height="18" fill="#064e3b"/>
+    <text x="632" y="220" font-size="15" font-weight="700" fill="#ffffff">STEP 3: SHUTDOWN</text>
+    <rect x="632" y="254" width="222" height="36" rx="8" fill="#ecfdf5"/>
+    <text x="642" y="277" font-size="14" font-weight="700" fill="#064e3b">Max 3 Daily Priorities</text>
+    <rect x="632" y="302" width="222" height="36" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="642" y="325" font-size="14" font-weight="700" fill="#b45309">1x 30m Admin Batch</text>
+    <rect x="632" y="350" width="222" height="36" rx="8" fill="#f3f4f6"/>
+    <text x="642" y="373" font-size="14" font-weight="600" fill="#374151">Next-Day Launchpad Card</text>
+    <text x="632" y="410" font-size="13" fill="#6b7280">Clean mental stop every evening</text>
+
+    
+    <rect x="894" y="192" width="258" height="236" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+    <rect x="894" y="192" width="258" height="44" rx="16" fill="#d97706"/>
+    <rect x="894" y="218" width="258" height="18" fill="#d97706"/>
+    <text x="914" y="220" font-size="15" font-weight="700" fill="#ffffff">STEP 4: VELOCITY</text>
+    <text x="1023" y="294" font-size="34" font-weight="800" fill="#064e3b" text-anchor="middle">18-24 hrs</text>
+    <text x="1023" y="320" font-size="14" font-weight="600" fill="#4b5563" text-anchor="middle">True Deep Hours / Week</text>
+    <rect x="918" y="346" width="210" height="38" rx="8" fill="#ecfdf5"/>
+    <text x="1023" y="370" font-size="14" font-weight="700" fill="#064e3b" text-anchor="middle">Sunday 15m Retrospective</text>
+    <text x="914" y="410" font-size="13" fill="#6b7280">Calibrate tally sheet weekly</text>
+  </g>
+
+  
+  <rect x="48" y="454" width="1104" height="148" rx="16" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="72" y="486" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#064e3b">SAMPLE DAILY TIME-BLOCK SWIMLANE</text>
+  <rect x="72" y="506" width="260" height="54" rx="10" fill="#064e3b"/>
+  <text x="202" y="530" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">08:30 - 10:20 | Peak 50/10 x2</text>
+  <text x="202" y="549" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#a7f3d0" text-anchor="middle">Hard Math / CAD Modeling</text>
+
+  <rect x="348" y="506" width="210" height="54" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="453" y="530" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b" text-anchor="middle">14:00 - 15:00 | Low Dip</text>
+  <text x="453" y="549" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="middle">Notes &amp; Formula Review</text>
+
+  <rect x="574" y="506" width="220" height="54" rx="10" fill="#064e3b"/>
+  <text x="684" y="530" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">16:30 - 18:00 | Peak 2</text>
+  <text x="684" y="549" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#a7f3d0" text-anchor="middle">Past Paper Practice</text>
+
+  <rect x="810" y="506" width="150" height="54" rx="10" fill="#d97706"/>
+  <text x="885" y="530" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">18:00 - 18:30</text>
+  <text x="885" y="549" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#fffbeb" text-anchor="middle">Admin Batch</text>
+
+  <rect x="976" y="506" width="152" height="54" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="1052" y="530" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">18:35 Shutdown</text>
+  <text x="1052" y="549" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="middle">Launchpad Card</text>
+
+  <line x1="48" y1="628" x2="1152" y2="628" stroke="#d1d5db" stroke-width="1"/>
+  <text x="48" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b">M.Saikat Academy</text>
+  <text x="1152" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="end">Smart Study Series | Post #14</text>
+</svg>
