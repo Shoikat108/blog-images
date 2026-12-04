@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="bpGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.45" />
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#38bdf8" stroke-width="0.7" stroke-opacity="0.18" />
+    </pattern>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1d38" />
+      <stop offset="100%" stop-color="#0a1224" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+  <rect x="0" y="32" width="1200" height="586" fill="url(#bpGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <text x="56" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">HOME</text>
+  <text x="146" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">PROMPT</text>
+  <text x="224" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">CODES</text>
+  <rect x="262" y="5" width="84" height="22" rx="3" fill="#132240" stroke="#38bdf8" stroke-width="0.8" />
+  <text x="304" y="20" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">SCRIPTS</text>
+  <text x="386" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">AUDIT</text>
+  <text x="1182" y="20" fill="#64748b" font-family="Consolas, monospace" font-size="11" text-anchor="end">STEP_03: CAD_SCRIPTS.DWG</text>
+
+  
+  <g transform="translate(1148, 80)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.45" />
+    <text x="0" y="-37" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">N</text>
+    <text x="0" y="45" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">S</text>
+    <text x="41" y="3" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">E</text>
+    <text x="-41" y="3" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">W</text>
+    <rect x="-18" y="-18" width="36" height="36" rx="3" fill="#132240" stroke="#38bdf8" stroke-width="1.4" />
+    <text x="0" y="4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">TOP</text>
+  </g>
+
+  
+  <g transform="translate(24, 592)">
+    <line x1="0" y1="0" x2="40" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="40,0 33,-3.5 33,3.5" fill="#ef4444" />
+    <text x="44" y="4" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <line x1="0" y1="0" x2="0" y2="-40" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-40 -3.5,-33 3.5,-33" fill="#10b981" />
+    <text x="-4" y="-44" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700">Y</text>
+    <line x1="0" y1="0" x2="18" y2="-18" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2" />
+    <text x="21" y="-20" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+    <circle cx="0" cy="0" r="2.5" fill="#facc15" />
+  </g>
+
+  
+  <text x="600" y="76" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="800" text-anchor="middle" letter-spacing="0.6">STEP 3: AUTOLISP, VBA &amp; PYTHON HELPERS</text>
+  <text x="600" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <tspan fill="#38bdf8">TEST-DRIVEN CAD &amp; CALCULATION SCRIPTS</tspan>
+    <tspan fill="#f8fafc">  |  I/O SPECS · TRACE DEBUG · UNIT TESTS</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">01 | I/O CONTRACT &amp; SAMPLE FIXTURES</text>
+  <line x1="102" y1="167" x2="552" y2="167" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="102" y="178" width="450" height="122" rx="5" fill="#0d182e" stroke="#38bdf8" stroke-width="1" />
+  <text x="116" y="199" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5" font-weight="700">SPECIFICATION BEFORE CODE:</text>
+  <text x="116" y="221" fill="#f8fafc" font-family="Consolas, monospace" font-size="11.2">INPUT  : Closed Polylines on Layer &quot;A-AREA&quot; (mm)</text>
+  <text x="116" y="241" fill="#10b981" font-family="Consolas, monospace" font-size="11.2">OUTPUT : CSV [Handle, Layer, Area_m2] (3 dec.)</text>
+  <text x="116" y="261" fill="#facc15" font-family="Consolas, monospace" font-size="11.2">TEST 1 : 4000 x 3000 mm rect -&gt; 12.000 m2</text>
+  <text x="116" y="281" fill="#ef4444" font-family="Consolas, monospace" font-size="11.2">GUARD  : Skip open polyline + log warning</text>
+
+  <rect x="132" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="330" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">PROVIDE 2-3 I/O TEST CASES FIRST</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">02 | RUNTIME-LOCKED SYNTAX TARGETS</text>
+  <line x1="626" y1="167" x2="1076" y2="167" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="180" width="142" height="118" rx="5" fill="#132240" stroke="#38bdf8" stroke-width="1.1" />
+  <text x="697" y="201" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">AutoLISP (.lsp)</text>
+  <line x1="636" y1="210" x2="758" y2="210" stroke="#1e3a5f" stroke-width="1" />
+  <text x="697" y="230" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">(vl-load-com)</text>
+  <text x="697" y="249" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10" text-anchor="middle">vlax-curve-Area</text>
+  <text x="697" y="268" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="middle">In-Drawing CAD</text>
+  <text x="697" y="286" fill="#94a3b8" font-family="Consolas, monospace" font-size="10" text-anchor="middle">APPLOAD / VLIDE</text>
+
+  <rect x="780" y="180" width="142" height="118" rx="5" fill="#132240" stroke="#38bdf8" stroke-width="1.1" />
+  <text x="851" y="201" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">Excel VBA (.bas)</text>
+  <line x1="790" y1="210" x2="912" y2="210" stroke="#1e3a5f" stroke-width="1" />
+  <text x="851" y="230" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">Option Explicit</text>
+  <text x="851" y="249" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Function Mu_kNm</text>
+  <text x="851" y="268" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="middle">Parametric UDF</text>
+  <text x="851" y="286" fill="#94a3b8" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Double Types</text>
+
+  <rect x="934" y="180" width="142" height="118" rx="5" fill="#132240" stroke="#38bdf8" stroke-width="1.1" />
+  <text x="1005" y="201" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">Python (.py)</text>
+  <line x1="944" y1="210" x2="1066" y2="210" stroke="#1e3a5f" stroke-width="1" />
+  <text x="1005" y="230" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">ezdxf + numpy</text>
+  <text x="1005" y="249" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Type Hints</text>
+  <text x="1005" y="268" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="middle">Batch DXF + Calc</text>
+  <text x="1005" y="286" fill="#94a3b8" font-family="Consolas, monospace" font-size="10" text-anchor="middle">pytest Runner</text>
+
+  <rect x="656" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="330" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">CONSTRAIN TARGET LIBRARIES &amp; TYPES</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">03 | ERROR TRACE ITERATION LOOP</text>
+  <line x1="102" y1="413" x2="552" y2="413" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="102" y="428" width="128" height="48" rx="5" fill="#132240" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="166" y="449" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">1. Run Sandbox</text>
+  <text x="166" y="465" fill="#94a3b8" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Test DWG / PY</text>
+
+  <line x1="230" y1="452" x2="258" y2="452" stroke="#facc15" stroke-width="1.6" />
+  <polygon points="258,452 251,448 251,456" fill="#facc15" />
+
+  <rect x="258" y="428" width="136" height="48" rx="5" fill="#132240" stroke="#ef4444" stroke-width="1.2" />
+  <text x="326" y="449" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">2. Full Traceback</text>
+  <text x="326" y="465" fill="#94a3b8" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Line # + State</text>
+
+  <line x1="394" y1="452" x2="422" y2="452" stroke="#facc15" stroke-width="1.6" />
+  <polygon points="422,452 415,448 415,456" fill="#facc15" />
+
+  <rect x="422" y="428" width="130" height="48" rx="5" fill="#132240" stroke="#10b981" stroke-width="1.2" />
+  <text x="487" y="449" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">3. Minimal Patch</text>
+  <text x="487" y="465" fill="#94a3b8" font-family="Consolas, monospace" font-size="10" text-anchor="middle">Diff Only Fix</text>
+
+  
+  <path d="M 487 476 L 487 516 L 166 516 L 166 480" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="5,3" />
+  <polygon points="166,476 162,483 170,483" fill="#38bdf8" />
+  <text x="327" y="534" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10.8" text-anchor="middle">RE-RUN UNTIL ZERO WARNINGS &amp; CLEAN EXIT CODE</text>
+
+  <rect x="132" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="576" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">PATCH ERRORS WITHOUT FULL REWRITES</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">04 | EDGE-CASE UNIT TEST HARNESS</text>
+  <line x1="626" y1="413" x2="1076" y2="413" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="424" width="450" height="24" fill="#16294a" stroke="#38bdf8" stroke-width="0.8" />
+  <text x="638" y="440" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.5" font-weight="700">TEST ID</text>
+  <text x="716" y="440" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.5" font-weight="700">BOUNDARY CONDITION</text>
+  <text x="984" y="440" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.5" font-weight="700">STATUS</text>
+
+  <rect x="626" y="448" width="450" height="24" fill="#0d182e" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="638" y="464" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5">TC-01</text>
+  <text x="716" y="464" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10.5">Nominal Span &amp; Standard Load</text>
+  <text x="984" y="464" fill="#10b981" font-family="Consolas, monospace" font-size="10.5" font-weight="700">[PASS]</text>
+
+  <rect x="626" y="472" width="450" height="24" fill="#11203a" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="638" y="488" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5">TC-02</text>
+  <text x="716" y="488" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10.5">Zero-Length Span / Empty SS</text>
+  <text x="984" y="488" fill="#10b981" font-family="Consolas, monospace" font-size="10.5" font-weight="700">[PASS]</text>
+
+  <rect x="626" y="496" width="450" height="24" fill="#0d182e" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="638" y="512" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5">TC-03</text>
+  <text x="716" y="512" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10.5">Negative Load / Uplift Sign</text>
+  <text x="984" y="512" fill="#10b981" font-family="Consolas, monospace" font-size="10.5" font-weight="700">[PASS]</text>
+
+  <rect x="626" y="520" width="450" height="24" fill="#11203a" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="638" y="536" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5">TC-04</text>
+  <text x="716" y="536" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10.5">Degenerate DXF / Tol 1e-6</text>
+  <text x="984" y="536" fill="#10b981" font-family="Consolas, monospace" font-size="10.5" font-weight="700">[PASS]</text>
+
+  <rect x="656" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="576" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">VERIFY BOUNDARIES BEFORE TEAM DEPLOY</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="18" y="637" fill="#38bdf8" font-family="Consolas, monospace" font-size="12" font-weight="700">Command:</text>
+  <text x="90" y="637" fill="#f8fafc" font-family="Consolas, monospace" font-size="12">APPLOAD  |  VLIDE  |  VBA_EDITOR  |  PYTEST  |  TRACE_DEBUG  |  UNIT_ASSERT</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050914" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0.6">M.Saikat Academy</text>
+</svg>
