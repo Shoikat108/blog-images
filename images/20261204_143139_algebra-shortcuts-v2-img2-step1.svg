@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f5f3ff"/>
+  <rect x="36" y="32" width="1128" height="611" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="3"/>
+  <text x="72" y="88" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#4c1d95">Step 1 Visual Flow: Ratio Chaining &amp; Cross-Alligation</text>
+  <rect x="944" y="56" width="184" height="34" rx="17" fill="#0d9488"/>
+  <text x="1036" y="79" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">RATIO &amp; MIXTURE LAB</text>
+
+  <rect x="68" y="128" width="510" height="432" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+  <text x="98" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">A. N-Pattern Ratio Chaining</text>
+  <text x="98" y="198" font-family="Arial, sans-serif" font-size="15" fill="#475569">Align shared bridge term B, then multiply along 3 paths:</text>
+
+  <rect x="118" y="228" width="410" height="205" rx="14" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="200" y="278" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#4c1d95" text-anchor="middle">A = 2</text>
+  <text x="323" y="278" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#0d9488" text-anchor="middle">B = 3</text>
+  <text x="323" y="388" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#0d9488" text-anchor="middle">B = 4</text>
+  <text x="446" y="388" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#4c1d95" text-anchor="middle">C = 5</text>
+
+  <line x1="200" y1="292" x2="200" y2="388" stroke="#4c1d95" stroke-width="4" stroke-dasharray="6,4"/>
+  <line x1="292" y1="292" x2="292" y2="354" stroke="#0d9488" stroke-width="4"/>
+  <line x1="354" y1="292" x2="354" y2="354" stroke="#0d9488" stroke-width="4"/>
+  <line x1="446" y1="278" x2="446" y2="354" stroke="#4c1d95" stroke-width="4" stroke-dasharray="6,4"/>
+  <line x1="216" y1="364" x2="310" y2="292" stroke="#8b5cf6" stroke-width="3"/>
+  <line x1="336" y1="292" x2="430" y2="364" stroke="#8b5cf6" stroke-width="3"/>
+
+  <rect x="118" y="458" width="410" height="74" rx="12" fill="#0d9488"/>
+  <text x="323" y="490" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ccfbf1" text-anchor="middle">(2x4) : (3x4) : (3x5)</text>
+  <text x="323" y="518" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff" text-anchor="middle">Result: A : B : C = 8 : 12 : 15</text>
+
+  <rect x="614" y="128" width="518" height="432" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+  <text x="644" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">B. Cross-Alligation X-Diagram</text>
+  <text x="644" y="198" font-family="Arial, sans-serif" font-size="15" fill="#475569">Subtract diagonally across the target average:</text>
+
+  <rect x="654" y="228" width="438" height="205" rx="14" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="686" y="246" width="118" height="44" rx="10" fill="#ede9fe"/>
+  <text x="745" y="274" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#4c1d95" text-anchor="middle">Low: 20%</text>
+
+  <rect x="942" y="246" width="118" height="44" rx="10" fill="#ede9fe"/>
+  <text x="1001" y="274" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#4c1d95" text-anchor="middle">High: 50%</text>
+
+  <rect x="810" y="308" width="126" height="46" rx="23" fill="#4c1d95"/>
+  <text x="873" y="337" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff" text-anchor="middle">Target: 30%</text>
+
+  <line x1="782" y1="290" x2="830" y2="314" stroke="#0d9488" stroke-width="3.5"/>
+  <line x1="916" y1="348" x2="968" y2="378" stroke="#0d9488" stroke-width="3.5"/>
+  <line x1="964" y1="290" x2="916" y2="314" stroke="#4c1d95" stroke-width="3.5"/>
+  <line x1="830" y1="348" x2="778" y2="378" stroke="#4c1d95" stroke-width="3.5"/>
+
+  <text x="745" y="410" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#4c1d95" text-anchor="middle">|50 - 30| = 20</text>
+  <text x="1001" y="410" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#0f766e" text-anchor="middle">|30 - 20| = 10</text>
+
+  <rect x="654" y="458" width="438" height="74" rx="12" fill="#4c1d95"/>
+  <text x="873" y="490" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ddd6fe" text-anchor="middle">Low Part : High Part = 20 : 10</text>
+  <text x="873" y="518" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#5eead4" text-anchor="middle">Mix Ratio = 2 : 1</text>
+
+  <line x1="68" y1="586" x2="1132" y2="586" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="68" y="618" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#4c1d95">Verify: Final average always stays strictly between Low and High values.</text>
+  <text x="1132" y="618" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#0d9488" text-anchor="end">M.Saikat Academy</text>
+</svg>
