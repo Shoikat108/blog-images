@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <pattern id="p-ansi31-3" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#44403c" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="p-conc-3" width="38" height="38" patternUnits="userSpaceOnUse">
+      <polygon points="6,11 14,6 12,15" fill="none" stroke="#44403c" stroke-width="1.4"/>
+      <polygon points="24,28 32,23 28,33" fill="none" stroke="#44403c" stroke-width="1.4"/>
+      <circle cx="26" cy="11" r="1.4" fill="#78716c"/>
+      <circle cx="11" cy="27" r="1.4" fill="#78716c"/>
+    </pattern>
+    <pattern id="p-tile-bad" width="44" height="44" patternUnits="userSpaceOnUse" x="17" y="19">
+      <rect width="44" height="44" fill="#fef2f2"/>
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="p-tile-good" width="44" height="44" patternUnits="userSpaceOnUse" x="0" y="0">
+      <rect width="44" height="44" fill="#f0fdf4"/>
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#15803d" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="#fafaf9"/>
+  <rect x="24" y="24" width="1152" height="627" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+
+  <rect x="24" y="24" width="1152" height="84" rx="12" fill="#292524"/>
+  <rect x="24" y="88" width="1152" height="20" fill="#292524"/>
+  <rect x="48" y="42" width="124" height="46" rx="6" fill="#15803d"/>
+  <text x="110" y="71" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="800" fill="#ffffff">STEP 2</text>
+  <text x="192" y="64" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#fafaf9">Architectural Patterns, Scale &amp; Origin Points</text>
+  <text x="192" y="88" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" fill="#d6d3d1">Calibrate ANSI31, AR-CONC, and 600x600 mm User-Defined tiles with HATCHSETORIGIN</text>
+
+  <rect x="52" y="132" width="352" height="204" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="68" y="148" width="320" height="108" rx="6" fill="url(#p-ansi31-3)" stroke="#292524" stroke-width="1.5"/>
+  <rect x="78" y="158" width="112" height="26" rx="4" fill="#292524"/>
+  <text x="134" y="176" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#fafaf9">ANSI31</text>
+  <text x="68" y="282" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="800" fill="#1c1917">Masonry &amp; Brick Cut Walls</text>
+  <text x="68" y="305" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#44403c">Pattern Type: Predefined | Angle: 0</text>
+  <text x="68" y="324" font-family="monospace" font-size="13" font-weight="700" fill="#15803d">Recommended Scale: 20 to 35 (mm)</text>
+
+  <rect x="424" y="132" width="352" height="204" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="440" y="148" width="320" height="108" rx="6" fill="url(#p-conc-3)" stroke="#292524" stroke-width="1.5"/>
+  <rect x="450" y="158" width="118" height="26" rx="4" fill="#292524"/>
+  <text x="509" y="176" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#fafaf9">AR-CONC</text>
+  <text x="440" y="282" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="800" fill="#1c1917">Columns, Beams &amp; Slab Edges</text>
+  <text x="440" y="305" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#44403c">Pattern Type: Architectural AR-</text>
+  <text x="440" y="324" font-family="monospace" font-size="13" font-weight="700" fill="#15803d">Recommended Scale: 1.5 to 3.0 (mm)</text>
+
+  <rect x="796" y="132" width="352" height="204" rx="8" fill="#fafaf9" stroke="#15803d" stroke-width="2"/>
+  <rect x="812" y="148" width="320" height="108" rx="6" fill="url(#p-tile-good)" stroke="#292524" stroke-width="1.5"/>
+  <rect x="822" y="158" width="174" height="26" rx="4" fill="#15803d"/>
+  <text x="909" y="176" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">USER-DEFINED 600</text>
+  <text x="812" y="282" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="800" fill="#1c1917">Exact 600x600 mm Floor Tiles</text>
+  <text x="812" y="305" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#44403c">Double: ON | Angle: 0 | No Scale Guess</text>
+  <text x="812" y="324" font-family="monospace" font-size="13" font-weight="700" fill="#15803d">Spacing: 600.00 mm (Exact Joint)</text>
+
+  <rect x="52" y="356" width="1096" height="226" rx="10" fill="#fafaf9" stroke="#292524" stroke-width="2"/>
+  <text x="74" y="386" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="800" fill="#292524">HATCHSETORIGIN: WHY TILE ALIGNMENT MATTERS AT DOORWAYS</text>
+
+  <rect x="74" y="404" width="492" height="160" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <rect x="94" y="420" width="212" height="128" fill="url(#p-tile-bad)" stroke="#292524" stroke-width="5"/>
+  <text x="326" y="446" font-family="system-ui,Arial,sans-serif" font-size="15" font-weight="800" fill="#991b1b">Default Origin (0,0 WCS)</text>
+  <text x="326" y="472" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#44403c">Randomly splits tiles along</text>
+  <text x="326" y="492" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#44403c">every visible wall edge.</text>
+  <text x="326" y="522" font-family="system-ui,Arial,sans-serif" font-size="13" font-weight="700" fill="#991b1b">Produces ugly sliver cuts</text>
+  <text x="326" y="540" font-family="system-ui,Arial,sans-serif" font-size="13" font-weight="700" fill="#991b1b">at the room entrance.</text>
+
+  <rect x="614" y="404" width="512" height="160" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+  <g transform="translate(634,420)">
+    <rect width="212" height="128" fill="url(#p-tile-good)" stroke="#292524" stroke-width="5"/>
+    <circle cx="0" cy="128" r="7" fill="#15803d"/>
+    <circle cx="0" cy="128" r="13" fill="none" stroke="#15803d" stroke-width="2"/>
+  </g>
+  <text x="868" y="446" font-family="system-ui,Arial,sans-serif" font-size="15" font-weight="800" fill="#15803d">HATCHSETORIGIN Snap</text>
+  <text x="868" y="472" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#292524">Snap origin to entry corner.</text>
+  <text x="868" y="492" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#292524">Full 600x600 tiles start cleanly</text>
+  <text x="868" y="512" font-family="system-ui,Arial,sans-serif" font-size="13" fill="#292524">from the primary sightline.</text>
+  <rect x="868" y="526" width="230" height="26" rx="5" fill="#15803d"/>
+  <text x="983" y="544" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#ffffff">CMD: HATCHSETORIGIN</text>
+
+  <line x1="48" y1="606" x2="1152" y2="606" stroke="#e7e5e4" stroke-width="1.5"/>
+  <text x="52" y="633" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#57534e">M.Saikat Academy</text>
+  <text x="1148" y="633" text-anchor="end" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#78716c">Step 2 Spec: Patterns, Scale &amp; Tile Origins</text>
+</svg>
