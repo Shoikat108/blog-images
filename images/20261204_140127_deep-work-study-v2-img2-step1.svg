@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fffdf7"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#064e3b"/>
+  <rect x="48" y="38" width="140" height="30" rx="15" fill="#d97706"/>
+  <text x="118" y="58" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 1 DIAGRAM</text>
+  <text x="48" y="106" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#064e3b">Audit Energy Peaks &amp; Build a Weekly Time-Blocked Schedule</text>
+  <text x="48" y="138" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" fill="#4b5563">Match 90-minute peak windows to hard math/CAD, low dips to review, and protect weekly buffer slots</text>
+
+  
+  <rect x="48" y="164" width="1104" height="246" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+  <text x="74" y="196" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#064e3b">DAILY COGNITIVE ALERTNESS CURVE (TYPICAL STUDENT RHYTHM)</text>
+
+  
+  <rect x="170" y="214" width="230" height="156" rx="8" fill="#ecfdf5"/>
+  <rect x="480" y="214" width="190" height="156" rx="8" fill="#f3f4f6"/>
+  <rect x="740" y="214" width="210" height="156" rx="8" fill="#ecfdf5"/>
+  <rect x="970" y="214" width="150" height="156" rx="8" fill="#fffbeb"/>
+
+  
+  <line x1="100" y1="230" x2="1120" y2="230" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <line x1="100" y1="300" x2="1120" y2="300" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <line x1="100" y1="370" x2="1120" y2="370" stroke="#9ca3af" stroke-width="1.5"/>
+
+  <text x="88" y="235" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="end">High (5)</text>
+  <text x="88" y="305" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="end">Mid (3)</text>
+  <text x="88" y="374" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="end">Low (1)</text>
+
+  
+  <path d="M110 340 C160 250, 210 226, 285 228 C370 230, 440 326, 560 330 C650 332, 710 256, 845 250 C940 246, 1020 315, 1110 356" fill="none" stroke="#064e3b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="285" cy="228" r="7" fill="#d97706"/>
+  <circle cx="560" cy="330" r="7" fill="#6b7280"/>
+  <circle cx="845" cy="250" r="7" fill="#d97706"/>
+
+  
+  <text x="285" y="210" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#064e3b" text-anchor="middle">PEAK 1: 90m Hard Math / CAD</text>
+  <text x="575" y="356" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#4b5563" text-anchor="middle">AFTERNOON DIP: Notes &amp; Flashcards</text>
+  <text x="845" y="234" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#064e3b" text-anchor="middle">PEAK 2: 90m Problem Sets</text>
+  <text x="1045" y="236" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="middle">Wind Down</text>
+
+  
+  <text x="120" y="392" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563">07:00</text>
+  <text x="285" y="392" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#064e3b" text-anchor="middle">09:00 - 10:30</text>
+  <text x="575" y="392" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="middle">13:30 - 15:00</text>
+  <text x="845" y="392" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#064e3b" text-anchor="middle">16:30 - 18:00</text>
+  <text x="1095" y="392" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="end">21:30</text>
+
+  
+  <rect x="48" y="432" width="1104" height="174" rx="16" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="74" y="462" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#064e3b">WEEKLY TIME-BLOCK SWIMLANE (WITH PROTECTED BUFFER SLOTS)</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="74" y="480" width="136" height="44" rx="8" fill="#064e3b"/><text x="142" y="507" fill="#ffffff">MON: 90m Calc</text>
+    <rect x="224" y="480" width="136" height="44" rx="8" fill="#064e3b"/><text x="292" y="507" fill="#ffffff">TUE: 90m CAD</text>
+    <rect x="374" y="480" width="136" height="44" rx="8" fill="#064e3b"/><text x="442" y="507" fill="#ffffff">WED: 90m Mech</text>
+    <rect x="524" y="480" width="136" height="44" rx="8" fill="#064e3b"/><text x="592" y="507" fill="#ffffff">THU: 90m Calc</text>
+    <rect x="674" y="480" width="136" height="44" rx="8" fill="#064e3b"/><text x="742" y="507" fill="#ffffff">FRI: 90m Lab</text>
+    <rect x="824" y="480" width="136" height="44" rx="8" fill="#064e3b"/><text x="892" y="507" fill="#ffffff">SAT: 90m Mock</text>
+    <rect x="974" y="480" width="152" height="44" rx="8" fill="#ffffff" stroke="#064e3b" stroke-width="1.5"/><text x="1050" y="507" fill="#064e3b">SUN: 15m Retro</text>
+
+    <rect x="74" y="536" width="286" height="44" rx="8" fill="#ffffff" stroke="#a7f3d0"/><text x="217" y="563" fill="#4b5563">Low-Energy Slots: Flashcards &amp; Summaries</text>
+    <rect x="374" y="536" width="136" height="44" rx="8" fill="#d97706"/><text x="442" y="563" fill="#ffffff">BUFFER SLOT 1</text>
+    <rect x="524" y="536" width="286" height="44" rx="8" fill="#ffffff" stroke="#a7f3d0"/><text x="667" y="563" fill="#4b5563">Low-Energy Slots: Lecture Recaps</text>
+    <rect x="824" y="536" width="136" height="44" rx="8" fill="#d97706"/><text x="892" y="563" fill="#ffffff">BUFFER SLOT 2</text>
+    <rect x="974" y="536" width="152" height="44" rx="8" fill="#fffbeb" stroke="#fde68a"/><text x="1050" y="563" fill="#b45309">Rest &amp; Recharge</text>
+  </g>
+
+  <line x1="48" y1="628" x2="1152" y2="628" stroke="#d1d5db" stroke-width="1"/>
+  <text x="48" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b">M.Saikat Academy</text>
+  <text x="1152" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="end">Step 1: Energy Peaks &amp; Time-Blocking</text>
+</svg>
