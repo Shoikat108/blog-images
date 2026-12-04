@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="1144" height="619" rx="18" fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+  <text x="60" y="76" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#65a30d">STEP 4 FINAL CHECKLIST</text>
+  <text x="60" y="112" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18181b">The 5-Second Dimensional &amp; Magnitude Sanity Audit</text>
+  <g transform="translate(60,146)">
+    <rect x="0" y="0" width="660" height="122" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="20" y="28" width="44" height="44" rx="10" fill="#65a30d"/>
+    <text x="42" y="57" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="84" y="48" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Physical Sign Direction</text>
+    <text x="84" y="76" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Verify positive vs negative physics sense (exothermic, gravity, decay).</text>
+    <text x="84" y="100" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f">CHECK: Does a negative result make physical sense?</text>
+
+    <rect x="0" y="142" width="660" height="122" rx="12" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <rect x="20" y="170" width="44" height="44" rx="10" fill="#18181b"/>
+    <text x="42" y="199" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#bef264" text-anchor="middle">2</text>
+    <text x="84" y="190" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Power-of-10 Order of Magnitude</text>
+    <text x="84" y="218" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Round inputs mentally: (4 x 10^5) / (2 x 10^2) must be near 2 x 10^3.</text>
+    <text x="84" y="242" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f">TRAP: Missing brackets turns 10^3 into 10^7!</text>
+
+    <rect x="0" y="284" width="660" height="122" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="20" y="312" width="44" height="44" rx="10" fill="#65a30d"/>
+    <text x="42" y="341" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="84" y="332" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Significant Figures &amp; Replay Buffer</text>
+    <text x="84" y="360" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Match output precision to given data and tap UP arrow to inspect formula.</text>
+    <text x="84" y="384" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f">FORMAT: Write 2.00 x 10^3 (3 sig figs) + unit</text>
+  </g>
+  <g transform="translate(754,146)">
+    <rect x="0" y="0" width="386" height="406" rx="16" fill="#18181b"/>
+    <text x="26" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#bef264">FINAL LCD VERIFICATION</text>
+    <rect x="26" y="56" width="334" height="148" rx="10" fill="#dce5d5" stroke="#65a30d" stroke-width="2"/>
+    <text x="42" y="82" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b">D  Math   SCI 3</text>
+    <text x="42" y="114" font-family="monospace" font-size="15" fill="#18181b">(4.2x10^5)/(2.1x10^2)</text>
+    <text x="342" y="176" font-family="monospace" font-size="26" font-weight="bold" fill="#18181b" text-anchor="end">2.00 x 10^3</text>
+    <rect x="26" y="226" width="334" height="152" rx="10" fill="#27272a" stroke="#3f3f46" stroke-width="1.5"/>
+    <text x="46" y="260" font-family="monospace" font-size="15" font-weight="bold" fill="#bef264">[PASS] Sign: Positive (+)</text>
+    <text x="46" y="294" font-family="monospace" font-size="15" font-weight="bold" fill="#bef264">[PASS] Scale: 10^3 Confirmed</text>
+    <text x="46" y="328" font-family="monospace" font-size="15" font-weight="bold" fill="#bef264">[PASS] Digits: 3 Sig Figs</text>
+    <text x="46" y="360" font-family="monospace" font-size="14" fill="#d4d4d8">Ready to transcribe on sheet</text>
+  </g>
+  <line x1="60" y1="594" x2="1140" y2="594" stroke="#e4e4e7" stroke-width="2"/>
+  <text x="60" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18181b">Step 4: Dimensional &amp; Order-of-Magnitude Audit</text>
+  <text x="1140" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#65a30d" text-anchor="end">M.Saikat Academy</text>
+</svg>
