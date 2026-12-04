@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="smallGrid4" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.7" opacity="0.32" />
+    </pattern>
+    <pattern id="majorGrid4" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#smallGrid4)" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.16" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad4)" />
+  <rect width="1200" height="675" fill="url(#majorGrid4)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1.2" />
+  <text x="26" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">OVERVIEW</text>
+  <text x="118" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">2D RATIOS</text>
+  <text x="218" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">CIRCLES</text>
+  <rect x="290" y="5" width="88" height="22" rx="4" fill="#0f294a" stroke="#38bdf8" stroke-width="1" />
+  <text x="334" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#38bdf8">3D SOLIDS</text>
+  <text x="398" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">10-SEC AUDIT</text>
+  <text x="1182" y="20" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748b">STEP 3 / 4 | 3D MENSURATION</text>
+
+  
+  <g transform="translate(1148, 76)">
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45" />
+    <text x="0" y="-31" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#facc15">N</text>
+    <text x="0" y="38" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">S</text>
+    <text x="34" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">E</text>
+    <text x="-34" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">W</text>
+    <rect x="-17" y="-17" width="34" height="34" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1.4" />
+    <text x="0" y="4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#e0f2fe">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 592)">
+    <line x1="0" y1="0" x2="0" y2="-36" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-40 -4,-33 4,-33" fill="#10b981" />
+    <text x="0" y="-44" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">Y</text>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="40,0 33,-4 33,4" fill="#ef4444" />
+    <text x="46" y="4" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#ef4444">X</text>
+    <line x1="0" y1="0" x2="22" y2="-22" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="3,2" />
+    <text x="29" y="-25" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">Z</text>
+    <circle cx="0" cy="0" r="3" fill="#f8fafc" />
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="28.5" font-weight="800" fill="#facc15" letter-spacing="0.5">STEP 3: 3D PRISM, CYLINDER, CONE &amp; SPHERE VOLUMES</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.8" font-weight="700">
+    <tspan fill="#38bdf8">LINKED SOLID RATIOS  |  </tspan>
+    <tspan fill="#f8fafc">BASE×HEIGHT · 1:3 CONE · 2:3 SPHERE · k² VS k³ SCALING</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">1. PRISM &amp; CYLINDER UNIVERSAL BASE RULE</text>
+  <line x1="98" y1="167" x2="556" y2="167" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(132, 188)">
+    <rect x="10" y="14" width="76" height="86" fill="#13294b" stroke="#38bdf8" stroke-width="2" />
+    <ellipse cx="48" cy="14" rx="38" ry="11" fill="#1c2541" stroke="#38bdf8" stroke-width="1.8" />
+    <ellipse cx="48" cy="100" rx="38" ry="11" fill="#0b132b" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="48" y1="14" x2="86" y2="14" stroke="#facc15" stroke-width="1.6" />
+    <text x="67" y="10" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#facc15">r</text>
+    <text x="98" y="62" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#10b981">h</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="13" fill="#e2e8f0">
+    <text x="262" y="204" fill="#38bdf8" font-weight="700">Any Prism:</text>
+    <text x="352" y="204">V = Base Area × h</text>
+    <text x="262" y="232" fill="#38bdf8" font-weight="700">LSA      :</text>
+    <text x="352" y="232">Base Perimeter × h</text>
+    <text x="262" y="260" fill="#38bdf8" font-weight="700">Cyl Vol  :</text>
+    <text x="352" y="260" fill="#facc15" font-weight="700">V = πr²h</text>
+    <text x="262" y="288" fill="#38bdf8" font-weight="700">Cyl TSA  :</text>
+    <text x="352" y="288">2πr(r + h)</text>
+  </g>
+  <rect x="147" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">UNIFORM SOLIDS: ALWAYS BASE AREA × HEIGHT</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">2. 1:3 CONE-TO-CYLINDER RATIO (SAME r, h)</text>
+  <line x1="622" y1="167" x2="1080" y2="167" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(646, 186)">
+    <rect x="12" y="14" width="80" height="88" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3" />
+    <ellipse cx="52" cy="14" rx="40" ry="10" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3" />
+    <polygon points="52,14 12,102 92,102" fill="#13294b" stroke="#38bdf8" stroke-width="2" />
+    <ellipse cx="52" cy="102" rx="40" ry="10" fill="#0b132b" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="52" y1="14" x2="52" y2="102" stroke="#10b981" stroke-width="1.6" stroke-dasharray="3,2" />
+    <text x="44" y="64" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#10b981">h</text>
+    <text x="80" y="56" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">l</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="12.8" fill="#e2e8f0">
+    <text x="772" y="204" fill="#38bdf8" font-weight="700">Volume  :</text>
+    <text x="850" y="204" fill="#facc15" font-weight="700">V = (1/3)πr²h</text>
+    <text x="772" y="232" fill="#38bdf8" font-weight="700">Slant l :</text>
+    <text x="850" y="232">√(r² + h²)  (Triplet!)</text>
+    <text x="772" y="260" fill="#38bdf8" font-weight="700">CSA     :</text>
+    <text x="850" y="260">πrl</text>
+    <text x="772" y="288" fill="#38bdf8" font-weight="700">Pyramid :</text>
+    <text x="850" y="288">(1/3) × Base Area × h</text>
+  </g>
+  <rect x="671" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">POINTED SOLIDS = 1/3 OF PARENT PRISM/CYLINDER</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">3. ARCHIMEDES 1 : 2 : 3 RATIO (WHEN h = 2r)</text>
+  <line x1="98" y1="413" x2="556" y2="413" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(132, 434)">
+    <rect x="10" y="10" width="84" height="84" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" />
+    <circle cx="52" cy="52" r="42" fill="#13294b" stroke="#10b981" stroke-width="2.2" />
+    <ellipse cx="52" cy="52" rx="42" ry="12" fill="none" stroke="#10b981" stroke-width="1.2" stroke-dasharray="4,3" />
+    <line x1="52" y1="52" x2="94" y2="52" stroke="#facc15" stroke-width="1.6" />
+    <text x="72" y="47" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">r</text>
+    <text x="52" y="112" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#94a3b8">h = 2r</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="12.8" fill="#e2e8f0">
+    <text x="258" y="446" fill="#38bdf8" font-weight="700">Ratio     :</text>
+    <text x="352" y="446" fill="#facc15" font-weight="700">Cone : Sphere : Cyl = 1:2:3</text>
+    <text x="258" y="474" fill="#38bdf8" font-weight="700">Sphere V  :</text>
+    <text x="352" y="474">(4/3)πr³ = (2/3)V_cyl</text>
+    <text x="258" y="502" fill="#38bdf8" font-weight="700">Sphere SA :</text>
+    <text x="352" y="502">4πr² (= Cylinder LSA)</text>
+    <text x="258" y="530" fill="#38bdf8" font-weight="700">Hemisphere:</text>
+    <text x="352" y="530">V=(2/3)πr³ | TSA=3πr²</text>
+  </g>
+  <rect x="147" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">SPHERE VOL = 2/3 OF CIRCUMSCRIBING CYLINDER</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">4. SURFACE AREA (k²) VS VOLUME (k³) SCALING</text>
+  <line x1="622" y1="413" x2="1080" y2="413" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <rect x="626" y="424" width="450" height="24" rx="4" fill="#13294b" />
+  <text x="642" y="440" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">LINEAR (k)</text>
+  <text x="768" y="440" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">AREA (k²)</text>
+  <text x="900" y="440" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">VOLUME (k³)</text>
+  <g font-family="Consolas, monospace" font-size="12.8" fill="#e2e8f0">
+    <text x="642" y="468" fill="#facc15" font-weight="700">×2 (+100%)</text>
+    <text x="768" y="468">×4 (+300%)</text>
+    <text x="900" y="468" fill="#10b981" font-weight="700">×8 (+700%)</text>
+    <line x1="626" y1="477" x2="1076" y2="477" stroke="#1e3a5f" stroke-width="0.8" />
+
+    <text x="642" y="496" fill="#facc15" font-weight="700">×1.1 (+10%)</text>
+    <text x="768" y="496">×1.21 (+21%)</text>
+    <text x="900" y="496" fill="#10b981" font-weight="700">×1.331 (+33.1%)</text>
+    <line x1="626" y1="505" x2="1076" y2="505" stroke="#1e3a5f" stroke-width="0.8" />
+
+    <text x="642" y="524" fill="#facc15" font-weight="700">×1.2 (+20%)</text>
+    <text x="768" y="524">×1.44 (+44%)</text>
+    <text x="900" y="524" fill="#10b981" font-weight="700">×1.728 (+72.8%)</text>
+    <line x1="626" y1="533" x2="1076" y2="533" stroke="#1e3a5f" stroke-width="0.8" />
+
+    <text x="642" y="551" fill="#facc15" font-weight="700">×0.5 (-50%)</text>
+    <text x="768" y="551">×0.25 (-75%)</text>
+    <text x="900" y="551" fill="#10b981" font-weight="700">×0.125 (-87.5%)</text>
+  </g>
+  <rect x="671" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">NEVER RE-CALCULATE π FOR % CHANGE QUESTIONS</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" opacity="0.55" />
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#38bdf8">COMMAND:</text>
+  <text x="92" y="637" font-family="Consolas, monospace" font-size="12.5" fill="#f8fafc">PRISM_VOL(B*h)  |  CONE_1_3  |  SPHERE_2_3  |  SCALE_LAW(k,k^2,k^3)</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0" letter-spacing="0.6">M.Saikat Academy</text>
+</svg>
