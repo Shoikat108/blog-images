@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs>
+  <pattern id="g2" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#dbeafe" stroke-width="1"/>
+  </pattern>
+  <marker id="arB2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arR2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+</defs>
+<rect width="1200" height="675" fill="#ffffff"/>
+<rect width="1200" height="675" fill="url(#g2)"/>
+<rect x="28" y="24" width="1144" height="627" fill="none" stroke="#cbd5e1" stroke-width="2" rx="12"/>
+
+<text x="60" y="76" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#111827">Step 1: Replace Every Support with Exact Reactions</text>
+<text x="60" y="106" font-family="Arial,sans-serif" font-size="17" fill="#475569">Count degrees of constrained motion to place the exact reaction arrows on your Free-Body Diagram</text>
+
+
+<rect x="60" y="132" width="340" height="465" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="60" y="132" width="340" height="46" rx="10" fill="#991b1b"/>
+<text x="230" y="161" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">1. ROLLER SUPPORT</text>
+<text x="230" y="202" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">PHYSICAL SYMBOL</text>
+<rect x="150" y="220" width="170" height="20" fill="#1f2937"/>
+<circle cx="170" cy="254" r="13" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="130" y1="269" x2="230" y2="269" stroke="#475569" stroke-width="3"/>
+<text x="230" y="318" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">FBD REPLACEMENT (1 UNKNOWN)</text>
+<rect x="150" y="346" width="170" height="20" fill="#1f2937"/>
+<line x1="170" y1="452" x2="170" y2="372" stroke="#1d4ed8" stroke-width="4.5" marker-end="url(#arB2)"/>
+<text x="195" y="425" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#1d4ed8">Ry</text>
+<rect x="82" y="486" width="296" height="90" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="230" y="514" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#991b1b" text-anchor="middle">1 Perpendicular Force</text>
+<text x="230" y="540" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">Free to roll horizontally and</text>
+<text x="230" y="560" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">rotate; resists normal push only.</text>
+
+
+<rect x="430" y="132" width="340" height="465" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="430" y="132" width="340" height="46" rx="10" fill="#991b1b"/>
+<text x="600" y="161" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">2. PIN / HINGE SUPPORT</text>
+<text x="600" y="202" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">PHYSICAL SYMBOL</text>
+<rect x="530" y="220" width="170" height="20" fill="#1f2937"/>
+<polygon points="550,240 532,272 568,272" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="550" cy="240" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="510" y1="274" x2="590" y2="274" stroke="#475569" stroke-width="3"/>
+<text x="600" y="318" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">FBD REPLACEMENT (2 UNKNOWNS)</text>
+<rect x="530" y="346" width="170" height="20" fill="#1f2937"/>
+<line x1="458" y1="356" x2="522" y2="356" stroke="#1d4ed8" stroke-width="4.5" marker-end="url(#arB2)"/>
+<line x1="548" y1="452" x2="548" y2="372" stroke="#1d4ed8" stroke-width="4.5" marker-end="url(#arB2)"/>
+<text x="485" y="340" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#1d4ed8" text-anchor="middle">Rx</text>
+<text x="572" y="425" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#1d4ed8">Ry</text>
+<rect x="452" y="486" width="296" height="90" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="600" y="514" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#991b1b" text-anchor="middle">2 Orthogonal Forces (Rx + Ry)</text>
+<text x="600" y="540" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">Blocks X and Y translation;</text>
+<text x="600" y="560" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">free to rotate around the pin.</text>
+
+
+<rect x="800" y="132" width="340" height="465" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="800" y="132" width="340" height="46" rx="10" fill="#991b1b"/>
+<text x="970" y="161" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">3. FIXED WALL SUPPORT</text>
+<text x="970" y="202" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">PHYSICAL SYMBOL</text>
+<rect x="880" y="208" width="22" height="72" fill="#94a3b8" stroke="#1f2937" stroke-width="2"/>
+<rect x="902" y="232" width="165" height="22" fill="#1f2937"/>
+<text x="970" y="318" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">FBD REPLACEMENT (3 UNKNOWNS)</text>
+<rect x="915" y="346" width="160" height="20" fill="#1f2937"/>
+<line x1="836" y1="356" x2="907" y2="356" stroke="#1d4ed8" stroke-width="4.5" marker-end="url(#arB2)"/>
+<line x1="922" y1="452" x2="922" y2="372" stroke="#1d4ed8" stroke-width="4.5" marker-end="url(#arB2)"/>
+<path d="M 902 325 A 36 36 0 1 0 902 387" fill="none" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arR2)"/>
+<text x="865" y="342" font-family="Arial,sans-serif" font-size="20" font-weight="800" fill="#1d4ed8" text-anchor="middle">Rx</text>
+<text x="944" y="425" font-family="Arial,sans-serif" font-size="20" font-weight="800" fill="#1d4ed8">Ry</text>
+<text x="868" y="408" font-family="Arial,sans-serif" font-size="20" font-weight="800" fill="#dc2626">M</text>
+<rect x="822" y="486" width="296" height="90" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="970" y="514" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#991b1b" text-anchor="middle">Rx + Ry + Moment M</text>
+<text x="970" y="540" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">Prevents X, Y translation and</text>
+<text x="970" y="560" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">resists bending rotation.</text>
+
+<text x="60" y="636" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#475569">Support Constraint Chart (2D Rigid Bodies)</text>
+<text x="1140" y="636" font-family="Arial,sans-serif" font-size="15" font-weight="800" fill="#991b1b" text-anchor="end">M.Saikat Academy</text>
+</svg>
