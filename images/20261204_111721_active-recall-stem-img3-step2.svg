@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="gridSmall3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.55" opacity="0.45"/>
+    </pattern>
+    <pattern id="gridMajor3" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#gridSmall3)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad3)"/>
+  <rect width="1200" height="675" fill="url(#gridMajor3)"/>
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f"/>
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1"/>
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <text x="24" y="20" fill="#94a3b8">OVERVIEW</text>
+    <text x="114" y="20" fill="#94a3b8">RECALL</text>
+    <rect x="180" y="5" width="128" height="22" rx="4" fill="#132544" stroke="#38bdf8" stroke-width="1"/>
+    <text x="244" y="20" text-anchor="middle" fill="#38bdf8">STEP 2: FSRS-CAL</text>
+    <text x="330" y="20" fill="#94a3b8">INTERLEAVE</text>
+    <text x="426" y="20" fill="#94a3b8">RAG-AUDIT</text>
+    <text x="1184" y="20" text-anchor="end" fill="#64748b">SPACING ENGINE // SHEET 02</text>
+  </g>
+
+  
+  <g transform="translate(1118, 42)">
+    <circle cx="32" cy="32" r="28" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+    <text x="32" y="9" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#38bdf8">N</text>
+    <text x="32" y="61" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">S</text>
+    <text x="58" y="35" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">E</text>
+    <text x="6" y="35" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">W</text>
+    <rect x="16" y="16" width="32" height="32" rx="3" fill="#132544" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="32" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 560)" font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <line x1="12" y1="36" x2="12" y2="4" stroke="#10b981" stroke-width="2"/>
+    <polygon points="12,0 8,8 16,8" fill="#10b981"/>
+    <text x="18" y="10" fill="#10b981">Y</text>
+    <line x1="12" y1="36" x2="46" y2="36" stroke="#f43f5e" stroke-width="2"/>
+    <polygon points="50,36 42,32 42,40" fill="#f43f5e"/>
+    <text x="53" y="40" fill="#f43f5e">X</text>
+    <line x1="12" y1="36" x2="-2" y2="48" stroke="#38bdf8" stroke-width="2"/>
+    <text x="-10" y="54" fill="#38bdf8">Z</text>
+    <circle cx="12" cy="36" r="2.5" fill="#facc15"/>
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#facc15" letter-spacing="0.6">STEP 2: 1-3-7-21-45 SPACED REPETITION CALENDAR</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="16" font-weight="700">
+    <tspan fill="#38bdf8">MEMORY CONSOLIDATION</tspan>
+    <tspan fill="#f8fafc">  |  Leitner Boxes, Anki FSRS Calibration &amp; Exam Countdown Buffer</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">A. EBBINGHAUS DECAY VS. 1-3-7-21-45</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <line x1="130" y1="286" x2="544" y2="286" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="130" y1="182" x2="130" y2="286" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="130" y1="202" x2="544" y2="202" stroke="#10b981" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="124" y="206" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" fill="#10b981">90%</text>
+  <text x="124" y="246" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" fill="#94a3b8">50%</text>
+  <text x="124" y="288" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" fill="#94a3b8">0%</text>
+  
+  <path d="M 130 188 Q 180 264 260 276 T 536 282" fill="none" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="415" y="274" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#fda4af">Unreviewed (&lt;20%)</text>
+  
+  <path d="M 130 188 Q 152 224 170 232 L 170 188 Q 204 216 234 222 L 234 188 Q 278 210 318 214 L 318 188 Q 376 204 426 208 L 426 188 Q 486 198 536 202" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#e0f2fe" text-anchor="middle">
+    <circle cx="170" cy="188" r="3.5" fill="#facc15"/><text x="170" y="301">D1</text>
+    <circle cx="234" cy="188" r="3.5" fill="#facc15"/><text x="234" y="301">D3</text>
+    <circle cx="318" cy="188" r="3.5" fill="#facc15"/><text x="318" y="301">D7</text>
+    <circle cx="426" cy="188" r="3.5" fill="#facc15"/><text x="426" y="301">D21</text>
+    <circle cx="536" cy="202" r="3.5" fill="#10b981"/><text x="536" y="301">D45</text>
+  </g>
+  
+  <rect x="142" y="314" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">1. 1-3-7-21-45 RETENTION CURVE</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">B. 5-BOX LEITNER PROMOTION ENGINE</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Consolas, monospace" font-weight="700" text-anchor="middle">
+    <rect x="626" y="196" width="76" height="58" rx="5" fill="#132544" stroke="#facc15" stroke-width="1.5"/>
+    <text x="664" y="219" font-size="12" fill="#facc15">BOX 1</text>
+    <text x="664" y="239" font-size="11" fill="#e0f2fe">1 Day</text>
+
+    <rect x="719" y="196" width="76" height="58" rx="5" fill="#132544" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="757" y="219" font-size="12" fill="#38bdf8">BOX 2</text>
+    <text x="757" y="239" font-size="11" fill="#e0f2fe">3 Days</text>
+
+    <rect x="812" y="196" width="76" height="58" rx="5" fill="#132544" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="850" y="219" font-size="12" fill="#38bdf8">BOX 3</text>
+    <text x="850" y="239" font-size="11" fill="#e0f2fe">7 Days</text>
+
+    <rect x="905" y="196" width="76" height="58" rx="5" fill="#132544" stroke="#10b981" stroke-width="1.4"/>
+    <text x="943" y="219" font-size="12" fill="#10b981">BOX 4</text>
+    <text x="943" y="239" font-size="11" fill="#e0f2fe">21 Days</text>
+
+    <rect x="998" y="196" width="78" height="58" rx="5" fill="#0d3a36" stroke="#10b981" stroke-width="1.6"/>
+    <text x="1037" y="219" font-size="12" fill="#a7f3d0">BOX 5</text>
+    <text x="1037" y="239" font-size="11" fill="#e0f2fe">45 Days</text>
+  </g>
+  
+  <g stroke="#10b981" stroke-width="1.6">
+    <line x1="702" y1="225" x2="714" y2="225"/><line x1="795" y1="225" x2="807" y2="225"/>
+    <line x1="888" y1="225" x2="900" y2="225"/><line x1="981" y1="225" x2="993" y2="225"/>
+  </g>
+  <polygon points="719,225 712,221 712,229" fill="#10b981"/>
+  <polygon points="812,225 805,221 805,229" fill="#10b981"/>
+  <polygon points="905,225 898,221 898,229" fill="#10b981"/>
+  <polygon points="998,225 991,221 991,229" fill="#10b981"/>
+  <text x="851" y="186" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">CORRECT RECALL -&gt; PROMOTE +1 BOX</text>
+  
+  <path d="M 943 254 L 943 278 L 664 278 L 664 260" fill="none" stroke="#f43f5e" stroke-width="1.8"/>
+  <polygon points="664,254 660,262 668,262" fill="#f43f5e"/>
+  <text x="804" y="295" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#fda4af">ANY MISSED CARD -&gt; IMMEDIATE RESET TO BOX 1</text>
+  
+  <rect x="666" y="314" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">2. LEITNER BOX PROMOTION RULES</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">C. ANKI FSRS PARAMETER CONFIG</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <rect x="102" y="422" width="450" height="24" fill="#132544"/>
+  <text x="114" y="438" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">SETTING</text>
+  <text x="308" y="438" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">STEM VALUE</text>
+  <text x="430" y="438" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">PURPOSE</text>
+
+  <g font-family="Consolas, monospace" font-size="11">
+    <line x1="102" y1="446" x2="552" y2="446" stroke="#1e3a5f"/>
+    <text x="114" y="464" fill="#e0f2fe">Desired Retention</text><text x="308" y="464" fill="#10b981" font-weight="700">0.90 - 0.92</text><text x="430" y="464" fill="#94a3b8">Optimal load</text>
+    <line x1="102" y1="472" x2="552" y2="472" stroke="#1e3a5f"/>
+    <text x="114" y="490" fill="#e0f2fe">Learning Steps</text><text x="308" y="490" fill="#facc15" font-weight="700">15m  1d</text><text x="430" y="490" fill="#94a3b8">Clean graduation</text>
+    <line x1="102" y1="498" x2="552" y2="498" stroke="#1e3a5f"/>
+    <text x="114" y="516" fill="#e0f2fe">New Cards / Day</text><text x="308" y="516" fill="#38bdf8" font-weight="700">20 - 30</text><text x="430" y="516" fill="#94a3b8">Zero backlog</text>
+    <line x1="102" y1="524" x2="552" y2="524" stroke="#1e3a5f"/>
+    <text x="114" y="542" fill="#e0f2fe">Weight Optimize</text><text x="308" y="542" fill="#10b981" font-weight="700">Every 30d</text><text x="430" y="542" fill="#94a3b8">Fits your curve</text>
+  </g>
+  
+  <rect x="142" y="560" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">3. ANKI FSRS CALIBRATION</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">D. EXAM COUNTDOWN BUFFER TIMELINE</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Consolas, monospace" text-anchor="middle">
+    <rect x="626" y="428" width="106" height="74" rx="5" fill="#132544" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="679" y="447" font-size="11.5" font-weight="700" fill="#38bdf8">T-30 to T-15</text>
+    <text x="679" y="466" font-size="10" fill="#e0f2fe">Full FSRS</text>
+    <text x="679" y="481" font-size="10" fill="#94a3b8">25 New/Day</text>
+
+    <rect x="740" y="428" width="106" height="74" rx="5" fill="#132544" stroke="#facc15" stroke-width="1.3"/>
+    <text x="793" y="447" font-size="11.5" font-weight="700" fill="#facc15">T-14 to T-8</text>
+    <text x="793" y="466" font-size="10" fill="#e0f2fe">Mock 1 +</text>
+    <text x="793" y="481" font-size="10" fill="#94a3b8">Patch Gaps</text>
+
+    <rect x="854" y="428" width="106" height="74" rx="5" fill="#3b1627" stroke="#f43f5e" stroke-width="1.4"/>
+    <text x="907" y="447" font-size="11.5" font-weight="700" fill="#fda4af">T-7 to T-2</text>
+    <text x="907" y="466" font-size="10" fill="#ffe4e6">Freeze New</text>
+    <text x="907" y="481" font-size="10" fill="#fda4af">Filtered Deck</text>
+
+    <rect x="968" y="428" width="108" height="74" rx="5" fill="#0d3a36" stroke="#10b981" stroke-width="1.4"/>
+    <text x="1022" y="447" font-size="11.5" font-weight="700" fill="#a7f3d0">DAY -1</text>
+    <text x="1022" y="466" font-size="10" fill="#e0f2fe">30m Scan</text>
+    <text x="1022" y="481" font-size="10" fill="#a7f3d0">8h Sleep</text>
+  </g>
+  <rect x="626" y="514" width="450" height="30" rx="4" fill="#070d1f" stroke="#38bdf8"/>
+  <text x="851" y="533" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#e0f2fe">Filtered Query: prop:lapses&gt;1 OR tag:red-sprint</text>
+  
+  <rect x="666" y="560" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">4. 7-DAY EXAM COUNTDOWN BUFFER</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f"/>
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1"/>
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <tspan fill="#facc15">COMMAND:</tspan>
+    <tspan fill="#38bdf8">  FSRS_ENABLE   |   RETENTION=0.90   |   LEITNER_B1_B5   |   FILTERED_DECK_T7   |   PROP:LAPSES&gt;1</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050a18"/>
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe" letter-spacing="0.8">M.Saikat Academy</text>
+</svg>
