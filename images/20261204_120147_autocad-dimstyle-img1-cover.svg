@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="bpGrid1" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.22" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad1)" />
+  <rect width="1200" height="675" fill="url(#bpGrid1)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <rect x="12" y="5" width="84" height="22" rx="4" fill="#10b981" />
+  <text x="54" y="20" fill="#070d1f" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">ANNOTATE</text>
+  <text x="136" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">HOME</text>
+  <text x="206" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">DIMENSIONS</text>
+  <text x="292" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">LAYOUT</text>
+  <text x="366" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">VIEWPORTS</text>
+  <text x="1182" y="20" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">STYLE: MS_ARCH_ANNO | SCALE: 1:100</text>
+
+  
+  <g transform="translate(1148, 76)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,3" opacity="0.65" />
+    <text x="0" y="-37" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">N</text>
+    <text x="0" y="45" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">S</text>
+    <text x="41" y="4" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">E</text>
+    <text x="-41" y="4" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">W</text>
+    <rect x="-18" y="-18" width="36" height="36" rx="3" fill="#132240" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="0" y="4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 594)">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="36,-3 42,0 36,3" fill="#ef4444" />
+    <text x="46" y="4" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <line x1="0" y1="0" x2="0" y2="-36" stroke="#10b981" stroke-width="2" />
+    <polygon points="-3,-36 0,-42 3,-36" fill="#10b981" />
+    <text x="-4" y="-46" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700">Y</text>
+    <line x1="0" y1="0" x2="18" y2="-16" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="2,2" />
+    <text x="22" y="-18" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+    <rect x="-4" y="-4" width="8" height="8" fill="#0b132b" stroke="#f8fafc" stroke-width="1.2" />
+  </g>
+
+  
+  <text x="589" y="76" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" letter-spacing="0.8">AUTOCAD DIMENSION STYLES &amp; ANNOTATIVE SCALING</text>
+  <text x="589" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" text-anchor="middle">
+    <tspan fill="#38bdf8">CRISP DRAWINGS IN 4 STEPS</tspan>
+    <tspan fill="#f8fafc">  |  UNITS, STYLES, VIEWPORTS &amp; SPEED-DIMENSIONING</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1b36" fill-opacity="0.92" stroke="#10b981" stroke-width="2" />
+  <text x="100" y="157" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">STEP 1: ANNOTATIVE TEXT &amp; DIMENSION STYLE</text>
+  <line x1="100" y1="165" x2="554" y2="165" stroke="#1e3a5f" stroke-width="1" />
+
+  
+  <rect x="102" y="178" width="212" height="118" rx="5" fill="#081226" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="114" y="198" fill="#38bdf8" font-family="Consolas, monospace" font-size="12" font-weight="700">UNITS + STYLE</text>
+  <text x="114" y="218" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">Metric: Decimal 0.00 mm</text>
+  <text x="114" y="236" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12">Imperial: Arch 0&apos;-0 1/4&quot;</text>
+  <text x="114" y="256" fill="#10b981" font-family="Consolas, monospace" font-size="11.5" font-weight="700">Font: Arial / Romans</text>
+  <text x="114" y="274" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700">Paper Height: 2.5 mm</text>
+
+  <line x1="316" y1="237" x2="342" y2="237" stroke="#10b981" stroke-width="2" />
+  <polygon points="340,232 349,237 340,242" fill="#10b981" />
+
+  <rect x="352" y="178" width="200" height="118" rx="5" fill="#081226" stroke="#10b981" stroke-width="1.2" />
+  <text x="364" y="198" fill="#10b981" font-family="Consolas, monospace" font-size="12" font-weight="700">DIMSTYLE MASTER</text>
+  <text x="364" y="220" fill="#f8fafc" font-family="Consolas, monospace" font-size="12" font-weight="700">MS_ARCH_ANNO</text>
+  <rect x="364" y="232" width="14" height="14" rx="2" fill="#10b981" />
+  <path d="M 367 239 L 370 242 L 375 235" fill="none" stroke="#070d1f" stroke-width="2" />
+  <text x="385" y="243" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Annotative Checked</text>
+  
+  <polygon points="374,284 390,262 390,284" fill="#38bdf8" opacity="0.85" />
+  <polygon points="390,284 402,268 402,284" fill="#facc15" opacity="0.9" />
+  <text x="412" y="279" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">Auto-Scale ON</text>
+
+  <rect x="132" y="312" width="390" height="26" rx="13" fill="#38bdf8" />
+  <text x="327" y="329" fill="#070d1f" font-family="Consolas, monospace" font-size="12" font-weight="800" text-anchor="middle">UNITS + STYLE (2.5 MM) &gt; MS_ARCH_ANNO</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1b36" fill-opacity="0.92" stroke="#10b981" stroke-width="2" />
+  <text x="624" y="157" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">STEP 2: TICKS, EXTENSION LINES &amp; PRECISION</text>
+  <line x1="624" y1="165" x2="1078" y2="165" stroke="#1e3a5f" stroke-width="1" />
+
+  
+  <rect x="626" y="178" width="450" height="118" rx="5" fill="#081226" stroke="#38bdf8" stroke-width="1.2" />
+  
+  <rect x="676" y="264" width="210" height="18" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5" />
+  
+  <line x1="676" y1="252" x2="676" y2="196" stroke="#38bdf8" stroke-width="1.5" />
+  <line x1="886" y1="252" x2="886" y2="196" stroke="#38bdf8" stroke-width="1.5" />
+  
+  <line x1="664" y1="210" x2="898" y2="210" stroke="#10b981" stroke-width="1.8" />
+  
+  <line x1="669" y1="217" x2="683" y2="203" stroke="#facc15" stroke-width="3" />
+  <line x1="879" y1="217" x2="893" y2="203" stroke="#facc15" stroke-width="3" />
+  
+  <text x="781" y="203" fill="#f8fafc" font-family="Consolas, monospace" font-size="14" font-weight="700" text-anchor="middle">3500</text>
+  
+  <text x="915" y="199" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700">Tick: 2.0 mm</text>
+  <text x="915" y="219" fill="#10b981" font-family="Consolas, monospace" font-size="11.5" font-weight="700">Extend: 1.5 mm</text>
+  <text x="915" y="239" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5" font-weight="700">Offset: 2.0 mm</text>
+  <text x="915" y="259" fill="#e0f2fe" font-family="Consolas, monospace" font-size="11">Zero Suppress: ON</text>
+  <text x="915" y="278" fill="#94a3b8" font-family="Consolas, monospace" font-size="10.5">3500.00 -&gt; 3500</text>
+
+  <rect x="656" y="312" width="390" height="26" rx="13" fill="#38bdf8" />
+  <text x="851" y="329" fill="#070d1f" font-family="Consolas, monospace" font-size="12" font-weight="800" text-anchor="middle">OBLIQUE 2.0 MM | EXT 1.5 | OFFSET 2.0 MM</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1b36" fill-opacity="0.92" stroke="#10b981" stroke-width="2" />
+  <text x="100" y="403" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">STEP 3: MULTI-SCALE VIEWPORT CONTROLS</text>
+  <line x1="100" y1="411" x2="554" y2="411" stroke="#1e3a5f" stroke-width="1" />
+
+  
+  <rect x="102" y="424" width="212" height="118" rx="5" fill="#081226" stroke="#38bdf8" stroke-width="1.4" />
+  <text x="114" y="443" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5" font-weight="700">VIEWPORT A: 1:100 PLAN</text>
+  <rect x="132" y="460" width="146" height="52" fill="none" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="132" y1="452" x2="278" y2="452" stroke="#10b981" stroke-width="1.4" />
+  <text x="205" y="448" fill="#f8fafc" font-family="Consolas, monospace" font-size="11" text-anchor="middle">12000</text>
+  <text x="205" y="531" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">Plotted Text = 2.5 mm</text>
+
+  <rect x="334" y="424" width="218" height="118" rx="5" fill="#081226" stroke="#facc15" stroke-width="1.4" />
+  <text x="346" y="443" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700">VIEWPORT B: 1:50 DETAIL</text>
+  <rect x="364" y="462" width="156" height="48" fill="none" stroke="#94a3b8" stroke-width="2" />
+  <line x1="364" y1="452" x2="520" y2="452" stroke="#10b981" stroke-width="1.6" />
+  <text x="442" y="448" fill="#f8fafc" font-family="Consolas, monospace" font-size="11" text-anchor="middle">2400</text>
+  <text x="442" y="531" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">ANNOALLVISIBLE = 0</text>
+
+  <rect x="132" y="558" width="390" height="26" rx="13" fill="#38bdf8" />
+  <text x="327" y="575" fill="#070d1f" font-family="Consolas, monospace" font-size="12" font-weight="800" text-anchor="middle">CANNOSCALE | OBJECTSCALE | HIDE WRONG SCALES</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1b36" fill-opacity="0.92" stroke="#10b981" stroke-width="2" />
+  <text x="624" y="403" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">STEP 4: SPEED-DIMENSION &amp; FIX OVERLAPS</text>
+  <line x1="624" y1="411" x2="1078" y2="411" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="424" width="450" height="118" rx="5" fill="#081226" stroke="#38bdf8" stroke-width="1.2" />
+  
+  <line x1="646" y1="444" x2="906" y2="444" stroke="#facc15" stroke-width="1.5" />
+  <text x="776" y="439" fill="#facc15" font-family="Consolas, monospace" font-size="11" text-anchor="middle">OVERALL (DIMBASELINE)</text>
+  <line x1="646" y1="468" x2="906" y2="468" stroke="#10b981" stroke-width="1.5" />
+  <line x1="732" y1="462" x2="732" y2="474" stroke="#10b981" stroke-width="1.5" />
+  <line x1="818" y1="462" x2="818" y2="474" stroke="#10b981" stroke-width="1.5" />
+  <text x="689" y="463" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">1200</text>
+  <text x="775" y="463" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">1500</text>
+  <text x="862" y="463" fill="#f8fafc" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">1200</text>
+  
+  <rect x="646" y="488" width="260" height="16" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5" />
+  <circle cx="646" cy="488" r="3.5" fill="#10b981" />
+  <circle cx="732" cy="488" r="3.5" fill="#10b981" />
+  <circle cx="818" cy="488" r="3.5" fill="#10b981" />
+  <circle cx="906" cy="488" r="3.5" fill="#10b981" />
+  <text x="776" y="528" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" text-anchor="middle">Equal Gaps (DIMSPACE) + Smart Gaps (DIMBREAK)</text>
+  
+  <rect x="922" y="438" width="142" height="24" rx="4" fill="#132240" stroke="#10b981" stroke-width="1" />
+  <text x="993" y="454" fill="#10b981" font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">DIMCONTINUE</text>
+  <rect x="922" y="470" width="142" height="24" rx="4" fill="#132240" stroke="#38bdf8" stroke-width="1" />
+  <text x="993" y="486" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">DIMSPACE / BREAK</text>
+  <rect x="922" y="502" width="142" height="24" rx="4" fill="#132240" stroke="#facc15" stroke-width="1" />
+  <text x="993" y="518" fill="#facc15" font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">DIMASSOC = 2</text>
+
+  <rect x="656" y="558" width="390" height="26" rx="13" fill="#38bdf8" />
+  <text x="851" y="575" fill="#070d1f" font-family="Consolas, monospace" font-size="12" font-weight="800" text-anchor="middle">DIMCONTINUE | DIMSPACE | DIMBREAK | ASSOC = 2</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="20" y="638" fill="#facc15" font-family="Consolas, monospace" font-size="12.5" font-weight="700">Command:</text>
+  <text x="98" y="638" fill="#e0f2fe" font-family="Consolas, monospace" font-size="12.5">UNITS &gt; STYLE &gt; DIMSTYLE (MS_ARCH_ANNO) &gt; CANNOSCALE &gt; OBJECTSCALE &gt; DIMCONTINUE &gt; DIMSPACE &gt; DIMBREAK</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <text x="600" y="666" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
