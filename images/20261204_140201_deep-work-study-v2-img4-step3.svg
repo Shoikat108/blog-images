@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fffdf7"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#064e3b"/>
+  <rect x="48" y="38" width="160" height="30" rx="15" fill="#d97706"/>
+  <text x="128" y="58" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 3 PROTOCOL</text>
+  <text x="48" y="106" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#064e3b">Shutdown Ritual &amp; Task Batching Comparison</text>
+  <text x="48" y="138" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" fill="#4b5563">Eliminate context-switching tax with a 3-priority cap, one 30-minute admin batch, and a written launchpad</text>
+
+  
+  <rect x="48" y="168" width="530" height="270" rx="16" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="48" y="168" width="530" height="46" rx="16" fill="#6b7280"/>
+  <rect x="48" y="196" width="530" height="18" fill="#6b7280"/>
+  <text x="72" y="197" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">BEFORE: REACTIVE FRAGMENTED DAY</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">
+    <rect x="72" y="232" width="110" height="48" rx="8" fill="#f3f4f6"/><text x="127" y="261" fill="#4b5563" text-anchor="middle">Study 18m</text>
+    <rect x="190" y="232" width="76" height="48" rx="8" fill="#fee2e2"/><text x="228" y="261" fill="#991b1b" text-anchor="middle">Chat</text>
+    <rect x="274" y="232" width="106" height="48" rx="8" fill="#f3f4f6"/><text x="327" y="261" fill="#4b5563" text-anchor="middle">Study 14m</text>
+    <rect x="388" y="232" width="76" height="48" rx="8" fill="#fee2e2"/><text x="426" y="261" fill="#991b1b" text-anchor="middle">Email</text>
+    <rect x="472" y="232" width="82" height="48" rx="8" fill="#fee2e2"/><text x="513" y="261" fill="#991b1b" text-anchor="middle">Scroll</text>
+
+    <text x="72" y="314" font-size="14" fill="#374151">12-item unranked list causes constant decision fatigue</text>
+    <text x="72" y="344" font-size="14" fill="#374151">Attention residue drops problem-solving depth by half</text>
+    <text x="72" y="374" font-size="14" fill="#374151">Zero evening stop: stress carries straight into sleep</text>
+    <rect x="72" y="394" width="482" height="28" rx="6" fill="#fef2f2"/>
+    <text x="313" y="413" font-size="13" font-weight="700" fill="#991b1b" text-anchor="middle">Result: 6 hours at desk, &lt; 1.5 true deep hours completed</text>
+  </g>
+
+  
+  <rect x="622" y="168" width="530" height="270" rx="16" fill="#ecfdf5" stroke="#064e3b" stroke-width="2"/>
+  <rect x="622" y="168" width="530" height="46" rx="16" fill="#064e3b"/>
+  <rect x="622" y="196" width="530" height="18" fill="#064e3b"/>
+  <text x="646" y="197" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">AFTER: 3-PRIORITY BATCHED PROTOCOL</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">
+    <rect x="646" y="232" width="150" height="48" rx="8" fill="#064e3b"/><text x="721" y="261" fill="#ffffff" text-anchor="middle">Priority 1 (50/10)</text>
+    <rect x="804" y="232" width="150" height="48" rx="8" fill="#064e3b"/><text x="879" y="261" fill="#ffffff" text-anchor="middle">Priority 2 (50/10)</text>
+    <rect x="962" y="232" width="90" height="48" rx="8" fill="#047857"/><text x="1007" y="261" fill="#ffffff" text-anchor="middle">Priority 3</text>
+    <rect x="1060" y="232" width="68" height="48" rx="8" fill="#d97706"/><text x="1094" y="261" fill="#ffffff" text-anchor="middle">30m</text>
+
+    <text x="646" y="314" font-size="14" font-weight="600" fill="#064e3b">Max 3 Daily Priorities chosen before opening books</text>
+    <text x="646" y="344" font-size="14" font-weight="600" fill="#064e3b">All chats, emails &amp; downloads batched into one 30m box</text>
+    <text x="646" y="374" font-size="14" font-weight="600" fill="#064e3b">Evening Shutdown stops mental loops cleanly</text>
+    <rect x="646" y="394" width="482" height="28" rx="6" fill="#064e3b"/>
+    <text x="887" y="413" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Result: 3.5+ true deep hours with calm evening recovery</text>
+  </g>
+
+  
+  <rect x="48" y="458" width="1104" height="146" rx="16" fill="#fffbeb" stroke="#fde68a" stroke-width="2"/>
+  <text x="76" y="492" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="800" fill="#92400e">5-MINUTE EVENING SHUTDOWN LAUNCHPAD (WRITE ON AN INDEX CARD)</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="76" y="510" width="320" height="72" rx="10" fill="#ffffff" stroke="#fde68a"/>
+    <text x="92" y="536" font-size="14" font-weight="700" fill="#064e3b">1. Clear &amp; Reset Desk</text>
+    <text x="92" y="560" font-size="13" fill="#4b5563">Close tabs, stack notes, file scrap paper</text>
+
+    <rect x="424" y="510" width="350" height="72" rx="10" fill="#ffffff" stroke="#fde68a"/>
+    <text x="440" y="536" font-size="14" font-weight="700" fill="#064e3b">2. Script First Morning Block</text>
+    <text x="440" y="560" font-size="13" fill="#4b5563">Write exact page &amp; problem # for 08:30 start</text>
+
+    <rect x="802" y="510" width="324" height="72" rx="10" fill="#d97706"/>
+    <text x="964" y="542" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">3. Close Mental Tabs</text>
+    <text x="964" y="564" font-size="13" fill="#fffbeb" text-anchor="middle">Say: Shutdown Complete</text>
+  </g>
+
+  <line x1="48" y1="628" x2="1152" y2="628" stroke="#d1d5db" stroke-width="1"/>
+  <text x="48" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b">M.Saikat Academy</text>
+  <text x="1152" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="end">Step 3: Shutdown Ritual &amp; Batching</text>
+</svg>
