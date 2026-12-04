@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1e293b"/>
+
+  <text x="60" y="64" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1e293b">Step 4: Guard Against 3 Classic Exam Traps</text>
+  <text x="60" y="96" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Run this 10-second verification checklist before locking in your answer choice</text>
+  <line x1="60" y1="114" x2="240" y2="114" stroke="#ea580c" stroke-width="3.5"/>
+
+  
+  <rect x="60" y="142" width="340" height="350" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="60" y="142" width="340" height="48" rx="10" fill="#1e293b"/>
+  <text x="230" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#ffffff">TRAP 1: REPLACEMENT</text>
+
+  <text x="84" y="222" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ea580c">WRONG ASSUMPTION</text>
+  <rect x="84" y="234" width="292" height="58" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="230" y="260" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#9a3412">2 Aces: (4/52) x (4/52)</text>
+  <text x="230" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a3412">Assumes card was put back</text>
+
+  <text x="84" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0d9488">CORRECT CHECK</text>
+  <rect x="84" y="336" width="292" height="72" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <text x="230" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#115e59">Without Replacement:</text>
+  <text x="230" y="388" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#1e293b">(4/52) x (3/51)</text>
+
+  <text x="84" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Rule: Shrink both top and bottom</text>
+  <text x="84" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">counts on sequential draws.</text>
+
+  
+  <rect x="430" y="142" width="340" height="350" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="430" y="142" width="340" height="48" rx="10" fill="#ea580c"/>
+  <text x="600" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#ffffff">TRAP 2: % POINTS vs % CHANGE</text>
+
+  <text x="454" y="222" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ea580c">CONFUSION POINT</text>
+  <rect x="454" y="234" width="292" height="58" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="600" y="260" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#9a3412">Share rises 20% -&gt; 25%</text>
+  <text x="600" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a3412">Difference is NOT a 5% growth rate</text>
+
+  <text x="454" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0d9488">EXACT DISTINCTION</text>
+  <rect x="454" y="336" width="292" height="72" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <text x="600" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#115e59">25 - 20 = 5 Percentage Points</text>
+  <text x="600" y="388" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#1e293b">(25 - 20) / 20 = +25% Change</text>
+
+  <text x="454" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Rule: Read whether prompt asks</text>
+  <text x="454" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">for "points" or "percent increase."</text>
+
+  
+  <rect x="800" y="142" width="340" height="350" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="800" y="142" width="340" height="48" rx="10" fill="#0d9488"/>
+  <text x="970" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#ffffff">TRAP 3: BASE YEAR SHIFT</text>
+
+  <text x="824" y="222" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ea580c">REVERSED DENOMINATOR</text>
+  <rect x="824" y="234" width="292" height="58" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="970" y="260" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#9a3412">"A is what % more than B?"</text>
+  <text x="970" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a3412">Never divide by A (the new value)</text>
+
+  <text x="824" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0d9488">BASE ANCHOR RULE</text>
+  <rect x="824" y="336" width="292" height="72" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <text x="970" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#115e59">Value after "than" = Denominator</text>
+  <text x="970" y="388" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#1e293b">(A - B) / B x 100%</text>
+
+  <text x="824" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Rule: Check chart totals if years</text>
+  <text x="824" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">differ across paired tables.</text>
+
+  
+  <rect x="60" y="518" width="1080" height="74" rx="10" fill="#1e293b"/>
+  <text x="600" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">FINAL SANITY CHECK: Label every denominator, verify bounds (0 to 1), and match units.</text>
+  <text x="600" y="574" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5eead4">PASS GATE: Replacement Checked  |  Units Matched  |  Base Year Locked</text>
+
+  
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="60" y="650" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">M.Saikat Academy</text>
+  <text x="1140" y="650" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Step 4: Exam Trap Checklist</text>
+</svg>
