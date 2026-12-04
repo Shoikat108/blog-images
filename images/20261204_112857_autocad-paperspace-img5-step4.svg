@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111d3a" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+    <pattern id="bpGrid5" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad5)" />
+  <rect width="1200" height="675" fill="url(#bpGrid5)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <text x="45" y="20" fill="#94a3b8" text-anchor="middle">Home</text>
+    <text x="108" y="20" fill="#94a3b8" text-anchor="middle">Layout</text>
+    <rect x="148" y="6" width="106" height="20" rx="3" fill="#0284c7" />
+    <text x="201" y="20" fill="#ffffff" text-anchor="middle">Batch Publish</text>
+    <text x="296" y="20" fill="#94a3b8" text-anchor="middle">Sheet Set</text>
+    <text x="366" y="20" fill="#94a3b8" text-anchor="middle">PDF Audit</text>
+    <text x="1184" y="20" fill="#64748b" text-anchor="end" font-family="Consolas, monospace">STEP 04 / MULTI-SHEET VECTOR PDF EXPORT</text>
+  </g>
+
+  
+  <g transform="translate(1118, 42)">
+    <circle cx="34" cy="34" r="31" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45" />
+    <rect x="16" y="16" width="36" height="36" rx="4" fill="#111d3a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="34" y="38" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">TOP</text>
+    <text x="34" y="11" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">N</text>
+    <text x="34" y="65" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">S</text>
+    <text x="7" y="37" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">W</text>
+    <text x="61" y="37" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">E</text>
+  </g>
+
+  
+  <text x="600" y="76" fill="#facc15" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="27" font-weight="800" text-anchor="middle" letter-spacing="0.8">STEP 4: BATCH PUBLISH VECTOR PDFS</text>
+  <text x="600" y="106" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">
+    <tspan fill="#38bdf8">PUBLISH SHEET QUEUE &amp; MONOCHROME.CTB</tspan>
+    <tspan fill="#64748b">  |  </tspan>
+    <tspan fill="#f8fafc">600 DPI VECTOR OUTPUT &amp; FINAL QUALITY AUDIT</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad5)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">1. PUBLISH SHEET QUEUE (LAYOUT TABS)</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="102" y="176" width="450" height="24" fill="#070d1f" stroke="#38bdf8" stroke-width="0.9" />
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">
+    <text x="114" y="192">SHEET NAME</text>
+    <text x="276" y="192">PAGE SETUP</text>
+    <text x="438" y="192">STATUS</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="11">
+    <rect x="102" y="200" width="450" height="25" fill="#0d1936" stroke="#1e3a5f" stroke-width="0.6" />
+    <text x="114" y="217" fill="#f8fafc">A-101 Floor Plan</text>
+    <text x="276" y="217" fill="#38bdf8">ISO_A3_PDF_1:1</text>
+    <text x="438" y="217" fill="#10b981">INCLUDED</text>
+
+    <rect x="102" y="225" width="450" height="25" fill="#0b132b" stroke="#1e3a5f" stroke-width="0.6" />
+    <text x="114" y="242" fill="#f8fafc">A-102 Elevations</text>
+    <text x="276" y="242" fill="#38bdf8">ISO_A3_PDF_1:1</text>
+    <text x="438" y="242" fill="#10b981">INCLUDED</text>
+
+    <rect x="102" y="250" width="450" height="25" fill="#0d1936" stroke="#1e3a5f" stroke-width="0.6" />
+    <text x="114" y="267" fill="#f8fafc">A-103 Sections</text>
+    <text x="276" y="267" fill="#38bdf8">ISO_A3_PDF_1:1</text>
+    <text x="438" y="267" fill="#10b981">INCLUDED</text>
+
+    <rect x="102" y="275" width="450" height="25" fill="#29121b" stroke="#ef4444" stroke-width="0.8" />
+    <text x="114" y="292" fill="#94a3b8">Model Tab</text>
+    <text x="276" y="292" fill="#64748b">Default</text>
+    <text x="438" y="292" fill="#ef4444" font-weight="700">REMOVED</text>
+  </g>
+  <rect x="132" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="330" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">PUBLISH | MULTI-SHEET PDF | LAYOUTS ONLY</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad5)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">2. MONOCHROME.CTB PEN HIERARCHY</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <g font-family="Consolas, monospace" font-size="11.5">
+    <rect x="626" y="178" width="450" height="28" rx="3" fill="#070d1f" stroke="#1e3a5f" stroke-width="0.8" />
+    <rect x="636" y="186" width="12" height="12" fill="#ef4444" />
+    <text x="656" y="196" fill="#e2e8f0">Red (1)    0.13 mm</text>
+    <line x1="812" y1="192" x2="914" y2="192" stroke="#f8fafc" stroke-width="1" />
+    <text x="928" y="196" fill="#94a3b8">Hatch &amp; Dims</text>
+
+    <rect x="626" y="210" width="450" height="28" rx="3" fill="#0d1936" stroke="#1e3a5f" stroke-width="0.8" />
+    <rect x="636" y="218" width="12" height="12" fill="#facc15" />
+    <text x="656" y="228" fill="#e2e8f0">Yellow (2) 0.25 mm</text>
+    <line x1="812" y1="224" x2="914" y2="224" stroke="#f8fafc" stroke-width="2" />
+    <text x="928" y="228" fill="#94a3b8">Doors &amp; Text</text>
+
+    <rect x="626" y="242" width="450" height="28" rx="3" fill="#070d1f" stroke="#1e3a5f" stroke-width="0.8" />
+    <rect x="636" y="250" width="12" height="12" fill="#38bdf8" />
+    <text x="656" y="260" fill="#e2e8f0">Cyan (4)   0.35 mm</text>
+    <line x1="812" y1="256" x2="914" y2="256" stroke="#f8fafc" stroke-width="3.2" />
+    <text x="928" y="260" fill="#38bdf8">Main Walls</text>
+
+    <rect x="626" y="274" width="450" height="28" rx="3" fill="#0d1936" stroke="#1e3a5f" stroke-width="0.8" />
+    <rect x="636" y="282" width="12" height="12" fill="#10b981" />
+    <text x="656" y="292" fill="#e2e8f0">Green (3)  0.50 mm</text>
+    <line x1="812" y1="288" x2="914" y2="288" stroke="#f8fafc" stroke-width="4.5" />
+    <text x="928" y="292" fill="#10b981">Cut Sections</text>
+  </g>
+  <rect x="656" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="330" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">MONOCHROME.CTB | CRISP LINE HIERARCHY</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad5)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">3. PUBLISH OPTIONS &amp; 600 DPI VECTOR</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+  <rect x="102" y="424" width="450" height="122" rx="5" fill="#070d1f" stroke="#38bdf8" stroke-width="1.2" />
+  <g font-family="Consolas, monospace" font-size="12">
+    <text x="118" y="448" fill="#38bdf8" font-weight="700">Type:</text><text x="312" y="448" fill="#10b981" font-weight="700">Multi-sheet file (.pdf)</text>
+    <text x="118" y="472" fill="#38bdf8" font-weight="700">Vector Quality:</text><text x="312" y="472" fill="#facc15" font-weight="700">600 DPI (Sharp Curves)</text>
+    <text x="118" y="496" fill="#38bdf8" font-weight="700">Raster Image Quality:</text><text x="312" y="496" fill="#e2e8f0">400 DPI</text>
+    <text x="118" y="520" fill="#38bdf8" font-weight="700">Font Handling:</text><text x="312" y="520" fill="#10b981">Capture Fonts = ON</text>
+    <text x="118" y="540" fill="#38bdf8" font-weight="700">BACKGROUNDPLOT:</text><text x="312" y="540" fill="#e2e8f0">0 (Foreground Stability)</text>
+  </g>
+  <rect x="132" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="576" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">PDF OPTIONS: 600 DPI VECTOR | FONTS ON</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad5)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">4. FINAL PRE-DELIVERY PDF AUDIT</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <rect x="626" y="424" width="450" height="27" rx="4" fill="#0d2620" stroke="#10b981" stroke-width="1" />
+    <text x="640" y="442" fill="#e0f2fe"><tspan fill="#10b981" font-weight="800">[PASS]</tspan> Measure wall in PDF at 100%: confirms true 1:100 scale</text>
+
+    <rect x="626" y="456" width="450" height="27" rx="4" fill="#0d2620" stroke="#10b981" stroke-width="1" />
+    <text x="640" y="474" fill="#e0f2fe"><tspan fill="#10b981" font-weight="800">[PASS]</tspan> Zero A-VPORT magenta/black boundary boxes plotted</text>
+
+    <rect x="626" y="488" width="450" height="27" rx="4" fill="#0d2620" stroke="#10b981" stroke-width="1" />
+    <text x="640" y="506" fill="#e0f2fe"><tspan fill="#10b981" font-weight="800">[PASS]</tspan> Lineweight contrast clear; zero clipped notes or tags</text>
+
+    <rect x="626" y="520" width="450" height="27" rx="4" fill="#070d1f" stroke="#facc15" stroke-width="1" />
+    <text x="640" y="538" fill="#facc15"><tspan font-weight="800">[PRINT]</tspan> Print physical PDF at Actual Size (100%) &#8212; Never Fit</text>
+  </g>
+  <rect x="656" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="576" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">FINAL AUDIT: TRUE SCALE &amp; ZERO FRAMES</text>
+
+  
+  <g transform="translate(22, 548)">
+    <line x1="12" y1="54" x2="12" y2="10" stroke="#10b981" stroke-width="2" />
+    <polygon points="8,14 12,4 16,14" fill="#10b981" />
+    <text x="12" y="0" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">Y</text>
+    <line x1="12" y1="54" x2="54" y2="54" stroke="#ef4444" stroke-width="2" />
+    <polygon points="50,50 60,54 50,58" fill="#ef4444" />
+    <text x="64" y="58" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <circle cx="12" cy="54" r="3.5" fill="#38bdf8" />
+    <text x="2" y="64" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="22" y="637" font-family="Consolas, Courier New, monospace" font-size="12.5">
+    <tspan fill="#facc15" font-weight="700">Command: </tspan>
+    <tspan fill="#38bdf8">PUBLISH</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">Multi-Sheet PDF (600 DPI)</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">monochrome.ctb</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">BACKGROUNDPLOT=0</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#10b981" font-weight="700">100% AUDIT</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050914" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
