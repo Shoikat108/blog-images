@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b132b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45"/></pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgGrad)"/><rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f"/>
+  <text x="48" y="20" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Home</text>
+  <text x="112" y="20" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Formulas</text>
+  <g transform="translate(1132, 92)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.45"/>
+    <rect x="-17" y="-17" width="34" height="34" rx="4" fill="#1c2541" stroke="#94a3b8" stroke-width="1.4"/>
+    <text x="0" y="4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">TOP</text>
+  </g>
+  <text x="580" y="76" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle">STEP 3: DYNAMIC RATE LOOKUP &amp; COST ROLLUPS</text>
+  <text x="580" y="106" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle">XLOOKUP Unit Rates, <tspan fill="#f8fafc">SUMIFS Category Totals &amp; Contingency Buffers</tspan></text>
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="327" y="162" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">1. XLOOKUP LIVE UNIT RATES</text>
+  <g transform="translate(106, 184)">
+    <rect x="0" y="0" width="442" height="98" rx="6" fill="#0b132b" stroke="#38bdf8"/>
+    <text x="14" y="28" fill="#facc15" font-family="Consolas, monospace" font-size="12.5" font-weight="700">=XLOOKUP([@Code], tblRates[Code],</text>
+    <text x="14" y="48" fill="#facc15" font-family="Consolas, monospace" font-size="12.5" font-weight="700">  tblRates[UnitRate], "Check Code")</text>
+    <text x="14" y="78" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="13">Update 1 price in Rate Master -&gt; whole BOQ updates</text>
+  </g>
+  <rect x="217" y="330" width="220" height="30" rx="5" fill="#38bdf8"/><text x="327" y="350" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">XLOOKUP RATES</text>
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="851" y="162" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">2. SUMIFS DISCIPLINE TOTALS</text>
+  <g transform="translate(630, 184)">
+    <rect x="0" y="0" width="442" height="98" rx="6" fill="#0b132b" stroke="#10b981"/>
+    <text x="14" y="28" fill="#38bdf8" font-family="Consolas, monospace" font-size="12.5" font-weight="700">=SUMIFS(tblTakeoff[TotalCost],</text>
+    <text x="14" y="48" fill="#38bdf8" font-family="Consolas, monospace" font-size="12.5" font-weight="700">  tblTakeoff[Trade], "Structural")</text>
+    <text x="14" y="78" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">Separates Civil, Architectural, MEP &amp; Finishing</text>
+  </g>
+  <rect x="731" y="330" width="240" height="30" rx="5" fill="#38bdf8"/><text x="851" y="350" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">SUMIFS ROLLUP</text>
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="327" y="408" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">3. WASTAGE &amp; CONTINGENCY</text>
+  <g transform="translate(106, 428)">
+    <rect x="0" y="0" width="442" height="98" rx="6" fill="#0b132b" stroke="#facc15"/>
+    <text x="16" y="28" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">Concrete Wastage: +3%  |  Steel Cut-Off: +5%</text>
+    <text x="16" y="54" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">Tiles &amp; Bricks:   +7%  |  Contingency:  +10%</text>
+    <text x="16" y="82" fill="#facc15" font-family="Consolas, monospace" font-size="13" font-weight="700">Grand Total = Subtotal * (1 + Overhead + Tax)</text>
+  </g>
+  <rect x="212" y="576" width="230" height="30" rx="5" fill="#38bdf8"/><text x="327" y="596" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">COST ESCALATION</text>
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="851" y="408" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">4. CONDITIONAL AUDIT FLAGS</text>
+  <g transform="translate(630, 428)">
+    <rect x="0" y="0" width="442" height="98" rx="6" fill="#0b132b" stroke="#38bdf8"/>
+    <text x="16" y="28" fill="#10b981" font-family="Consolas, monospace" font-size="13" font-weight="700">[OK]   Qty &gt; 0 &amp; Rate Found  (Green)</text>
+    <text x="16" y="54" fill="#facc15" font-family="Consolas, monospace" font-size="13" font-weight="700">[WARN] Missing Unit Rate     (Yellow)</text>
+    <text x="16" y="80" fill="#f87171" font-family="Consolas, monospace" font-size="13" font-weight="700">[ERR]  Negative Deduction    (Red Highlight)</text>
+  </g>
+  <rect x="736" y="576" width="230" height="30" rx="5" fill="#38bdf8"/><text x="851" y="596" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">AUDIT FORMATTING</text>
+  <rect x="0" y="618" width="1200" height="30" fill="#090f22"/>
+  <text x="16" y="638" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">Command: 'XLOOKUP' ... 'SUMIFS' ... 'SUMPRODUCT' ... 'CONDITIONAL FORMATTING'</text>
+  <rect x="0" y="648" width="1200" height="27" fill="#050914"/>
+  <text x="600" y="666" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">M.Saikat Academy</text>
+</svg>
