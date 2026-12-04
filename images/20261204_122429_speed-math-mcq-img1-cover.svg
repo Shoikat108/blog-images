@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45"/>
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.22"/>
+    </pattern>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1c38" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0a1226" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f"/>
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#94a3b8">
+    <rect x="14" y="6" width="68" height="20" rx="3" fill="#0f2942" stroke="#38bdf8" stroke-width="0.8"/>
+    <text x="48" y="20" text-anchor="middle" fill="#38bdf8" font-weight="700">OVERVIEW</text>
+    <text x="108" y="20">ANCHORS</text>
+    <text x="184" y="20">RATIOS</text>
+    <text x="252" y="20">MENTAL</text>
+    <text x="320" y="20">MCQ-30S</text>
+    <text x="1075" y="20" fill="#10b981" font-weight="700">SMART STUDY</text>
+  </g>
+
+  
+  <g transform="translate(1148, 76)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 3" opacity="0.65"/>
+    <text x="0" y="-37" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#38bdf8" font-weight="700">N</text>
+    <text x="0" y="45" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">S</text>
+    <text x="41" y="4" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">E</text>
+    <text x="-41" y="4" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">W</text>
+    <rect x="-20" y="-20" width="40" height="40" rx="4" fill="#132242" stroke="#38bdf8" stroke-width="1.4"/>
+    <rect x="-14" y="-14" width="28" height="28" rx="2" fill="#0b132b" stroke="#10b981" stroke-width="0.9"/>
+    <text x="0" y="4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <g transform="translate(34, 588)" font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <line x1="0" y1="0" x2="34" y2="0" stroke="#ef4444" stroke-width="2"/>
+    <polygon points="34,-3.5 41,0 34,3.5" fill="#ef4444"/>
+    <text x="44" y="4" fill="#ef4444">X</text>
+    <line x1="0" y1="0" x2="0" y2="-34" stroke="#10b981" stroke-width="2"/>
+    <polygon points="-3.5,-34 0,-41 3.5,-34" fill="#10b981"/>
+    <text x="-4" y="-45" fill="#10b981">Y</text>
+    <line x1="0" y1="0" x2="-18" y2="14" stroke="#38bdf8" stroke-width="2"/>
+    <polygon points="-15,16 -23,18 -20,10" fill="#38bdf8"/>
+    <text x="-28" y="25" fill="#38bdf8">Z</text>
+    <circle cx="0" cy="0" r="3" fill="#facc15"/>
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="27" font-weight="800" fill="#facc15" letter-spacing="0.8">SPEED MATH &amp; PERCENTAGE SHORTCUTS MASTER GUIDE</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">
+    <tspan fill="#38bdf8">4-STEP QUANTITATIVE MCQ ENGINE</tspan>
+    <tspan fill="#f8fafc">  |  SOLVE COMPLEX CALCULATIONS IN UNDER 30 SECONDS</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2"/>
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#facc15">01. FRACTION-TO-PERCENTAGE ANCHORS</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="102" y="176" width="142" height="36" rx="4" fill="#132242" stroke="#38bdf8" stroke-width="0.9"/>
+    <text x="173" y="199" text-anchor="middle" fill="#f8fafc">1/6 = <tspan fill="#38bdf8" font-weight="700">16.67%</tspan></text>
+
+    <rect x="256" y="176" width="142" height="36" rx="4" fill="#132242" stroke="#38bdf8" stroke-width="0.9"/>
+    <text x="327" y="199" text-anchor="middle" fill="#f8fafc">1/7 = <tspan fill="#38bdf8" font-weight="700">14.28%</tspan></text>
+
+    <rect x="410" y="176" width="142" height="36" rx="4" fill="#132242" stroke="#38bdf8" stroke-width="0.9"/>
+    <text x="481" y="199" text-anchor="middle" fill="#f8fafc">1/8 = <tspan fill="#38bdf8" font-weight="700">12.50%</tspan></text>
+
+    <rect x="102" y="220" width="142" height="36" rx="4" fill="#132242" stroke="#10b981" stroke-width="0.9"/>
+    <text x="173" y="243" text-anchor="middle" fill="#f8fafc">1/9 = <tspan fill="#10b981" font-weight="700">11.11%</tspan></text>
+
+    <rect x="256" y="220" width="142" height="36" rx="4" fill="#132242" stroke="#10b981" stroke-width="0.9"/>
+    <text x="327" y="243" text-anchor="middle" fill="#f8fafc">1/12 = <tspan fill="#10b981" font-weight="700">8.33%</tspan></text>
+
+    <rect x="410" y="220" width="142" height="36" rx="4" fill="#132242" stroke="#10b981" stroke-width="0.9"/>
+    <text x="481" y="243" text-anchor="middle" fill="#f8fafc">1/16 = <tspan fill="#10b981" font-weight="700">6.25%</tspan></text>
+
+    <rect x="102" y="264" width="142" height="36" rx="4" fill="#172554" stroke="#facc15" stroke-width="0.9"/>
+    <text x="173" y="287" text-anchor="middle" fill="#f8fafc">3/8 = <tspan fill="#facc15" font-weight="700">37.50%</tspan></text>
+
+    <rect x="256" y="264" width="142" height="36" rx="4" fill="#172554" stroke="#facc15" stroke-width="0.9"/>
+    <text x="327" y="287" text-anchor="middle" fill="#f8fafc">5/6 = <tspan fill="#facc15" font-weight="700">83.33%</tspan></text>
+
+    <rect x="410" y="264" width="142" height="36" rx="4" fill="#172554" stroke="#facc15" stroke-width="0.9"/>
+    <text x="481" y="287" text-anchor="middle" fill="#f8fafc">7/8 = <tspan fill="#facc15" font-weight="700">87.50%</tspan></text>
+  </g>
+  <rect x="197" y="316" width="260" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 1: ANCHOR TABLE (1/2 TO 1/25)</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2"/>
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#facc15">02. SUCCESSIVE CHANGE &amp; RATIO SCALING</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <rect x="626" y="176" width="450" height="40" rx="5" fill="#132242" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="851" y="201" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#38bdf8">Net %  =  a  +  b  +  (a × b) / 100</text>
+  
+  <g font-family="Consolas, monospace" font-size="12.5">
+    <rect x="626" y="228" width="136" height="72" rx="5" fill="#0d1b35" stroke="#10b981" stroke-width="1"/>
+    <text x="694" y="248" text-anchor="middle" fill="#10b981" font-weight="700">PRICE +25%</text>
+    <text x="694" y="269" text-anchor="middle" fill="#f8fafc">Ratio: 4 → 5</text>
+    <text x="694" y="289" text-anchor="middle" fill="#94a3b8">(+1/4 shift)</text>
+
+    <line x1="766" y1="264" x2="782" y2="264" stroke="#facc15" stroke-width="2"/>
+    <polygon points="780,260 788,264 780,268" fill="#facc15"/>
+
+    <rect x="790" y="228" width="136" height="72" rx="5" fill="#0d1b35" stroke="#38bdf8" stroke-width="1"/>
+    <text x="858" y="248" text-anchor="middle" fill="#38bdf8" font-weight="700">QTY -20%</text>
+    <text x="858" y="269" text-anchor="middle" fill="#f8fafc">Ratio: 5 → 4</text>
+    <text x="858" y="289" text-anchor="middle" fill="#94a3b8">(-1/5 inverse)</text>
+
+    <line x1="930" y1="264" x2="946" y2="264" stroke="#facc15" stroke-width="2"/>
+    <polygon points="944,260 952,264 944,268" fill="#facc15"/>
+
+    <rect x="954" y="228" width="122" height="72" rx="5" fill="#172554" stroke="#facc15" stroke-width="1.2"/>
+    <text x="1015" y="249" text-anchor="middle" fill="#facc15" font-weight="700">BUDGET</text>
+    <text x="1015" y="270" text-anchor="middle" fill="#f8fafc" font-weight="700">20 → 20</text>
+    <text x="1015" y="290" text-anchor="middle" fill="#10b981" font-weight="700">NET = 0%</text>
+  </g>
+  <rect x="721" y="316" width="260" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 2: RATIO &amp; MULTIPLIER ENGINE</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2"/>
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#facc15">03. MENTAL MULTIPLICATION &amp; DIVISION</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="102" y="422" width="450" height="28" rx="4" fill="#132242" stroke="#38bdf8" stroke-width="0.8"/>
+    <text x="114" y="441" fill="#38bdf8" font-weight="700">BASE-100:</text>
+    <text x="210" y="441" fill="#f8fafc">97 × 94  (-3, -6)  →  91 | 18  =  <tspan fill="#facc15" font-weight="700">9,118</tspan></text>
+
+    <rect x="102" y="456" width="450" height="28" rx="4" fill="#132242" stroke="#10b981" stroke-width="0.8"/>
+    <text x="114" y="475" fill="#10b981" font-weight="700">SPLIT:</text>
+    <text x="210" y="475" fill="#f8fafc">48 × 25 = (48 ÷ 4) × 100  =  <tspan fill="#facc15" font-weight="700">1,200</tspan></text>
+
+    <rect x="102" y="490" width="450" height="28" rx="4" fill="#132242" stroke="#38bdf8" stroke-width="0.8"/>
+    <text x="114" y="509" fill="#38bdf8" font-weight="700">SQ-END-5:</text>
+    <text x="210" y="509" fill="#f8fafc">75²  →  (7 × 8) | 25  =  <tspan fill="#facc15" font-weight="700">5,625</tspan></text>
+
+    <rect x="102" y="524" width="450" height="28" rx="4" fill="#132242" stroke="#10b981" stroke-width="0.8"/>
+    <text x="114" y="543" fill="#10b981" font-weight="700">MOD-9 DR:</text>
+    <text x="210" y="543" fill="#f8fafc">DR(A) × DR(B) = DR(Product)  <tspan fill="#10b981" font-weight="700">[INSTANT CHECK]</tspan></text>
+  </g>
+  <rect x="197" y="562" width="260" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 3: FAST ARITHMETIC SHORTCUTS</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2"/>
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#facc15">04. 30-SECOND MCQ ELIMINATION FUNNEL</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <rect x="626" y="424" width="136" height="82" rx="6" fill="#132242" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="694" y="444" text-anchor="middle" fill="#38bdf8" font-weight="800">FILTER 1</text>
+    <text x="694" y="464" text-anchor="middle" fill="#f8fafc" font-weight="700">Order-of-Mag</text>
+    <text x="694" y="481" text-anchor="middle" fill="#94a3b8">Rough Bound</text>
+    <text x="694" y="497" text-anchor="middle" fill="#10b981" font-weight="700">4 → 2 Options</text>
+
+    <line x1="764" y1="465" x2="780" y2="465" stroke="#facc15" stroke-width="2"/>
+    <polygon points="778,461 786,465 778,469" fill="#facc15"/>
+
+    <rect x="788" y="424" width="136" height="82" rx="6" fill="#132242" stroke="#10b981" stroke-width="1.2"/>
+    <text x="856" y="444" text-anchor="middle" fill="#10b981" font-weight="800">FILTER 2</text>
+    <text x="856" y="464" text-anchor="middle" fill="#f8fafc" font-weight="700">Unit Digit</text>
+    <text x="856" y="481" text-anchor="middle" fill="#94a3b8">Last-Digit Lock</text>
+    <text x="856" y="497" text-anchor="middle" fill="#facc15" font-weight="700">2 → 1 Option</text>
+
+    <line x1="926" y1="465" x2="942" y2="465" stroke="#facc15" stroke-width="2"/>
+    <polygon points="940,461 948,465 940,469" fill="#facc15"/>
+
+    <rect x="950" y="424" width="126" height="82" rx="6" fill="#172554" stroke="#facc15" stroke-width="1.3"/>
+    <text x="1013" y="444" text-anchor="middle" fill="#facc15" font-weight="800">FILTER 3</text>
+    <text x="1013" y="464" text-anchor="middle" fill="#f8fafc" font-weight="700">Back-Test</text>
+    <text x="1013" y="481" text-anchor="middle" fill="#94a3b8">Middle Choice</text>
+    <text x="1013" y="497" text-anchor="middle" fill="#38bdf8" font-weight="700">SOLVED ≤30s</text>
+
+    <rect x="626" y="518" width="450" height="32" rx="4" fill="#0d1b35" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="851" y="538" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" fill="#e0f2fe">TARGET PACE: <tspan fill="#facc15" font-weight="700">20–30s / MCQ</tspan>  |  ACCURACY GOAL: <tspan fill="#10b981" font-weight="700">&gt;95%</tspan></text>
+  </g>
+  <rect x="721" y="562" width="260" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 4: 30-SECOND MCQ TACTICS</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f"/>
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1"/>
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" fill="#38bdf8" font-weight="700">COMMAND: <tspan fill="#f8fafc">ANCHOR_SWAP  |  NET_CHANGE  |  RATIO_SCALE  |  BASE_100  |  DIGITAL_ROOT  |  MAGNITUDE_BOUND</tspan></text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050a18"/>
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
