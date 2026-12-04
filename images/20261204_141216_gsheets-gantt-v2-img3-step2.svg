@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <rect x="44" y="36" width="1112" height="576" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="74" y="64" width="118" height="30" rx="15" fill="#0f9d58"/>
+  <text x="133" y="84" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">STEP 2 LOGIC</text>
+  <text x="208" y="86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#0f172a">Dynamic Gantt Bars via Conditional Formatting</text>
+
+  <rect x="74" y="118" width="510" height="106" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="96" y="146" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#b91c1c">PRIORITY RULE 1: DELAYED RED (#ef4444)</text>
+  <rect x="96" y="160" width="466" height="44" rx="8" fill="#ffffff" stroke="#fecaca"/>
+  <text x="329" y="187" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#991b1b">=AND(G$4&gt;=$D5, G$4&lt;=$E5, $H5="Delayed")</text>
+
+  <rect x="616" y="118" width="510" height="106" rx="12" fill="#ecfdf5" stroke="#86efac" stroke-width="1.5"/>
+  <text x="638" y="146" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0a7a43">PRIORITY RULE 2: ON-TRACK GREEN (#0f9d58)</text>
+  <rect x="638" y="160" width="466" height="44" rx="8" fill="#ffffff" stroke="#bbf7d0"/>
+  <text x="871" y="187" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#065f46">=AND(G$4&gt;=$D5, G$4&lt;=$E5)</text>
+
+  <rect x="74" y="252" width="1052" height="328" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="74" y="252" width="1052" height="48" rx="12" fill="#0f172a"/>
+  <rect x="74" y="286" width="1052" height="14" fill="#0f172a"/>
+
+  <text x="112" y="282" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Start ($D)</text>
+  <text x="236" y="282" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">End ($E)</text>
+  <text x="358" y="282" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Status ($H)</text>
+  <text x="510" y="282" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#6ee7b7">G$4 May 11</text>
+  <text x="646" y="282" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#6ee7b7">H$4 May 12</text>
+  <text x="782" y="282" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#6ee7b7">I$4 May 13</text>
+  <text x="918" y="282" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#6ee7b7">J$4 May 14</text>
+  <text x="1054" y="282" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#6ee7b7">K$4 May 15</text>
+
+  <line x1="442" y1="300" x2="442" y2="580" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="578" y1="300" x2="578" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="714" y1="300" x2="714" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="850" y1="300" x2="850" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="986" y1="300" x2="986" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+
+  <rect x="74" y="300" width="1052" height="90" fill="#f8fafc"/>
+  <text x="112" y="350" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#0f172a">May 11</text>
+  <text x="236" y="350" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#0f172a">May 13</text>
+  <rect x="344" y="328" width="84" height="30" rx="15" fill="#dcfce7"/>
+  <text x="386" y="348" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0a7a43">On Track</text>
+  <rect x="454" y="324" width="112" height="42" rx="6" fill="#0f9d58"/>
+  <rect x="590" y="324" width="112" height="42" rx="6" fill="#0f9d58"/>
+  <rect x="726" y="324" width="112" height="42" rx="6" fill="#0f9d58"/>
+  <text x="646" y="350" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">TRUE (GREEN)</text>
+
+  <rect x="74" y="390" width="1052" height="90" fill="#ffffff"/>
+  <text x="112" y="440" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#0f172a">May 12</text>
+  <text x="236" y="440" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#0f172a">May 14</text>
+  <rect x="344" y="418" width="84" height="30" rx="15" fill="#fee2e2"/>
+  <text x="386" y="438" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#dc2626">Delayed</text>
+  <rect x="590" y="414" width="112" height="42" rx="6" fill="#dc2626"/>
+  <rect x="726" y="414" width="112" height="42" rx="6" fill="#dc2626"/>
+  <rect x="862" y="414" width="112" height="42" rx="6" fill="#dc2626"/>
+  <text x="782" y="440" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">RULE 1 WINS (RED)</text>
+
+  <rect x="74" y="480" width="1052" height="90" fill="#f0fdf4"/>
+  <text x="112" y="530" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#0f172a">May 14</text>
+  <text x="236" y="530" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#0f172a">May 15</text>
+  <rect x="344" y="508" width="84" height="30" rx="15" fill="#dcfce7"/>
+  <text x="386" y="528" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0a7a43">Done</text>
+  <rect x="862" y="504" width="112" height="42" rx="6" fill="#0f9d58"/>
+  <rect x="998" y="504" width="112" height="42" rx="6" fill="#0f9d58"/>
+  <polygon points="1110,504 1122,525 1110,546 1098,525" fill="#0f172a"/>
+
+  <text x="600" y="648" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#64748b">M.Saikat Academy</text>
+</svg>
