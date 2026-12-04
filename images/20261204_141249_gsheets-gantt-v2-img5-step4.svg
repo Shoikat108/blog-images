@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <rect x="44" y="36" width="1112" height="576" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="74" y="64" width="142" height="30" rx="15" fill="#0f9d58"/>
+  <text x="145" y="84" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">STEP 4 GOVERNANCE</text>
+  <text x="232" y="86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#0f172a">Publishing Live Client Timelines &amp; Weekly Snapshots</text>
+
+  <rect x="74" y="132" width="242" height="270" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+  <circle cx="110" cy="172" r="18" fill="#0f9d58"/>
+  <text x="110" y="178" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">1</text>
+  <text x="140" y="178" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Protect Ranges</text>
+  <text x="94" y="220" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#334155">Lock formula columns:</text>
+  <text x="94" y="246" font-family="Consolas,monospace" font-size="13" fill="#0a7a43">E5:E40 (End Date)</text>
+  <text x="94" y="270" font-family="Consolas,monospace" font-size="13" fill="#0a7a43">J5:J40 (Sparklines)</text>
+  <text x="94" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#475569">Owners only edit Status</text>
+  <text x="94" y="330" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#475569">and % Done columns.</text>
+  <rect x="94" y="354" width="202" height="28" rx="14" fill="#dcfce7"/>
+  <text x="195" y="373" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#0a7a43">ZERO BROKEN FORMULAS</text>
+
+  <line x1="316" y1="267" x2="338" y2="267" stroke="#0f9d58" stroke-width="3"/>
+  <polygon points="338,260 350,267 338,274" fill="#0f9d58"/>
+
+  <rect x="350" y="132" width="242" height="270" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="386" cy="172" r="18" fill="#0f172a"/>
+  <text x="386" y="178" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">2</text>
+  <text x="416" y="178" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Filter Views</text>
+  <text x="370" y="220" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#334155">Per-engineer views:</text>
+  <rect x="370" y="236" width="202" height="28" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="382" y="255" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#0f172a">View: Maya (4 tasks)</text>
+  <rect x="370" y="272" width="202" height="28" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="382" y="291" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#0f172a">View: Liam (6 tasks)</text>
+  <text x="370" y="330" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#475569">Safe personal sorting</text>
+  <rect x="370" y="354" width="202" height="28" rx="14" fill="#e2e8f0"/>
+  <text x="471" y="373" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#334155">NO TEAM COLLISIONS</text>
+
+  <line x1="592" y1="267" x2="614" y2="267" stroke="#0f9d58" stroke-width="3"/>
+  <polygon points="614,260 626,267 614,274" fill="#0f9d58"/>
+
+  <rect x="626" y="132" width="242" height="270" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="662" cy="172" r="18" fill="#0f9d58"/>
+  <text x="662" y="178" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">3</text>
+  <text x="692" y="178" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Client Portal</text>
+  <text x="646" y="220" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#334155">Live Viewer-only tab:</text>
+  <text x="646" y="246" font-family="Consolas,monospace" font-size="13" fill="#0a7a43">=IMPORTRANGE(URL, ...)</text>
+  <text x="646" y="282" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#475569">Exposes clean timeline</text>
+  <text x="646" y="304" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#475569">and KPI summary while</text>
+  <text x="646" y="326" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#475569">hiding internal notes.</text>
+  <rect x="646" y="354" width="202" height="28" rx="14" fill="#dcfce7"/>
+  <text x="747" y="373" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#0a7a43">READ-ONLY CLIENT URL</text>
+
+  <line x1="868" y1="267" x2="890" y2="267" stroke="#0f9d58" stroke-width="3"/>
+  <polygon points="890,260 902,267 890,274" fill="#0f9d58"/>
+
+  <rect x="902" y="132" width="224" height="270" rx="12" fill="#0f172a"/>
+  <circle cx="938" cy="172" r="18" fill="#0f9d58"/>
+  <text x="938" y="178" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">4</text>
+  <text x="968" y="178" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">PDF Snapshot</text>
+  <text x="922" y="220" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#cbd5e1">Every Friday 16:00:</text>
+  <text x="922" y="250" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#e2e8f0">Landscape Fit-to-Width</text>
+  <text x="922" y="274" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#e2e8f0">Dated PDF archive</text>
+  <text x="922" y="298" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" fill="#e2e8f0">Auto-emailed digest</text>
+  <rect x="922" y="354" width="184" height="28" rx="14" fill="#0f9d58"/>
+  <text x="1014" y="373" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">WEEKLY AUDIT TRAIL</text>
+
+  <rect x="74" y="432" width="1052" height="148" rx="12" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="100" y="468" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="800" fill="#0a7a43">Friday Release Checklist</text>
+  <text x="100" y="502" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#0f172a">[OK] Formula ranges protected    [OK] Filter views verified per engineer    [OK] Baseline_V1 archived</text>
+  <text x="100" y="534" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#0f172a">[OK] Client Viewer URL live         [OK] Today marker aligned                    [OK] Weekly PDF exported</text>
+
+  <text x="600" y="648" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#64748b">M.Saikat Academy</text>
+</svg>
