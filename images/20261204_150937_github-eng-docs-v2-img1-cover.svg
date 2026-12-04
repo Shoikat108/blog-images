@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="627" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="28" y="24" width="1144" height="54" rx="16" fill="#f6f8fa"/>
+  <rect x="28" y="62" width="1144" height="16" fill="#f6f8fa"/>
+  <line x1="28" y1="78" x2="1172" y2="78" stroke="#d0d7de" stroke-width="1.5"/>
+  <circle cx="62" cy="51" r="7" fill="#ef4444"/>
+  <circle cx="86" cy="51" r="7" fill="#f59e0b"/>
+  <circle cx="110" cy="51" r="7" fill="#16a34a"/>
+  <text x="140" y="56" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#24292f">engineering-tools / main</text>
+  <rect x="935" y="37" width="210" height="28" rx="14" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+  <text x="1040" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#16a34a">4-STEP GIT WORKFLOW</text>
+
+  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#24292f">GitHub &amp; Cloud Version Control for Engineers</text>
+  <text x="600" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#57606a">Track Scripts, CAD Macros &amp; Technical Docs in 4 Clean Steps</text>
+
+  <line x1="150" y1="275" x2="1050" y2="275" stroke="#24292f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 520 275 C 565 275, 575 355, 625 355 L 745 355 C 795 355, 805 275, 850 275" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round"/>
+
+  <circle cx="200" cy="275" r="18" fill="#16a34a" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="420" cy="275" r="18" fill="#7c3aed" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="685" cy="355" r="18" fill="#7c3aed" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="850" cy="275" r="18" fill="#16a34a" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="1010" cy="275" r="18" fill="#24292f" stroke="#ffffff" stroke-width="4"/>
+
+  <rect x="615" y="385" width="140" height="28" rx="14" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.5"/>
+  <text x="685" y="404" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#7c3aed">feature/rebar</text>
+  <rect x="960" y="218" width="100" height="28" rx="14" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+  <text x="1010" y="237" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#16a34a">tag v1.0</text>
+
+  <rect x="75" y="438" width="245" height="145" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="93" y="454" width="76" height="24" rx="12" fill="#dcfce7"/>
+  <text x="131" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#16a34a">STEP 1</text>
+  <text x="93" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#24292f">Init &amp; Ignore</text>
+  <text x="93" y="528" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#57606a">git init -b main</text>
+  <text x="93" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Block .BAK &amp; .SV$ clutter</text>
+
+  <rect x="345" y="438" width="245" height="145" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="363" y="454" width="76" height="24" rx="12" fill="#f3e8ff"/>
+  <text x="401" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c3aed">STEP 2</text>
+  <text x="363" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#24292f">Commit Loop</text>
+  <text x="363" y="528" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#57606a">status / add / commit</text>
+  <text x="363" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Audit via git log --oneline</text>
+
+  <rect x="615" y="438" width="245" height="145" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="633" y="454" width="76" height="24" rx="12" fill="#f3e8ff"/>
+  <text x="671" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7c3aed">STEP 3</text>
+  <text x="633" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#24292f">Branch &amp; PR</text>
+  <text x="633" y="528" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#57606a">git checkout -b</text>
+  <text x="633" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Review diff &amp; safe revert</text>
+
+  <rect x="885" y="438" width="245" height="145" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="903" y="454" width="76" height="24" rx="12" fill="#dcfce7"/>
+  <text x="941" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#16a34a">STEP 4</text>
+  <text x="903" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#24292f">Push &amp; Release</text>
+  <text x="903" y="528" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#57606a">git push origin main</text>
+  <text x="903" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Tag v1.0 &amp; host static docs</text>
+
+  <text x="600" y="628" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#57606a">M.Saikat Academy</text>
+</svg>
