@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="1144" height="619" rx="18" fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+  <text x="60" y="76" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#65a30d">STEP 3 SOLVER GRID</text>
+  <text x="60" y="112" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18181b">Solver, EQN, TABLE &amp; CMPLX Mode Decision Matrix</text>
+  <g transform="translate(60,146)">
+    <rect x="0" y="0" width="525" height="202" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="202" rx="4" fill="#65a30d"/>
+    <text x="26" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">A. SOLVE (Newton Root Finder)</text>
+    <text x="26" y="66" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Best for implicit equations like x + ln(x) = 3</text>
+    <rect x="26" y="84" width="474" height="44" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="40" y="111" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b">X + ln(X) = 3  &#8594;  X = 2.20794  |  L-R = 0</text>
+    <rect x="26" y="144" width="90" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="71" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#4d7c0f" text-anchor="middle">ALPHA =</text>
+    <text x="128" y="166" font-family="Arial, sans-serif" font-size="16" fill="#52525b">+</text>
+    <rect x="148" y="144" width="128" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="212" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b" text-anchor="middle">SHIFT + CALC</text>
+    <text x="292" y="166" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Enter seed guess</text>
+  </g>
+  <g transform="translate(615,146)">
+    <rect x="0" y="0" width="525" height="202" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="202" rx="4" fill="#18181b"/>
+    <text x="26" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">B. EQN (Simultaneous &amp; Polynomial)</text>
+    <text x="26" y="66" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Best for 2x2 / 3x3 linear systems &amp; quadratics</text>
+    <rect x="26" y="84" width="474" height="44" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="40" y="111" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b">3X+2Y=12, X-Y=1  &#8594;  X = 2.8 , Y = 1.8</text>
+    <rect x="26" y="144" width="110" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="81" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b" text-anchor="middle">MODE + 5</text>
+    <text x="150" y="166" font-family="Arial, sans-serif" font-size="16" fill="#52525b">&#8594;</text>
+    <rect x="168" y="144" width="136" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="236" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#4d7c0f" text-anchor="middle">1:anX+bnY=cn</text>
+    <text x="318" y="166" font-family="Arial, sans-serif" font-size="14" fill="#52525b">KVL mesh loops</text>
+  </g>
+  <g transform="translate(60,368)">
+    <rect x="0" y="0" width="525" height="202" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="202" rx="4" fill="#18181b"/>
+    <text x="26" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">C. TABLE (f(x) Point Verification)</text>
+    <text x="26" y="66" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Best for spotting roots &amp; sketching curve values</text>
+    <rect x="26" y="84" width="474" height="44" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="40" y="111" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b">X: 0..4 Step 1  |  f(2)=0  |  f(3)=5</text>
+    <rect x="26" y="144" width="110" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="81" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b" text-anchor="middle">MODE + 7</text>
+    <text x="150" y="166" font-family="Arial, sans-serif" font-size="16" fill="#52525b">&#8594;</text>
+    <rect x="168" y="144" width="150" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="243" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#4d7c0f" text-anchor="middle">Start / End / Step</text>
+    <text x="332" y="166" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Fast sign-change check</text>
+  </g>
+  <g transform="translate(615,368)">
+    <rect x="0" y="0" width="525" height="202" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="8" height="202" rx="4" fill="#65a30d"/>
+    <text x="26" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">D. CMPLX (AC Phasors &amp; Vectors)</text>
+    <text x="26" y="66" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Best for rectangular a+bi to polar r&lt;theta math</text>
+    <rect x="26" y="84" width="474" height="44" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="40" y="111" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b">3 + 4i  &#8594;  5 &lt; 53.13 deg (Polar)</text>
+    <rect x="26" y="144" width="110" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="81" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b" text-anchor="middle">MODE + 2</text>
+    <text x="150" y="166" font-family="Arial, sans-serif" font-size="16" fill="#52525b">&#8594;</text>
+    <rect x="168" y="144" width="136" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="236" y="166" font-family="monospace" font-size="13" font-weight="bold" fill="#4d7c0f" text-anchor="middle">SHIFT + 2 (3)</text>
+    <text x="318" y="166" font-family="Arial, sans-serif" font-size="14" fill="#52525b">AC RLC impedance</text>
+  </g>
+  <line x1="60" y1="594" x2="1140" y2="594" stroke="#e4e4e7" stroke-width="2"/>
+  <text x="60" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18181b">Step 3: Built-In Solvers Cut Manual Algebra Time</text>
+  <text x="1140" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#65a30d" text-anchor="end">M.Saikat Academy</text>
+</svg>
