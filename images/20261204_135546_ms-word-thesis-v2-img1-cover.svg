@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f0f7ff"/>
+  <rect x="28" y="28" width="1144" height="619" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="28" y="28" width="1144" height="8" rx="4" fill="#1e3a8a"/>
+
+  <rect x="64" y="60" width="235" height="30" rx="15" fill="#1e3a8a"/>
+  <text x="181" y="80" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">ACADEMIC OXFORD BLUEPRINT</text>
+
+  <text x="64" y="132" font-family="Georgia, serif" font-size="33" font-weight="700" fill="#0f172a">Microsoft Word Thesis &amp; Technical Report Architecture</text>
+  <text x="64" y="164" font-family="Arial, sans-serif" font-size="18" fill="#475569">Four-step automated workflow from A4 section setup to bookmarked PDF submission</text>
+  <line x1="64" y1="184" x2="1136" y2="184" stroke="#ca8a04" stroke-width="2.5"/>
+
+  
+  <g transform="translate(64,210)">
+    <rect width="248" height="360" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect width="248" height="6" rx="3" fill="#1e3a8a"/>
+    <rect x="18" y="22" width="66" height="24" rx="4" fill="#1e3a8a"/>
+    <text x="51" y="39" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 1</text>
+    <text x="18" y="72" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#1e3a8a">Layout &amp; Styles</text>
+    <rect x="34" y="92" width="180" height="175" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="34" y="92" width="24" height="175" fill="#fef08a" opacity="0.6"/>
+    <line x1="58" y1="92" x2="58" y2="267" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="132" y="120" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">A4: 210 x 297 mm</text>
+    <text x="132" y="146" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">38 mm Left Gutter</text>
+    <text x="132" y="172" font-family="Arial, sans-serif" font-size="12" fill="#334155" text-anchor="middle">Heading 1 / 1.1 / 1.1.1</text>
+    <line x1="70" y1="210" x2="202" y2="210" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="136" y="232" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ca8a04" text-anchor="middle">Next Page Section Break</text>
+    <text x="18" y="302" font-family="Arial, sans-serif" font-size="13" fill="#334155">Isolate cover, front matter,</text>
+    <text x="18" y="322" font-family="Arial, sans-serif" font-size="13" fill="#334155">and chapters with linked</text>
+    <text x="18" y="342" font-family="Arial, sans-serif" font-size="13" fill="#334155">multilevel headings.</text>
+  </g>
+
+  
+  <g transform="translate(340,210)">
+    <rect width="248" height="360" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect width="248" height="6" rx="3" fill="#ca8a04"/>
+    <rect x="18" y="22" width="66" height="24" rx="4" fill="#ca8a04"/>
+    <text x="51" y="39" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 2</text>
+    <text x="18" y="72" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#1e3a8a">Dual Numbering</text>
+    <rect x="24" y="96" width="92" height="165" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="70" y="122" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">Front Matter</text>
+    <line x1="36" y1="142" x2="104" y2="142" stroke="#cbd5e1" stroke-width="4"/>
+    <line x1="36" y1="158" x2="96" y2="158" stroke="#cbd5e1" stroke-width="4"/>
+    <line x1="36" y1="174" x2="100" y2="174" stroke="#cbd5e1" stroke-width="4"/>
+    <rect x="46" y="228" width="48" height="22" rx="4" fill="#fef9c3" stroke="#ca8a04"/>
+    <text x="70" y="244" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#854d0e" text-anchor="middle">i, ii, iii</text>
+
+    <rect x="132" y="96" width="92" height="165" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text x="178" y="114" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#1e3a8a" text-anchor="middle">STYLEREF H1</text>
+    <line x1="144" y1="124" x2="212" y2="124" stroke="#93c5fd" stroke-width="1.5"/>
+    <line x1="144" y1="146" x2="212" y2="146" stroke="#cbd5e1" stroke-width="4"/>
+    <line x1="144" y1="162" x2="206" y2="162" stroke="#cbd5e1" stroke-width="4"/>
+    <rect x="154" y="228" width="48" height="22" rx="4" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="178" y="244" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">1, 2, 3</text>
+
+    <text x="18" y="302" font-family="Arial, sans-serif" font-size="13" fill="#334155">Disable Link to Previous,</text>
+    <text x="18" y="322" font-family="Arial, sans-serif" font-size="13" fill="#334155">separate Roman &amp; Arabic,</text>
+    <text x="18" y="342" font-family="Arial, sans-serif" font-size="13" fill="#334155">and automate headers.</text>
+  </g>
+
+  
+  <g transform="translate(616,210)">
+    <rect width="248" height="360" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect width="248" height="6" rx="3" fill="#1e3a8a"/>
+    <rect x="18" y="22" width="66" height="24" rx="4" fill="#1e3a8a"/>
+    <text x="51" y="39" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 3</text>
+    <text x="18" y="72" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#1e3a8a">Dynamic Fields</text>
+    <rect x="26" y="96" width="196" height="165" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="42" y="112" width="164" height="46" rx="4" fill="#eff6ff" stroke="#1e3a8a"/>
+    <text x="124" y="133" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">Figure 1.1 / Table 2.1</text>
+    <text x="124" y="150" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Chapter-linked Captions</text>
+    <rect x="42" y="172" width="164" height="34" rx="4" fill="#fefce8" stroke="#ca8a04"/>
+    <text x="124" y="193" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#854d0e" text-anchor="middle">Cross-Reference Fields</text>
+    <rect x="42" y="216" width="164" height="32" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="124" y="236" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">IEEE [1] &amp; APA Citations</text>
+    <text x="18" y="302" font-family="Arial, sans-serif" font-size="13" fill="#334155">Bind figures, tables, and</text>
+    <text x="18" y="322" font-family="Arial, sans-serif" font-size="13" fill="#334155">Manage Sources for zero</text>
+    <text x="18" y="342" font-family="Arial, sans-serif" font-size="13" fill="#334155">manual renumbering.</text>
+  </g>
+
+  
+  <g transform="translate(892,210)">
+    <rect width="244" height="360" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect width="244" height="6" rx="3" fill="#ca8a04"/>
+    <rect x="18" y="22" width="66" height="24" rx="4" fill="#ca8a04"/>
+    <text x="51" y="39" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 4</text>
+    <text x="18" y="72" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#1e3a8a">TOC &amp; PDF Export</text>
+    <rect x="24" y="96" width="196" height="165" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="40" y="120" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#1e3a8a">Contents</text>
+    <text x="40" y="142" font-family="Arial, sans-serif" font-size="11" fill="#334155">1. Introduction ......... 1</text>
+    <text x="48" y="160" font-family="Arial, sans-serif" font-size="11" fill="#475569">1.1 Scope ................ 2</text>
+    <text x="40" y="180" font-family="Arial, sans-serif" font-size="11" fill="#334155">List of Figures .......... iv</text>
+    <rect x="38" y="198" width="168" height="22" rx="4" fill="#1e3a8a"/>
+    <text x="122" y="213" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">Ctrl+A + F9 Refresh</text>
+    <rect x="38" y="228" width="168" height="22" rx="4" fill="#fef9c3" stroke="#ca8a04"/>
+    <text x="122" y="243" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#854d0e" text-anchor="middle">PDF Heading Bookmarks</text>
+    <text x="18" y="302" font-family="Arial, sans-serif" font-size="13" fill="#334155">One-click Table of Contents,</text>
+    <text x="18" y="322" font-family="Arial, sans-serif" font-size="13" fill="#334155">List of Figures, and live</text>
+    <text x="18" y="342" font-family="Arial, sans-serif" font-size="13" fill="#334155">PDF sidebar navigation.</text>
+  </g>
+
+  <line x1="64" y1="596" x2="1136" y2="596" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="64" y="625" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">M.Saikat Academy</text>
+  <text x="1136" y="625" font-family="Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="end">Microsoft Word Technical Report &amp; Thesis Guide</text>
+</svg>
