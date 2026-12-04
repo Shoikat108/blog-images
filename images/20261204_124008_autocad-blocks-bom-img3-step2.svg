@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111c3a" />
+      <stop offset="100%" stop-color="#0a1124" />
+    </linearGradient>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#bpGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <text x="36" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Home</text>
+  <rect x="82" y="6" width="58" height="20" rx="3" fill="#0284c7" />
+  <text x="111" y="20" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Insert</text>
+  <text x="158" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Block Editor</text>
+  <text x="244" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Manage Attributes</text>
+  <text x="1182" y="20" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" text-anchor="end">STEP2_ATTDEF_SCHEMA.dwg [BEDIT]</text>
+
+  
+  <g transform="translate(1148, 78)">
+    <circle cx="0" cy="0" r="30" fill="#070d1f" fill-opacity="0.7" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,2" />
+    <rect x="-15" y="-15" width="30" height="30" fill="#1e293b" stroke="#38bdf8" stroke-width="1.4" rx="2" />
+    <text x="0" y="4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">TOP</text>
+    <text x="0" y="-20" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">N</text>
+    <text x="0" y="27" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">S</text>
+    <text x="22" y="3" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">E</text>
+    <text x="-22" y="3" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">W</text>
+  </g>
+
+  
+  <g transform="translate(26, 588)">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="36,0 30,-3.5 30,3.5" fill="#ef4444" />
+    <text x="42" y="4" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <line x1="0" y1="0" x2="0" y2="-36" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-36 -3.5,-30 3.5,-30" fill="#10b981" />
+    <text x="-4" y="-42" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700">Y</text>
+    <line x1="0" y1="0" x2="-13" y2="13" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="-22" y="22" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+    <rect x="-3" y="-3" width="6" height="6" fill="#0b132b" stroke="#f8fafc" stroke-width="1.2" />
+  </g>
+
+  
+  <text x="600" y="76" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" text-anchor="middle" letter-spacing="0.8">STEP 2: INTELLIGENT METADATA TAGS WITH ATTDEF</text>
+  <text x="600" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle">
+    <tspan fill="#38bdf8">ATTRIBUTE ARCHITECTURE</tspan>
+    <tspan fill="#f8fafc">  |  TAG SCHEMA, VISIBILITY MODES, EATTEDIT &amp; ATTSYNC</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">1. ATTDEF TAG SPECIFICATION TABLE</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(102, 178)" font-family="Consolas, monospace" font-size="11.5">
+    <rect x="0" y="0" width="450" height="122" rx="6" fill="#070d1f" stroke="#1e3a5f" stroke-width="1.2" />
+    <rect x="0" y="0" width="450" height="26" rx="6" fill="#162447" />
+    <text x="12" y="17" fill="#38bdf8" font-weight="700">TAG (NO SPACE)</text>
+    <text x="148" y="17" fill="#38bdf8" font-weight="700">DEFAULT</text>
+    <text x="252" y="17" fill="#38bdf8" font-weight="700">MODE</text>
+    <text x="354" y="17" fill="#38bdf8" font-weight="700">LOCK POS</text>
+
+    <text x="12" y="46" fill="#facc15" font-weight="700">DOOR_ID</text>
+    <text x="148" y="46" fill="#f8fafc">D-101</text>
+    <text x="252" y="46" fill="#10b981" font-weight="700">Visible</text>
+    <text x="372" y="46" fill="#f8fafc">[ON]</text>
+    <line x1="10" y1="54" x2="440" y2="54" stroke="#1e293b" stroke-width="1" />
+
+    <text x="12" y="70" fill="#cbd5e1">WIDTH</text>
+    <text x="148" y="70" fill="#f8fafc">900 mm</text>
+    <text x="252" y="70" fill="#38bdf8">Invisible</text>
+    <text x="372" y="70" fill="#f8fafc">[ON]</text>
+    <line x1="10" y1="78" x2="440" y2="78" stroke="#1e293b" stroke-width="1" />
+
+    <text x="12" y="94" fill="#cbd5e1">HEIGHT</text>
+    <text x="148" y="94" fill="#f8fafc">2100 mm</text>
+    <text x="252" y="94" fill="#38bdf8">Invisible</text>
+    <text x="372" y="94" fill="#f8fafc">[ON]</text>
+    <line x1="10" y1="102" x2="440" y2="102" stroke="#1e293b" stroke-width="1" />
+
+    <text x="12" y="116" fill="#cbd5e1">FIRE_RATING</text>
+    <text x="148" y="116" fill="#f8fafc">60 MIN</text>
+    <text x="252" y="116" fill="#38bdf8">Invisible</text>
+    <text x="372" y="116" fill="#f8fafc">[ON]</text>
+  </g>
+
+  <rect x="147" y="314" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="330" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">ATTDEF (ATT)  |  TAG, PROMPT &amp; DEFAULT</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">2. VISIBLE VS. INVISIBLE PLOT DISPLAY</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(626, 178)">
+    
+    <rect x="0" y="0" width="214" height="122" rx="6" fill="#070d1f" stroke="#38bdf8" stroke-width="1.3" />
+    <text x="107" y="20" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">PLOT VIEW (ATTDISP: NORMAL)</text>
+    <rect x="34" y="42" width="8" height="58" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1.6" />
+    <path d="M 42 42 A 58 58 0 0 1 100 100" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="4,2" />
+    <circle cx="146" cy="70" r="22" fill="#0284c7" fill-opacity="0.25" stroke="#facc15" stroke-width="1.8" />
+    <text x="146" y="75" fill="#facc15" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">D-101</text>
+
+    
+    <rect x="236" y="0" width="214" height="122" rx="6" fill="#070d1f" stroke="#10b981" stroke-width="1.3" stroke-dasharray="4,2" />
+    <text x="343" y="20" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">QA / BOM VIEW (ATTDISP: ON)</text>
+    <text x="252" y="44" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700">DOOR_ID:     D-101</text>
+    <text x="252" y="64" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5">WIDTH:       900 mm</text>
+    <text x="252" y="84" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5">HEIGHT:      2100 mm</text>
+    <text x="252" y="104" fill="#10b981" font-family="Consolas, monospace" font-size="11.5">FIRE_RATING: 60 MIN</text>
+  </g>
+
+  <rect x="671" y="314" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="330" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">CLEAN FLOOR PLANS  |  HIDDEN SCHEDULE DATA</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">3. ENHANCED ATTRIBUTE EDITOR (EATTEDIT)</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(102, 424)">
+    <rect x="0" y="0" width="450" height="122" rx="6" fill="#070d1f" stroke="#38bdf8" stroke-width="1.3" />
+    
+    <rect x="10" y="8" width="90" height="22" rx="4" fill="#0284c7" />
+    <text x="55" y="23" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Attribute</text>
+    <rect x="106" y="8" width="96" height="22" rx="4" fill="#1e293b" />
+    <text x="154" y="23" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Text Options</text>
+    <rect x="208" y="8" width="84" height="22" rx="4" fill="#1e293b" />
+    <text x="250" y="23" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Properties</text>
+    <text x="438" y="23" fill="#facc15" font-family="Consolas, monospace" font-size="10.5" text-anchor="end">Double-Click Block</text>
+
+    
+    <rect x="12" y="38" width="426" height="32" rx="4" fill="#0f2942" stroke="#38bdf8" stroke-width="1" />
+    <text x="24" y="58" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">DOOR_ID:</text>
+    <text x="130" y="58" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">D-101</text>
+    <text x="188" y="58" fill="#facc15" font-family="Consolas, monospace" font-size="12" font-weight="700">&#8594;  D-102</text>
+
+    <rect x="12" y="78" width="426" height="32" rx="4" fill="#0b1f2e" stroke="#10b981" stroke-width="1" />
+    <text x="24" y="98" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">FIRE_RATING:</text>
+    <text x="130" y="98" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">60 MIN</text>
+    <text x="188" y="98" fill="#10b981" font-family="Consolas, monospace" font-size="12" font-weight="700">&#8594;  90 MIN (Instance Only)</text>
+  </g>
+
+  <rect x="147" y="560" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="576" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">EATTEDIT  |  EDIT VALUES WITHOUT EXPLODING</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">4. GLOBAL SYNC WITH ATTSYNC &amp; BATTMAN</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(626, 434)">
+    
+    <rect x="0" y="8" width="128" height="88" rx="6" fill="#070d1f" stroke="#38bdf8" stroke-width="1.3" />
+    <text x="64" y="30" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">BEDIT UPDATE</text>
+    <text x="64" y="52" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Add New Tag:</text>
+    <text x="64" y="72" fill="#facc15" font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">HARDWARE_SET</text>
+
+    
+    <line x1="132" y1="52" x2="156" y2="52" stroke="#facc15" stroke-width="2" />
+    <polygon points="160,52 152,47 152,57" fill="#facc15" />
+
+    
+    <rect x="162" y="8" width="122" height="88" rx="6" fill="#070d1f" stroke="#facc15" stroke-width="1.5" />
+    <text x="223" y="34" fill="#facc15" font-family="Consolas, monospace" font-size="12.5" font-weight="700" text-anchor="middle">ATTSYNC</text>
+    <text x="223" y="56" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Select Block</text>
+    <text x="223" y="76" fill="#10b981" font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">Sync All Copies</text>
+
+    
+    <line x1="288" y1="52" x2="312" y2="52" stroke="#10b981" stroke-width="2" />
+    <polygon points="316,52 308,47 308,57" fill="#10b981" />
+
+    
+    <rect x="318" y="8" width="132" height="88" rx="6" fill="#070d1f" stroke="#10b981" stroke-width="1.4" />
+    <text x="384" y="30" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">ALL 48 BLOCKS</text>
+    <text x="384" y="52" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Updated Instantly</text>
+    <text x="384" y="74" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">Old Values Kept!</text>
+  </g>
+
+  <rect x="671" y="560" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="576" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">ATTSYNC &amp; BATTMAN  |  SAFE SCHEMA UPDATES</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="18" y="637" font-family="Consolas, monospace" font-size="12.5">
+    <tspan fill="#facc15" font-weight="700">Command: </tspan>
+    <tspan fill="#10b981" font-weight="700">ATTDEF (ATT)</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">BLOCK</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">EATTEDIT</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">BATTMAN</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#10b981" font-weight="700">ATTSYNC</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">ATTDISP</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
