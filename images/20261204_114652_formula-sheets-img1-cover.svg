@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.55" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.16" />
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrowYellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="1200" height="675" fill="url(#grid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e293b" stroke-width="1" />
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700">
+    <rect x="14" y="5" width="94" height="22" rx="3" fill="#0f2544" stroke="#38bdf8" stroke-width="1" />
+    <text x="61" y="20" text-anchor="middle" fill="#38bdf8">OVERVIEW</text>
+    <text x="145" y="20" text-anchor="middle" fill="#94a3b8">A4-GRID</text>
+    <text x="225" y="20" text-anchor="middle" fill="#94a3b8">EQUATIONS</text>
+    <text x="312" y="20" text-anchor="middle" fill="#94a3b8">DIAGRAMS</text>
+    <text x="394" y="20" text-anchor="middle" fill="#94a3b8">REDRAW</text>
+    <text x="1115" y="20" text-anchor="end" fill="#64748b">SMART STUDY // MODULE 05</text>
+  </g>
+
+  
+  <g transform="translate(1134, 76)">
+    <circle cx="0" cy="0" r="32" fill="#070d1f" stroke="#38bdf8" stroke-width="1.2" opacity="0.88" />
+    <text x="0" y="-21" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#38bdf8">N</text>
+    <text x="0" y="29" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#64748b">S</text>
+    <text x="24" y="3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#64748b">E</text>
+    <text x="-24" y="3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#64748b">W</text>
+    <rect x="-14" y="-14" width="28" height="28" rx="3" fill="#132244" stroke="#facc15" stroke-width="1.3" />
+    <text x="0" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <text x="580" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#facc15" letter-spacing="0.6">TECHNICAL FORMULA SHEET &amp; DIAGRAM REVISION GUIDE</text>
+  <text x="580" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.5" font-weight="700">
+    <tspan fill="#38bdf8">4-STEP BLUEPRINT: </tspan>
+    <tspan fill="#f8fafc">BUILD HIGH-YIELD EXAM CHEAT SHEETS IN ONE A4 LANDSCAPE MODULE</tspan>
+  </text>
+
+  
+  <g>
+    <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="82" y="132" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="82" y1="162" x2="572" y2="162" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="98" y="152" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">STEP 1: A4 LANDSCAPE 4-QUADRANT GRID</text>
+
+    
+    <rect x="116" y="178" width="224" height="126" rx="3" fill="#071022" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="124" y="186" width="208" height="14" fill="#172a4d" stroke="#38bdf8" stroke-width="0.8" />
+    <text x="228" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#e0f2fe">MODULE HEADER // 297 x 210 MM</text>
+    <line x1="228" y1="204" x2="228" y2="298" stroke="#10b981" stroke-width="1.2" stroke-dasharray="4 3" />
+    <line x1="124" y1="251" x2="332" y2="251" stroke="#10b981" stroke-width="1.2" stroke-dasharray="4 3" />
+    <text x="176" y="232" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">Q1: LAWS</text>
+    <text x="280" y="232" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">Q2: EQUATIONS</text>
+    <text x="176" y="279" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">Q3: DIAGRAMS</text>
+    <text x="280" y="279" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#f43f5e">Q4: SIGN TRAPS</text>
+
+    
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e2e8f0">
+      <text x="358" y="196" fill="#38bdf8" font-weight="700">LAYOUT RULES:</text>
+      <text x="358" y="218">&#8226; 297 x 210 mm A4</text>
+      <text x="358" y="238">&#8226; 10 mm Safe Margin</text>
+      <text x="358" y="258">&#8226; Corner Index Tags</text>
+      <text x="358" y="278">&#8226; Max 1 Sheet/Mod</text>
+      <text x="358" y="298" fill="#10b981" font-weight="700">&#8226; 25% Whitespace</text>
+    </g>
+
+    
+    <rect x="192" y="316" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="327" y="332" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">297x210 MM | 1 SHEET PER MODULE</text>
+  </g>
+
+  
+  <g>
+    <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="606" y="132" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="606" y1="162" x2="1096" y2="162" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="622" y="152" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">STEP 2: EQUATION + UNIT &amp; BOUNDARY TAGS</text>
+
+    
+    <rect x="630" y="176" width="204" height="58" rx="6" fill="#071022" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="732" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">BASE GOVERNING LAW</text>
+    <text x="732" y="220" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#f8fafc">&#963; = (M &#183; y) / I</text>
+
+    
+    <rect x="854" y="176" width="218" height="36" rx="5" fill="#0c243a" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="866" y="192" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">[SI UNITS]</text>
+    <text x="866" y="206" font-family="Consolas, monospace" font-size="10.5" fill="#e2e8f0">&#963;: Pa | M: N&#183;m | y: m | I: m^4</text>
+
+    <rect x="854" y="220" width="218" height="36" rx="5" fill="#0b2922" stroke="#10b981" stroke-width="1.2" />
+    <text x="866" y="236" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">[VALIDITY]</text>
+    <text x="866" y="250" font-family="Consolas, monospace" font-size="10.5" fill="#e2e8f0">Linear-elastic, symmetric beam</text>
+
+    <rect x="854" y="264" width="218" height="36" rx="5" fill="#2d1220" stroke="#f43f5e" stroke-width="1.2" />
+    <text x="866" y="280" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#fb7185">[SIGN TRAP]</text>
+    <text x="866" y="294" font-family="Consolas, monospace" font-size="10.5" fill="#ffe4e6">+Tension / -Compression fiber</text>
+
+    
+    <line x1="834" y1="195" x2="850" y2="195" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrowCyan)" />
+    <path d="M 732 234 L 732 282 L 850 282" fill="none" stroke="#f43f5e" stroke-width="1.4" marker-end="url(#arrowRed)" />
+    <path d="M 780 234 L 780 238 L 850 238" fill="none" stroke="#10b981" stroke-width="1.4" marker-end="url(#arrowGreen)" />
+
+    <rect x="630" y="252" width="180" height="48" rx="5" fill="#071022" stroke="#475569" stroke-width="1" />
+    <text x="642" y="271" font-family="Consolas, monospace" font-size="10.5" fill="#facc15">ZERO DERIVATION FLUFF</text>
+    <text x="642" y="289" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Keep 6-10 core laws / sheet</text>
+
+    
+    <rect x="716" y="316" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="851" y="332" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">BASE LAW + SI UNITS + BOUNDARIES</text>
+  </g>
+
+  
+  <g>
+    <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="82" y="378" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="82" y1="408" x2="572" y2="408" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="98" y="398" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">STEP 3: LABELED MINI-DIAGRAMS &amp; 3-INK SYSTEM</text>
+
+    
+    <rect x="102" y="422" width="144" height="122" rx="5" fill="#071022" stroke="#334155" stroke-width="1.2" />
+    <text x="174" y="438" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">MINI FBD</text>
+    <line x1="120" y1="490" x2="228" y2="490" stroke="#f8fafc" stroke-width="4" />
+    <line x1="174" y1="452" x2="174" y2="484" stroke="#f43f5e" stroke-width="2" marker-end="url(#arrowRed)" />
+    <text x="184" y="468" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fb7185">P</text>
+    <line x1="126" y1="528" x2="126" y2="498" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowCyan)" />
+    <line x1="222" y1="528" x2="222" y2="498" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowCyan)" />
+    <text x="126" y="539" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#e0f2fe">Ra</text>
+    <text x="222" y="539" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#e0f2fe">Rb</text>
+
+    
+    <rect x="256" y="422" width="144" height="122" rx="5" fill="#071022" stroke="#334155" stroke-width="1.2" />
+    <text x="328" y="438" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#10b981">MINI CIRCUIT</text>
+    <rect x="278" y="458" width="98" height="62" fill="none" stroke="#f8fafc" stroke-width="1.6" />
+    <circle cx="278" cy="489" r="10" fill="#071022" stroke="#38bdf8" stroke-width="1.6" />
+    <text x="278" y="493" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#38bdf8">V</text>
+    <rect x="312" y="451" width="30" height="14" fill="#0d172f" stroke="#facc15" stroke-width="1.5" />
+    <text x="327" y="462" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#facc15">R</text>
+    <line x1="368" y1="483" x2="384" y2="483" stroke="#10b981" stroke-width="2" />
+    <line x1="368" y1="494" x2="384" y2="494" stroke="#10b981" stroke-width="2" />
+    <text x="358" y="538" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#cbd5e1">KVL Loop I(t)</text>
+
+    
+    <rect x="410" y="422" width="142" height="122" rx="5" fill="#071022" stroke="#334155" stroke-width="1.2" />
+    <text x="481" y="438" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#facc15">3-INK CODE</text>
+    <rect x="422" y="452" width="14" height="14" rx="2" fill="#f8fafc" />
+    <text x="444" y="463" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#f8fafc">Black: Laws</text>
+    <rect x="422" y="482" width="14" height="14" rx="2" fill="#38bdf8" />
+    <text x="444" y="493" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#e0f2fe">Blue: Units</text>
+    <rect x="422" y="512" width="14" height="14" rx="2" fill="#f43f5e" />
+    <text x="444" y="523" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ffe4e6">Red: Traps</text>
+
+    
+    <rect x="192" y="562" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="327" y="578" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">FBD + CIRCUITS + 3-INK HIERARCHY</text>
+  </g>
+
+  
+  <g>
+    <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d172f" stroke="#10b981" stroke-width="2" />
+    <rect x="606" y="378" width="490" height="30" rx="8" fill="#112240" />
+    <line x1="606" y1="408" x2="1096" y2="408" stroke="#10b981" stroke-width="1" opacity="0.6" />
+    <text x="622" y="398" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">STEP 4: 5-MIN BLIND REDRAW &amp; 48H SCAN</text>
+
+    
+    <rect x="626" y="428" width="96" height="44" rx="6" fill="#071022" stroke="#38bdf8" stroke-width="1.4" />
+    <text x="674" y="447" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">1. COVER</text>
+    <text x="674" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">Flip Master</text>
+
+    <line x1="722" y1="450" x2="740" y2="450" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrowCyan)" />
+
+    <rect x="744" y="428" width="96" height="44" rx="6" fill="#071022" stroke="#facc15" stroke-width="1.4" />
+    <text x="792" y="447" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#facc15">2. REDRAW</text>
+    <text x="792" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#cbd5e1">5:00 Timer</text>
+
+    <line x1="840" y1="450" x2="858" y2="450" stroke="#facc15" stroke-width="1.8" marker-end="url(#arrowYellow)" />
+
+    <rect x="862" y="428" width="96" height="44" rx="6" fill="#2d1220" stroke="#f43f5e" stroke-width="1.4" />
+    <text x="910" y="447" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#fb7185">3. AUDIT</text>
+    <text x="910" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#ffe4e6">Box Gaps</text>
+
+    <line x1="958" y1="450" x2="976" y2="450" stroke="#10b981" stroke-width="1.8" marker-end="url(#arrowGreen)" />
+
+    <rect x="980" y="428" width="96" height="44" rx="6" fill="#0b2922" stroke="#10b981" stroke-width="1.4" />
+    <text x="1028" y="447" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#10b981">4. 48H SCAN</text>
+    <text x="1028" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#d1fae5">3-Min Passes</text>
+
+    
+    <rect x="626" y="494" width="450" height="52" rx="6" fill="#071022" stroke="#334155" stroke-width="1.2" />
+    <text x="640" y="513" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#e2e8f0">ACTIVE RECALL RETENTION TARGET:</text>
+    <text x="1062" y="513" text-anchor="end" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">95% EXAM SPEED</text>
+    <rect x="640" y="523" width="422" height="12" rx="6" fill="#1e293b" />
+    <rect x="640" y="523" width="398" height="12" rx="6" fill="#10b981" />
+
+    
+    <rect x="716" y="562" width="270" height="24" rx="12" fill="#38bdf8" />
+    <text x="851" y="578" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="800" fill="#0b132b">5-MIN RECALL + 48H COMPRESSION</text>
+  </g>
+
+  
+  <g transform="translate(36, 586)">
+    <line x1="0" y1="0" x2="28" y2="0" stroke="#f43f5e" stroke-width="2" marker-end="url(#arrowRed)" />
+    <line x1="0" y1="0" x2="0" y2="-28" stroke="#10b981" stroke-width="2" marker-end="url(#arrowGreen)" />
+    <line x1="0" y1="0" x2="-16" y2="16" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowCyan)" />
+    <text x="34" y="4" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#f43f5e">X</text>
+    <text x="-4" y="-34" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">Y</text>
+    <text x="-26" y="24" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#1e293b" stroke-width="1" />
+  <text x="20" y="637" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">
+    <tspan fill="#38bdf8">CMD: </tspan>
+    <tspan fill="#e2e8f0">SETUP_A4_4QUAD  |  EXTRACT_SI_BOUNDARIES  |  PAIR_3INK_DIAGRAMS  |  RUN_5MIN_BLIND_REDRAW</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050914" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#0f172a" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#94a3b8" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
