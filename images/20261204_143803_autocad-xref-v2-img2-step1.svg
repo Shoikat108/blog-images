@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f0fdfa"/>
+  <rect x="24" y="24" width="1152" height="627" rx="18" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="24" y="24" width="1152" height="80" rx="18" fill="#134e4a"/>
+  <rect x="24" y="88" width="1152" height="16" fill="#134e4a"/>
+  <rect x="24" y="100" width="1152" height="6" fill="#0284c7"/>
+  <text x="60" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Step 1: Base-Plan Prep &amp; Shared 0,0,0 Origin Pipeline</text>
+  <text x="60" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ccfbf1">Clean source DWGs before anyone attaches a single reference</text>
+
+  
+  <rect x="55" y="155" width="235" height="230" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="90" cy="190" r="18" fill="#134e4a"/>
+  <text x="90" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">1</text>
+  <text x="118" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#134e4a">Set 0,0,0 Datum</text>
+  <text x="75" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Move Grid A-1 corner</text>
+  <text x="75" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">directly to 0,0,0.</text>
+  <rect x="75" y="280" width="195" height="82" rx="8" fill="#ffffff" stroke="#0284c7" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="172" y="310" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0284c7">CMD: MOVE / BASE</text>
+  <text x="172" y="335" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Check ID = 0,0,0</text>
+  <text x="172" y="354" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Flatten Z = 0</text>
+
+  <line x1="290" y1="270" x2="332" y2="270" stroke="#0284c7" stroke-width="3.5" marker-end="url(#arr2)"/>
+
+  <rect x="338" y="155" width="235" height="230" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="373" cy="190" r="18" fill="#134e4a"/>
+  <text x="373" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">2</text>
+  <text x="401" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#134e4a">Lock UNITS</text>
+  <text x="358" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Match insertion units</text>
+  <text x="358" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">across all disciplines.</text>
+  <rect x="358" y="280" width="195" height="82" rx="8" fill="#ffffff" stroke="#0284c7" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="455" y="310" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0284c7">CMD: UNITS / INSUNITS</text>
+  <text x="455" y="335" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">4 = Millimeters</text>
+  <text x="455" y="354" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">1 = Inches (No Mix)</text>
+
+  <line x1="573" y1="270" x2="615" y2="270" stroke="#0284c7" stroke-width="3.5" marker-end="url(#arr2)"/>
+
+  <rect x="621" y="155" width="235" height="230" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="656" cy="190" r="18" fill="#134e4a"/>
+  <text x="656" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">3</text>
+  <text x="684" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#134e4a">PURGE &amp; AUDIT</text>
+  <text x="641" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Remove unused blocks,</text>
+  <text x="641" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">duplicate lines, errors.</text>
+  <rect x="641" y="280" width="195" height="82" rx="8" fill="#ffffff" stroke="#0284c7" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="738" y="310" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0284c7">CMD: PURGE + AUDIT</text>
+  <text x="738" y="335" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Fix Errors: Yes</text>
+  <text x="738" y="354" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Strip Paper Titleblocks</text>
+
+  <line x1="856" y1="270" x2="898" y2="270" stroke="#0284c7" stroke-width="3.5" marker-end="url(#arr2)"/>
+
+  <rect x="904" y="155" width="235" height="230" rx="12" fill="#134e4a" stroke="#0284c7" stroke-width="2.5"/>
+  <circle cx="939" cy="190" r="18" fill="#0284c7"/>
+  <text x="939" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">4</text>
+  <text x="967" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Lock &amp; Save</text>
+  <text x="924" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ccfbf1">Lock grid and boundary</text>
+  <text x="924" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ccfbf1">layers; set UCS World.</text>
+  <rect x="924" y="280" width="195" height="82" rx="8" fill="#0f766e" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="1021" y="310" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">BASE DWG READY</text>
+  <text x="1021" y="335" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e0f2fe">Zoom Extents + Save</text>
+  <text x="1021" y="354" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ccfbf1">Safe for Team Attach</text>
+
+  
+  <rect x="55" y="420" width="1084" height="160" rx="12" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+  <text x="85" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#134e4a">Origin Alignment Verification (Grid A-1 Anchor)</text>
+  <line x1="120" y1="540" x2="430" y2="540" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="170" y1="470" x2="170" y2="565" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="170" cy="540" r="10" fill="#0284c7"/>
+  <text x="190" y="532" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#134e4a">Grid A-1 = 0,0,0</text>
+  <text x="190" y="556" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Identical datum in Arch, Struct, and MEP</text>
+
+  <rect x="560" y="444" width="545" height="112" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="585" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#134e4a">Pre-Save Checklist</text>
+  <text x="585" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">1. All stray far-away objects deleted (Zoom Extents fits building)</text>
+  <text x="585" y="524" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">2. Layers prefixed cleanly (A-*, S-*, M-*) for easy sheet filtering</text>
+  <text x="585" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">3. No title blocks or viewports left inside the shared base plan</text>
+
+  <line x1="60" y1="608" x2="1140" y2="608" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="60" y="633" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#134e4a">Step 1: Clean Base Plans</text>
+  <text x="1140" y="633" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0284c7">M.Saikat Academy</text>
+</svg>
