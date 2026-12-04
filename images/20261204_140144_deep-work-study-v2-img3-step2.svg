@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fffdf7"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#064e3b"/>
+  <rect x="48" y="38" width="140" height="30" rx="15" fill="#d97706"/>
+  <text x="118" y="58" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 2 CYCLE</text>
+  <text x="48" y="106" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#064e3b">Execute Distraction-Free 50/10 Deep Work Cycles</text>
+  <text x="48" y="138" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" fill="#4b5563">50 minutes of protected problem solving paired with a 10-minute off-screen recovery reset</text>
+
+  
+  <rect x="48" y="168" width="470" height="432" rx="18" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+  <text x="283" y="206" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#064e3b" text-anchor="middle">THE 60-MINUTE DEEP SPRINT RING</text>
+
+  <circle cx="283" cy="368" r="132" fill="#ecfdf5" stroke="#064e3b" stroke-width="26"/>
+  
+  <path d="M283 236 A132 132 0 0 1 397 302" fill="none" stroke="#d97706" stroke-width="26" stroke-linecap="butt"/>
+  <circle cx="283" cy="368" r="88" fill="#ffffff"/>
+  <text x="283" y="356" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" fill="#064e3b" text-anchor="middle">50 / 10</text>
+  <text x="283" y="384" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#4b5563" text-anchor="middle">MINUTES PER CYCLE</text>
+  <text x="283" y="408" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#d97706" text-anchor="middle">Repeat 2x per 2-hr block</text>
+
+  
+  <rect x="86" y="532" width="186" height="42" rx="10" fill="#064e3b"/>
+  <text x="179" y="558" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">50m Deep Focus Arc</text>
+  <rect x="294" y="532" width="186" height="42" rx="10" fill="#d97706"/>
+  <text x="387" y="558" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">10m Physical Reset</text>
+
+  
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="544" y="168" width="608" height="96" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+    <circle cx="592" cy="216" r="22" fill="#064e3b"/>
+    <text x="592" y="222" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="632" y="206" font-size="18" font-weight="700" fill="#064e3b">Phone in Another Room</text>
+    <text x="632" y="232" font-size="14" fill="#374151">Remove visual temptation completely. Use an analog or desk timer instead.</text>
+
+    <rect x="544" y="280" width="608" height="96" rx="14" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+    <circle cx="592" cy="328" r="22" fill="#064e3b"/>
+    <text x="592" y="334" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="632" y="318" font-size="18" font-weight="700" fill="#064e3b">Airplane or Strict Focus Mode</text>
+    <text x="632" y="344" font-size="14" fill="#374151">Block desktop notifications, chat badges, and popups before pressing start.</text>
+
+    <rect x="544" y="392" width="608" height="96" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+    <circle cx="592" cy="440" r="22" fill="#064e3b"/>
+    <text x="592" y="446" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="632" y="430" font-size="18" font-weight="700" fill="#064e3b">Single-Tab Workspace Rule</text>
+    <text x="632" y="456" font-size="14" fill="#374151">Keep only one active PDF, CAD file, or problem sheet open in full screen.</text>
+
+    <rect x="544" y="504" width="608" height="96" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+    <circle cx="592" cy="552" r="22" fill="#d97706"/>
+    <text x="592" y="558" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="632" y="542" font-size="18" font-weight="700" fill="#92400e">Concrete Micro-Goal per Block</text>
+    <text x="632" y="568" font-size="14" fill="#4b5563">Example: Solve Problems 4 to 9 unaided, then stand and hydrate for 10m.</text>
+  </g>
+
+  <line x1="48" y1="628" x2="1152" y2="628" stroke="#d1d5db" stroke-width="1"/>
+  <text x="48" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b">M.Saikat Academy</text>
+  <text x="1152" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="end">Step 2: 50/10 Deep Work Cycles</text>
+</svg>
