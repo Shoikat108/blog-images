@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f5f3ff"/>
+  <rect x="36" y="32" width="1128" height="611" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="3"/>
+  <text x="72" y="88" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#4c1d95">Step 4 Checklist: Smart Plug-In &amp; Boundary Verification</text>
+  <rect x="928" y="56" width="200" height="34" rx="17" fill="#4c1d95"/>
+  <text x="1028" y="79" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">MCQ ACCURACY AUDIT</text>
+
+  <rect x="68" y="130" width="334" height="422" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+  <rect x="94" y="158" width="118" height="30" rx="15" fill="#0d9488"/>
+  <text x="153" y="178" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">CHECK 1</text>
+  <text x="94" y="224" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">Clean Number</text>
+  <text x="94" y="252" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">Plug-In</text>
+  <rect x="94" y="278" width="282" height="122" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="114" y="310" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e1b4b">Base-100 for Percents:</text>
+  <text x="114" y="338" font-family="Arial, sans-serif" font-size="15" fill="#475569">100 -&gt; +20% (120) -&gt; -20% (96)</text>
+  <text x="114" y="372" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#0d9488">Instant Result: -4% Net</text>
+  <text x="94" y="438" font-family="Arial, sans-serif" font-size="15" fill="#334155">Use x = 2, y = 3 for algebraic</text>
+  <text x="94" y="464" font-family="Arial, sans-serif" font-size="15" fill="#334155">MCQs so options never tie</text>
+  <text x="94" y="490" font-family="Arial, sans-serif" font-size="15" fill="#334155">at trivial 0 or 1 values.</text>
+
+  <rect x="433" y="130" width="334" height="422" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="459" y="158" width="118" height="30" rx="15" fill="#4c1d95"/>
+  <text x="518" y="178" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">CHECK 2</text>
+  <text x="459" y="224" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">Boundary &amp;</text>
+  <text x="459" y="252" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">Symmetry Pruning</text>
+  <rect x="459" y="278" width="282" height="122" rx="12" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="479" y="310" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e1b4b">Test Extreme Cases:</text>
+  <text x="479" y="338" font-family="Arial, sans-serif" font-size="15" fill="#475569">Set rate = 0 or equal vars</text>
+  <text x="479" y="372" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#4c1d95">Eliminate asymmetric traps</text>
+  <text x="459" y="438" font-family="Arial, sans-serif" font-size="15" fill="#334155">Always avoid values that</text>
+  <text x="459" y="464" font-family="Arial, sans-serif" font-size="15" fill="#334155">turn any denominator into</text>
+  <text x="459" y="490" font-family="Arial, sans-serif" font-size="15" fill="#334155">zero during substitution.</text>
+
+  <rect x="798" y="130" width="334" height="422" rx="16" fill="#4c1d95"/>
+  <rect x="824" y="158" width="118" height="30" rx="15" fill="#0d9488"/>
+  <text x="883" y="178" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">FINAL GATE</text>
+  <text x="824" y="224" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Unit, Sign &amp;</text>
+  <text x="824" y="252" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#5eead4">Target Audit</text>
+  <rect x="824" y="278" width="282" height="236" rx="12" fill="#3b0764" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="844" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">[OK] Degree &amp; units match</text>
+  <text x="844" y="362" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">[OK] Sign direction verified</text>
+  <text x="844" y="406" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">[OK] Exact target answered</text>
+  <text x="844" y="450" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#5eead4">[OK] Only 1 option survives</text>
+  <text x="844" y="490" font-family="Arial, sans-serif" font-size="14" fill="#ddd6fe">Ready to lock answer safely.</text>
+
+  <line x1="68" y1="586" x2="1132" y2="586" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="68" y="618" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#4c1d95">Plug-ins turn abstract variable algebra into fast arithmetic verification.</text>
+  <text x="1132" y="618" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#0d9488" text-anchor="end">M.Saikat Academy</text>
+</svg>
