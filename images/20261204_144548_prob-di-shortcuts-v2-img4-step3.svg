@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#0d9488"/>
+
+  <text x="60" y="64" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1e293b">Step 3: Decode Pie Charts &amp; Bar Graphs in 20 Seconds</text>
+  <text x="60" y="96" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Convert pie angles using 3.6 deg = 1% and compare bar slopes visually before dividing</text>
+  <line x1="60" y1="114" x2="240" y2="114" stroke="#0d9488" stroke-width="3.5"/>
+
+  
+  <rect x="60" y="140" width="520" height="452" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="90" y="180" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#1e293b">Pie Chart 3.6-Degree Rule</text>
+  <text x="90" y="206" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">360 deg / 100% = 3.6 deg per 1%</text>
+
+  
+  
+  <path d="M 250 365 L 250 240 A 125 125 0 0 1 288.6 483.9 Z" fill="#1e293b" stroke="#ffffff" stroke-width="3"/>
+  
+  <path d="M 250 365 L 288.6 483.9 A 125 125 0 0 1 131.1 403.6 Z" fill="#ea580c" stroke="#ffffff" stroke-width="3"/>
+  
+  <path d="M 250 365 L 131.1 403.6 A 125 125 0 0 1 176.5 263.9 Z" fill="#0d9488" stroke="#ffffff" stroke-width="3"/>
+  
+  <path d="M 250 365 L 176.5 263.9 A 125 125 0 0 1 250 240 Z" fill="#94a3b8" stroke="#ffffff" stroke-width="3"/>
+
+  
+  <text x="315" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ffffff">45%</text>
+  <text x="315" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cbd5e1">162 deg</text>
+
+  <text x="220" y="438" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ffffff">25%</text>
+  <text x="220" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#fff7ed">90 deg</text>
+
+  <text x="175" y="346" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#ffffff">20%</text>
+  <text x="175" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">72 deg</text>
+
+  <text x="222" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0f172a">10%</text>
+
+  
+  <rect x="405" y="252" width="150" height="226" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="420" y="280" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ea580c">QUICK BENCHMARKS</text>
+  <text x="420" y="314" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">1% = 3.6 deg</text>
+  <text x="420" y="346" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">5% = 18 deg</text>
+  <text x="420" y="378" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">10% = 36 deg</text>
+  <text x="420" y="410" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">15% = 54 deg</text>
+  <text x="420" y="442" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">25% = 90 deg</text>
+
+  <rect x="90" y="514" width="465" height="54" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="322" y="546" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#9a3412">Shortcut: Angle / 3.6 = Percent  |  Percent x 3.6 = Angle</text>
+
+  
+  <rect x="615" y="140" width="525" height="452" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="645" y="180" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#1e293b">Visual Bar Ratio &amp; Axis Unit Check</text>
+  <rect x="645" y="194" width="235" height="26" rx="4" fill="#ccfbf1"/>
+  <text x="762" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" fill="#0f766e">UNIT: REVENUE (USD MILLIONS)</text>
+
+  
+  <line x1="685" y1="246" x2="685" y2="486" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="685" y1="486" x2="1105" y2="486" stroke="#1e293b" stroke-width="2.5"/>
+
+  
+  <line x1="685" y1="426" x2="1105" y2="426" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="685" y1="366" x2="1105" y2="366" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="685" y1="306" x2="1105" y2="306" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <text x="674" y="490" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">0</text>
+  <text x="674" y="430" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">20</text>
+  <text x="674" y="370" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">40</text>
+  <text x="674" y="310" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">60</text>
+
+  
+  <rect x="720" y="396" width="58" height="90" rx="4" fill="#1e293b"/>
+  <text x="749" y="386" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#1e293b">30</text>
+  <text x="749" y="508" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Q1</text>
+
+  <rect x="815" y="351" width="58" height="135" rx="4" fill="#0d9488"/>
+  <text x="844" y="341" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0d9488">45</text>
+  <text x="844" y="508" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Q2</text>
+
+  <rect x="910" y="342" width="58" height="144" rx="4" fill="#64748b"/>
+  <text x="939" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#475569">48</text>
+  <text x="939" y="508" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Q3</text>
+
+  <rect x="1005" y="291" width="58" height="195" rx="4" fill="#ea580c"/>
+  <text x="1034" y="281" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ea580c">65</text>
+  <text x="1034" y="508" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Q4</text>
+
+  
+  <line x1="749" y1="396" x2="844" y2="351" stroke="#ea580c" stroke-width="3" stroke-dasharray="6,4"/>
+  <rect x="645" y="520" width="465" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="877" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Visual Scan: Q1-&gt;Q2 (+50%) beats Q2-&gt;Q3 (+6.7%) at a glance</text>
+
+  
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="60" y="650" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">M.Saikat Academy</text>
+  <text x="1140" y="650" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Step 3: 20-Second Chart Scan</text>
+</svg>
