@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <pattern id="g1" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#e8e2d5" stroke-width="0.9"/>
+    </pattern>
+    <marker id="ar1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 2L9 5L1 8Z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f8f5ef"/>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+
+  
+  <rect x="40" y="28" width="1120" height="76" rx="6" fill="#18181b"/>
+  <rect x="40" y="99" width="1120" height="5" fill="#ea580c"/>
+  <text x="64" y="62" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fdba74" letter-spacing="1.8">AUTOCAD 3D ARCHITECTURAL SERIES | OVERVIEW</text>
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">3D Roofs, Concrete Stairs &amp; Glass Balconies Assembly</text>
+  <rect x="975" y="47" width="160" height="34" rx="4" fill="#ea580c"/>
+  <text x="1055" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">4-STEP WORKFLOW</text>
+
+  
+  
+  <polygon points="150,510 520,575 760,470 390,410" fill="#e7e5e4" stroke="#18181b" stroke-width="2"/>
+  <polygon points="150,510 520,575 520,590 150,525" fill="#d6d3d1" stroke="#18181b" stroke-width="2"/>
+  <polygon points="520,575 760,470 760,485 520,590" fill="#a8a29e" stroke="#18181b" stroke-width="2"/>
+
+  
+  <polygon points="210,480 510,532 510,315 210,263" fill="#fafaf9" stroke="#18181b" stroke-width="2.2"/>
+  <polygon points="510,532 710,444 710,227 510,315" fill="#f5f5f4" stroke="#18181b" stroke-width="2.2"/>
+
+  
+  <polygon points="260,360 490,400 565,367 335,327" fill="#d6d3d1" stroke="#18181b" stroke-width="2.2"/>
+  <polygon points="260,360 490,400 490,414 260,374" fill="#a8a29e" stroke="#18181b" stroke-width="2"/>
+  <polygon points="490,400 565,367 565,381 490,414" fill="#78716c" stroke="#18181b" stroke-width="2"/>
+
+  
+  <polygon points="264,358 486,396 486,320 264,282" fill="#bae6fd" fill-opacity="0.48" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="486,396 560,364 560,288 486,320" fill="#bae6fd" fill-opacity="0.48" stroke="#0284c7" stroke-width="1.5"/>
+  <polyline points="264,282 486,320 560,288" fill="none" stroke="#18181b" stroke-width="4" stroke-linejoin="round"/>
+  <polyline points="264,282 486,320 560,288" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-linejoin="round"/>
+
+  
+  <polygon points="535,522 575,504 575,490 605,477 605,463 635,450 635,436 665,423 665,409 705,391 705,445 535,522" fill="#d6d3d1" stroke="#18181b" stroke-width="2"/>
+  <polyline points="535,522 555,532 595,514 595,500 625,487 625,473 655,460 655,446 685,433 685,419 725,401 705,391" fill="#e7e5e4" stroke="#18181b" stroke-width="2"/>
+  <polygon points="555,532 725,456 725,401 685,419 685,433 655,446 655,460 625,473 625,487 595,500 595,514 555,532" fill="#a8a29e" stroke="#18181b" stroke-width="2"/>
+
+  
+  <polygon points="168,268 518,329 452,190 295,163" fill="#ffffff" stroke="#18181b" stroke-width="2.5"/>
+  <polygon points="518,329 748,228 602,135 452,190" fill="#e7e5e4" stroke="#18181b" stroke-width="2.5"/>
+  <line x1="295" y1="163" x2="602" y2="135" stroke="#18181b" stroke-width="3"/>
+  <polygon points="168,268 518,329 518,342 168,281" fill="#27272a" stroke="#18181b" stroke-width="1.5"/>
+  <polygon points="518,329 748,228 748,241 518,342" fill="#3f3f46" stroke="#18181b" stroke-width="1.5"/>
+
+  
+  <line x1="168" y1="242" x2="210" y2="250" stroke="#ea580c" stroke-width="2" marker-start="url(#ar1)" marker-end="url(#ar1)"/>
+  <line x1="238" y1="358" x2="238" y2="282" stroke="#ea580c" stroke-width="2" marker-start="url(#ar1)" marker-end="url(#ar1)"/>
+  <text x="228" y="324" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ea580c">1050 mm</text>
+  <line x1="452" y1="190" x2="625" y2="152" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <circle cx="452" cy="190" r="4" fill="#ea580c"/>
+  <text x="633" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ea580c">30 deg Pitch / 150 mm SHELL</text>
+
+  
+  <rect x="795" y="130" width="365" height="102" rx="6" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="795" y="130" width="6" height="102" rx="2" fill="#ea580c"/>
+  <text x="815" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ea580c">STEP 01: SLOPED ROOFS</text>
+  <text x="815" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#18181b">EXTRUDE, TAPER &amp; SHELL</text>
+  <text x="815" y="205" font-family="Arial, sans-serif" font-size="13" fill="#57534e">600 mm Overhang | 30 deg Slope | 150 mm Slab</text>
+
+  <rect x="795" y="248" width="365" height="102" rx="6" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="795" y="248" width="6" height="102" rx="2" fill="#18181b"/>
+  <text x="815" y="274" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ea580c">STEP 02: CONCRETE STAIRS</text>
+  <text x="815" y="298" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#18181b">2D PROFILE &amp; UNION</text>
+  <text x="815" y="323" font-family="Arial, sans-serif" font-size="13" fill="#57534e">150x300 mm Step | 1200 mm Width | U-Turn</text>
+
+  <rect x="795" y="366" width="365" height="102" rx="6" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="795" y="366" width="6" height="102" rx="2" fill="#ea580c"/>
+  <text x="815" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ea580c">STEP 03: MODERN BALCONY</text>
+  <text x="815" y="416" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#18181b">SWEEP RAIL &amp; GLAZING</text>
+  <text x="815" y="441" font-family="Arial, sans-serif" font-size="13" fill="#57534e">1200 mm Slab | 50 mm Rail | 12 mm Glass</text>
+
+  <rect x="795" y="484" width="365" height="102" rx="6" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="795" y="484" width="6" height="102" rx="2" fill="#18181b"/>
+  <text x="815" y="510" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ea580c">STEP 04: QA &amp; LAYERS</text>
+  <text x="815" y="534" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#18181b">SECTIONPLANE &amp; AUDIT</text>
+  <text x="815" y="559" font-family="Arial, sans-serif" font-size="13" fill="#57534e">3D-ROOF / 3D-STAIR / 3D-BALCONY | PURGE</text>
+
+  
+  <rect x="40" y="616" width="1120" height="36" rx="4" fill="#18181b"/>
+  <text x="64" y="639" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">M.Saikat Academy</text>
+  <text x="1136" y="639" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#fdba74">UNITS: Decimal mm (0.00) | Ceiling 3000 mm | Slab -150 mm</text>
+</svg>
