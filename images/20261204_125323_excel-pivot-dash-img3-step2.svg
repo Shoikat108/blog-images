@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <pattern id="cadMajor" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#cadGrid)" />
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#38bdf8" stroke-width="0.7" opacity="0.22" />
+    </pattern>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111d38" />
+      <stop offset="100%" stop-color="#0a1226" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#cadMajor)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">
+    <rect x="14" y="6" width="52" height="20" rx="3" fill="#10b981" />
+    <text x="40" y="20" text-anchor="middle" fill="#070d1f" font-weight="700">STEP 2</text>
+    <rect x="78" y="5" width="126" height="22" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="0.9" />
+    <text x="141" y="20" text-anchor="middle" fill="#38bdf8">PIVOTTABLE ANALYZE</text>
+    <text x="224" y="20">CALCULATED FIELD</text>
+    <text x="348" y="20">GROUP SELECTION</text>
+    <text x="470" y="20">SHOW VALUES AS</text>
+    <text x="1182" y="20" text-anchor="end" fill="#64748b">SHEET: 02_Pivot_Engine</text>
+  </g>
+
+  
+  <g transform="translate(1146, 82)">
+    <circle cx="0" cy="0" r="34" fill="#070d1f" fill-opacity="0.7" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3,2" />
+    <rect x="-18" y="-18" width="36" height="36" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="0" y="4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#f8fafc">TOP</text>
+    <text x="0" y="-23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#facc15">N</text>
+    <text x="0" y="31" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">S</text>
+    <text x="-27" y="3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">W</text>
+    <text x="27" y="3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">E</text>
+  </g>
+
+  
+  <g transform="translate(26, 588)">
+    <line x1="0" y1="0" x2="0" y2="-46" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-52 -4,-44 4,-44" fill="#10b981" />
+    <text x="0" y="-56" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">Y</text>
+    <line x1="0" y1="0" x2="42" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="48,0 40,-4 40,4" fill="#ef4444" />
+    <text x="52" y="4" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#ef4444">X</text>
+    <line x1="0" y1="0" x2="26" y2="-26" stroke="#38bdf8" stroke-width="1.8" />
+    <polygon points="30,-30 22,-27 27,-22" fill="#38bdf8" />
+    <text x="34" y="-31" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">Z</text>
+    <circle cx="0" cy="0" r="3" fill="#facc15" />
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="30" font-weight="800" fill="#facc15" letter-spacing="0.6">STEP 2: PIVOT TABLES &amp; CALCULATED FIELDS</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15.5" font-weight="700">
+    <tspan fill="#38bdf8">MULTI-DIMENSIONAL ENGINE</tspan>
+    <tspan fill="#f8fafc"> — FIELD QUADRANTS, WEIGHTED VARIANCE % &amp; MONTH/QUARTER GROUPING</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#facc15">2A. PIVOTTABLE 4-QUADRANT FIELD MAPPING</text>
+  <line x1="102" y1="164" x2="552" y2="164" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="102" y="174" width="218" height="58" rx="4" fill="#0d1b2a" stroke="#38bdf8" stroke-width="1" />
+  <text x="112" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#94a3b8">FILTERS (GLOBAL)</text>
+  <rect x="112" y="198" width="90" height="22" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="0.8" />
+  <text x="157" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#e0f2fe">Phase</text>
+  <rect x="210" y="198" width="98" height="22" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="0.8" />
+  <text x="259" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#e0f2fe">Contractor</text>
+
+  <rect x="334" y="174" width="218" height="58" rx="4" fill="#0d1b2a" stroke="#38bdf8" stroke-width="1" />
+  <text x="344" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#94a3b8">COLUMNS (TIME SLICE)</text>
+  <rect x="344" y="198" width="92" height="22" rx="3" fill="#1c2541" stroke="#facc15" stroke-width="0.8" />
+  <text x="390" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#facc15">Years</text>
+  <rect x="444" y="198" width="98" height="22" rx="3" fill="#1c2541" stroke="#facc15" stroke-width="0.8" />
+  <text x="493" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#facc15">Quarters</text>
+
+  <rect x="102" y="242" width="218" height="62" rx="4" fill="#0d1b2a" stroke="#10b981" stroke-width="1" />
+  <text x="112" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#34d399">ROWS (COST BREAKDOWN)</text>
+  <rect x="112" y="266" width="94" height="24" rx="3" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
+  <text x="159" y="282" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#ecfdf5">Trade</text>
+  <rect x="214" y="266" width="94" height="24" rx="3" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
+  <text x="261" y="282" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#ecfdf5">WBS_Code</text>
+
+  <rect x="334" y="242" width="218" height="62" rx="4" fill="#0d1b2a" stroke="#10b981" stroke-width="1" />
+  <text x="344" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#34d399">VALUES (METRICS)</text>
+  <text x="344" y="275" font-family="Consolas, monospace" font-size="9.5" fill="#e2e8f0">Sum Budget_USD  |  Sum Actual</text>
+  <text x="344" y="293" font-family="Consolas, monospace" font-size="9.5" fill="#38bdf8">Cost_Variance   |  Variance_Pct</text>
+
+  <rect x="132" y="316" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">ALT+N+V: SHARE ONE PIVOT CACHE ACROSS TABLES</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#facc15">2B. INSERT CALCULATED FIELDS (TRUE WEIGHTED %)</text>
+  <line x1="626" y1="164" x2="1076" y2="164" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="174" width="450" height="40" rx="4" fill="#0d1b2a" stroke="#38bdf8" stroke-width="1.1" />
+  <text x="640" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#38bdf8">1. COST VARIANCE (USD)</text>
+  <text x="640" y="206" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#f8fafc">Cost_Variance  =  Actual_USD - Budget_USD</text>
+
+  <rect x="626" y="220" width="450" height="42" rx="4" fill="#0d1b2a" stroke="#10b981" stroke-width="1.1" />
+  <text x="640" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#34d399">2. WEIGHTED VARIANCE PERCENTAGE (%)</text>
+  <text x="640" y="253" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#f8fafc">Variance_Pct   =  (Actual_USD - Budget_USD) / Budget_USD</text>
+
+  <rect x="626" y="268" width="450" height="36" rx="4" fill="#172038" stroke="#facc15" stroke-width="1" />
+  <text x="640" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#facc15">WHY CALCULATED FIELD?</text>
+  <text x="640" y="297" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#e2e8f0">Sums numerators &amp; denominators first — avoids skewed averages of row %.</text>
+
+  <rect x="656" y="316" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">FIELDS, ITEMS &amp; SETS -&gt; CALCULATED FIELD</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#facc15">2C. TIME GROUPING &amp; RUNNING TOTAL S-CURVE</text>
+  <line x1="102" y1="410" x2="552" y2="410" stroke="#1e3a5f" stroke-width="1" />
+
+  
+  <rect x="102" y="422" width="212" height="126" rx="5" fill="#0d1b2a" stroke="#38bdf8" stroke-width="1.1" />
+  <text x="208" y="440" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38bdf8">GROUP LOG_DATE HIERARCHY</text>
+  <g font-family="Consolas, monospace" font-size="10" fill="#e2e8f0">
+    <text x="116" y="460" fill="#facc15">[-] 2026</text>
+    <text x="132" y="478" fill="#34d399">[-] Qtr1</text>
+    <text x="152" y="495">Jan  |  Feb  |  Mar</text>
+    <text x="132" y="514" fill="#34d399">[-] Qtr2</text>
+    <text x="152" y="531">Apr  |  May  |  Jun</text>
+  </g>
+
+  
+  <rect x="330" y="422" width="222" height="126" rx="5" fill="#0d1b2a" stroke="#10b981" stroke-width="1.1" />
+  <text x="441" y="440" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#34d399">S-CURVE VALUE SETTING</text>
+  <text x="342" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#94a3b8">Right-click Cost Value &gt; Show Values As:</text>
+  <rect x="342" y="469" width="198" height="24" rx="3" fill="#065f46" stroke="#34d399" stroke-width="1" />
+  <text x="441" y="485" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">Running Total In: Log_Date</text>
+  <text x="342" y="511" font-family="Consolas, monospace" font-size="9.5" fill="#e2e8f0">Jan: 140K -&gt; Feb: 310K</text>
+  <text x="342" y="527" font-family="Consolas, monospace" font-size="9.5" fill="#38bdf8">Mar: 520K -&gt; Cumulative!</text>
+
+  <rect x="132" y="562" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">GROUP BY MONTH / QUARTER + RUNNING TOTAL</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelBg)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#facc15">2D. FORMATTED TRADE VARIANCE MATRIX</text>
+  <line x1="626" y1="410" x2="1076" y2="410" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="420" width="450" height="128" rx="5" fill="#0d1b2a" stroke="#38bdf8" stroke-width="1.1" />
+  <rect x="626" y="420" width="450" height="22" rx="4" fill="#1c2541" />
+  <g font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">
+    <text x="676" y="435" text-anchor="middle">Trade Category</text>
+    <text x="774" y="435" text-anchor="middle">Budget</text>
+    <text x="852" y="435" text-anchor="middle">Actual</text>
+    <text x="936" y="435" text-anchor="middle">Variance</text>
+    <text x="1028" y="435" text-anchor="middle">Var %</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="10" fill="#e2e8f0">
+    <text x="676" y="458" text-anchor="middle">Concrete</text>
+    <text x="774" y="458" text-anchor="middle">480,000</text>
+    <text x="852" y="458" text-anchor="middle">507,000</text>
+    <text x="936" y="458" text-anchor="middle" fill="#f87171">+27,000</text>
+    <text x="1028" y="458" text-anchor="middle" fill="#f87171">+5.6%</text>
+    <line x1="632" y1="466" x2="1070" y2="466" stroke="#1e3a5f" stroke-width="0.7" />
+    <text x="676" y="482" text-anchor="middle">Steel</text>
+    <text x="774" y="482" text-anchor="middle">620,000</text>
+    <text x="852" y="482" text-anchor="middle">607,000</text>
+    <text x="936" y="482" text-anchor="middle" fill="#34d399">-13,000</text>
+    <text x="1028" y="482" text-anchor="middle" fill="#34d399">-2.1%</text>
+    <line x1="632" y1="490" x2="1070" y2="490" stroke="#1e3a5f" stroke-width="0.7" />
+    <text x="676" y="506" text-anchor="middle">MEP Systems</text>
+    <text x="774" y="506" text-anchor="middle">540,000</text>
+    <text x="852" y="506" text-anchor="middle">585,000</text>
+    <text x="936" y="506" text-anchor="middle" fill="#f87171">+45,000</text>
+    <text x="1028" y="506" text-anchor="middle" fill="#f87171">+8.3%</text>
+    <line x1="632" y1="516" x2="1070" y2="516" stroke="#38bdf8" stroke-width="1" />
+    <text x="676" y="536" text-anchor="middle" font-weight="700" fill="#facc15">GRAND TOTAL</text>
+    <text x="774" y="536" text-anchor="middle" font-weight="700">1,640,000</text>
+    <text x="852" y="536" text-anchor="middle" font-weight="700">1,699,000</text>
+    <text x="936" y="536" text-anchor="middle" font-weight="700" fill="#f87171">+59,000</text>
+    <text x="1028" y="536" text-anchor="middle" font-weight="700" fill="#f87171">+3.6%</text>
+  </g>
+
+  <rect x="656" y="562" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">CUSTOM FORMAT: +#,##0;-#,##0;0 (ERRORS: 0%)</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="20" y="637" font-family="Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#38bdf8">COMMAND:</text>
+  <text x="96" y="637" font-family="Consolas, Courier New, monospace" font-size="12" fill="#e2e8f0">ALT+N+V  |  CALCULATED FIELD  |  GROUP: MONTHS &amp; QUARTERS  |  RUNNING TOTAL IN  |  TABULAR FORM</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#94a3b8" letter-spacing="1">M.Saikat Academy</text>
+</svg>
