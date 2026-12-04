@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M0 75H1200M0 150H1200M0 225H1200M0 300H1200M0 375H1200M0 450H1200M0 525H1200M0 600H1200"/>
+    <path d="M120 0V675M240 0V675M360 0V675M480 0V675M600 0V675M720 0V675M840 0V675M960 0V675M1080 0V675"/>
+  </g>
+  <rect x="28" y="28" width="1144" height="619" rx="10" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+  <rect x="28" y="28" width="1144" height="74" rx="10" fill="#1e3a5f"/>
+  <rect x="28" y="84" width="1144" height="18" fill="#1e3a5f"/>
+  <text x="58" y="72" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#ffffff">PDF Blueprint Markup &amp; Digital Drawing Review Guide</text>
+  <rect x="970" y="45" width="176" height="38" rx="6" fill="#b91c1c"/>
+  <text x="1058" y="70" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">4-STEP QA DESK</text>
+
+  <rect x="58" y="128" width="710" height="430" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="80" y="158" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#1e3a5f">SHEET A-101 | VECTOR FLOOR PLAN REVIEW PREVIEW (SCALE 1:100)</text>
+  <line x1="80" y1="170" x2="746" y2="170" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <g stroke="#334155" stroke-width="4" fill="none">
+    <rect x="120" y="205" width="440" height="270"/>
+    <line x1="330" y1="205" x2="330" y2="475"/>
+    <line x1="120" y1="340" x2="330" y2="340"/>
+  </g>
+  <path d="M330 245 A42 42 0 0 1 372 287" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="330" y1="245" x2="330" y2="287" stroke="#ffffff" stroke-width="6"/>
+  <line x1="330" y1="245" x2="372" y2="245" stroke="#1e3a5f" stroke-width="2.5"/>
+  <text x="380" y="268" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">900 mm Door</text>
+
+  <line x1="120" y1="508" x2="330" y2="508" stroke="#1e3a5f" stroke-width="2"/>
+  <line x1="120" y1="498" x2="120" y2="518" stroke="#1e3a5f" stroke-width="2"/>
+  <line x1="330" y1="498" x2="330" y2="518" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="225" y="530" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">4200 mm CALIBRATED BAY</text>
+
+  <path d="M150 365 C145 348,170 342,182 355 C195 340,222 345,228 362 C245 358,262 375,252 392 C266 406,254 430,235 426 C224 442,196 440,186 426 C168 438,144 424,148 405 C135 392,140 370,150 365 Z" fill="#fef2f2" fill-opacity="0.7" stroke="#dc2626" stroke-width="3"/>
+  <line x1="254" y1="388" x2="590" y2="388" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="254,388 268,382 268,394" fill="#dc2626"/>
+  <rect x="590" y="356" width="154" height="64" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="604" y="382" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#b91c1c">QA-01 REDLINE</text>
+  <text x="604" y="404" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#7f1d1d">Shift partition +150 mm</text>
+
+  <circle cx="455" cy="260" r="18" fill="#2563eb"/>
+  <text x="455" y="266" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">RFI</text>
+  <line x1="473" y1="260" x2="590" y2="260" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="590" y="228" width="154" height="64" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="604" y="254" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">RFI-14 (BLUE)</text>
+  <text x="604" y="276" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#1e3a8a">Confirm slab edge S-201</text>
+
+  <rect x="455" y="470" width="175" height="44" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="542" y="498" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#15803d">VERIFIED &amp; APPROVED</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="794" y="128" width="350" height="96" rx="8" fill="#ffffff" stroke="#1e3a5f" stroke-width="2"/>
+    <rect x="794" y="128" width="10" height="96" rx="2" fill="#1e3a5f"/>
+    <text x="820" y="158" font-size="16" font-weight="700" fill="#1e3a5f">STEP 1: CALIBRATE SCALE</text>
+    <text x="820" y="184" font-size="14" fill="#475569">Lock 1:100 or 1:50 using 900 mm</text>
+    <text x="820" y="205" font-size="14" fill="#475569">door leaf or grid bay before takeoff.</text>
+
+    <rect x="794" y="239" width="350" height="96" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+    <rect x="794" y="239" width="10" height="96" rx="2" fill="#dc2626"/>
+    <text x="820" y="269" font-size="16" font-weight="700" fill="#b91c1c">STEP 2: COLOR-CODED REDLINES</text>
+    <text x="820" y="295" font-size="14" fill="#475569">Red = Fix/Delete, Blue = RFI Note,</text>
+    <text x="820" y="316" font-size="14" fill="#475569">Green = Verified &amp; Approved check.</text>
+
+    <rect x="794" y="350" width="350" height="96" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="794" y="350" width="10" height="96" rx="2" fill="#2563eb"/>
+    <text x="820" y="380" font-size="16" font-weight="700" fill="#1d4ed8">STEP 3: PUNCH LIST EXPORT</text>
+    <text x="820" y="406" font-size="14" fill="#475569">Consolidate multi-discipline logs</text>
+    <text x="820" y="427" font-size="14" fill="#475569">linked to A-101 &amp; S-201 IDs.</text>
+
+    <rect x="794" y="461" width="350" height="96" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+    <rect x="794" y="461" width="10" height="96" rx="2" fill="#16a34a"/>
+    <text x="820" y="491" font-size="16" font-weight="700" fill="#15803d">STEP 4: FLATTEN &amp; ARCHIVE</text>
+    <text x="820" y="517" font-size="14" fill="#475569">Flatten client copy, optimize size,</text>
+    <text x="820" y="538" font-size="14" fill="#475569">and keep an editable master PDF.</text>
+  </g>
+
+  <line x1="58" y1="588" x2="1142" y2="588" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="58" y="622" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#1e3a5f">M.Saikat Academy</text>
+  <text x="1142" y="622" text-anchor="end" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" fill="#475569">Tech/AI &amp; ICT | Engineering QA Series</text>
+</svg>
