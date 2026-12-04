@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#111827" />
+  <rect x="34" y="30" width="1132" height="615" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" />
+  <rect x="64" y="56" width="215" height="30" rx="6" fill="#06b6d4" />
+  <text x="171" y="76" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">STEP 3 MATRIX COMPARISON</text>
+  <text x="295" y="79" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">Restore Missing Fonts, Command Bars &amp; Linetypes</text>
+
+  
+  <rect x="64" y="118" width="1072" height="46" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="88" y="147" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#fbbf24">BROKEN SYMPTOM</text>
+  <text x="415" y="147" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#22d3ee">COMMAND / SYSTEM VARIABLE</text>
+  <text x="805" y="147" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#4ade80">VERIFIED RESULT</text>
+
+  
+  <rect x="64" y="178" width="1072" height="72" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="88" y="210" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fdba74">Missing SHX Fonts / ??? Text</text>
+  <text x="88" y="233" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8">Alerts pop up when opening client plans</text>
+  <rect x="415" y="193" width="250" height="40" rx="6" fill="#083344" stroke="#06b6d4" />
+  <text x="540" y="219" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#67e8f9" text-anchor="middle">FONTALT = simplex.shx</text>
+  <text x="805" y="210" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#86efac">Clean Readable Text</text>
+  <text x="805" y="233" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Check STYLE for TTF remapping</text>
+
+  
+  <rect x="64" y="262" width="1072" height="72" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="88" y="294" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fdba74">Disappearing Command Line</text>
+  <text x="88" y="317" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8">Bottom command prompt closed by accident</text>
+  <rect x="415" y="277" width="250" height="40" rx="6" fill="#083344" stroke="#06b6d4" />
+  <text x="540" y="303" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#67e8f9" text-anchor="middle">CTRL + 9 (COMMANDLINE)</text>
+  <text x="805" y="294" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#86efac">Prompt Docked &amp; Active</text>
+  <text x="805" y="317" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Drag bar to bottom viewport edge</text>
+
+  
+  <rect x="64" y="346" width="1072" height="72" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="88" y="378" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fdba74">Open / Save Dialogs Missing</text>
+  <text x="88" y="401" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8">File prompts appear only as typed text</text>
+  <rect x="415" y="361" width="250" height="40" rx="6" fill="#083344" stroke="#06b6d4" />
+  <text x="540" y="387" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#67e8f9" text-anchor="middle">FILEDIA = 1</text>
+  <text x="805" y="378" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#86efac">Standard File Windows</text>
+  <text x="805" y="401" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Restores full GUI browser</text>
+
+  
+  <rect x="64" y="430" width="1072" height="72" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="88" y="462" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fdba74">Pre-Selection Ignored</text>
+  <text x="88" y="485" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8">Delete or Move drops picked objects</text>
+  <rect x="415" y="445" width="250" height="40" rx="6" fill="#083344" stroke="#06b6d4" />
+  <text x="540" y="471" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#67e8f9" text-anchor="middle">PICKFIRST = 1</text>
+  <text x="805" y="462" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#86efac">Noun-Verb Editing Ready</text>
+  <text x="805" y="485" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Select first, then run command</text>
+
+  
+  <rect x="64" y="514" width="1072" height="72" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="88" y="546" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fdba74">Zero-Scale / Solid Linetypes</text>
+  <text x="88" y="569" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8">Dashed lines look continuous in layouts</text>
+  <rect x="415" y="529" width="340" height="40" rx="6" fill="#083344" stroke="#06b6d4" />
+  <text x="585" y="555" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#67e8f9" text-anchor="middle">LTSCALE=1, MSLTSCALE=1, PSLTSCALE=1</text>
+  <text x="805" y="546" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#86efac">Scaled Dashes Everywhere</text>
+  <text x="805" y="569" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Run REGENALL inside Layout</text>
+
+  <text x="64" y="622" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Tip: Profile changes save automatically across sessions once set</text>
+  <text x="1136" y="622" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#f59e0b" text-anchor="end">M.Saikat Academy</text>
+</svg>
