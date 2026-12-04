@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="1144" height="619" rx="18" fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+  <text x="60" y="76" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#65a30d">STEP 1 FLOWCHART</text>
+  <text x="60" y="112" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18181b">Lock Angle, Display &amp; Engineering Modes Before Starting</text>
+  <rect x="60" y="142" width="1080" height="64" rx="10" fill="#18181b"/>
+  <text x="84" y="180" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">Press Sequence:</text>
+  <rect x="236" y="156" width="90" height="36" rx="6" fill="#65a30d"/>
+  <text x="281" y="179" font-family="monospace" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">SHIFT</text>
+  <text x="342" y="180" font-family="Arial, sans-serif" font-size="20" fill="#bef264" text-anchor="middle">&#8594;</text>
+  <rect x="358" y="156" width="96" height="36" rx="6" fill="#f4f4f5"/>
+  <text x="406" y="179" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b" text-anchor="middle">SETUP</text>
+  <text x="470" y="180" font-family="Arial, sans-serif" font-size="20" fill="#bef264" text-anchor="middle">&#8594;</text>
+  <rect x="486" y="156" width="130" height="36" rx="6" fill="#27272a" stroke="#65a30d" stroke-width="1.5"/>
+  <text x="551" y="179" font-family="monospace" font-size="14" font-weight="bold" fill="#bef264" text-anchor="middle">3:Deg / 4:Rad</text>
+  <text x="632" y="180" font-family="Arial, sans-serif" font-size="20" fill="#bef264" text-anchor="middle">&#8594;</text>
+  <rect x="648" y="156" width="118" height="36" rx="6" fill="#27272a" stroke="#65a30d" stroke-width="1.5"/>
+  <text x="707" y="179" font-family="monospace" font-size="14" font-weight="bold" fill="#bef264" text-anchor="middle">1:MthIO</text>
+  <text x="782" y="180" font-family="Arial, sans-serif" font-size="20" fill="#bef264" text-anchor="middle">&#8594;</text>
+  <rect x="798" y="156" width="120" height="36" rx="6" fill="#f4f4f5"/>
+  <text x="858" y="179" font-family="monospace" font-size="14" font-weight="bold" fill="#18181b" text-anchor="middle">TEST sin(30)</text>
+  <g transform="translate(60,236)">
+    <rect x="0" y="0" width="340" height="328" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">1. DEG vs RAD Check</text>
+    <rect x="22" y="58" width="296" height="96" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="36" y="84" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b">[D] Math   (DEGREES)</text>
+    <text x="36" y="114" font-family="monospace" font-size="18" fill="#18181b">sin(30) = 0.5</text>
+    <text x="36" y="140" font-family="monospace" font-size="13" fill="#4d7c0f">PASS: Geometry / Trig</text>
+    <rect x="22" y="172" width="296" height="96" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="36" y="198" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b">[R] Math   (RADIANS)</text>
+    <text x="36" y="228" font-family="monospace" font-size="18" fill="#18181b">cos(pi) = -1</text>
+    <text x="36" y="254" font-family="monospace" font-size="13" fill="#4d7c0f">PASS: Calculus / Waves</text>
+    <text x="22" y="302" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Inspect top LCD [D] or [R] icon first.</text>
+  </g>
+  <g transform="translate(430,236)">
+    <rect x="0" y="0" width="340" height="328" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">2. MathIO Natural View</text>
+    <rect x="22" y="58" width="296" height="106" rx="8" fill="#dce5d5" stroke="#65a30d" stroke-width="2"/>
+    <text x="36" y="84" font-family="monospace" font-size="13" font-weight="bold" fill="#4d7c0f">GOOD: MathIO ON</text>
+    <text x="36" y="116" font-family="monospace" font-size="16" fill="#18181b">  sqrt(a^2 + b^2)</text>
+    <line x1="36" y1="126" x2="220" y2="126" stroke="#18181b" stroke-width="1.5"/>
+    <text x="116" y="148" font-family="monospace" font-size="16" fill="#18181b">2 * a</text>
+    <rect x="22" y="180" width="296" height="88" rx="8" fill="#e4e4e7" stroke="#a1a1aa" stroke-width="1.5"/>
+    <text x="36" y="206" font-family="monospace" font-size="13" font-weight="bold" fill="#52525b">AVOID: LineIO</text>
+    <text x="36" y="238" font-family="monospace" font-size="14" fill="#52525b">sqrt(a^2+b^2)/(2*a)</text>
+    <text x="22" y="302" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Stacked fractions prevent bracket errors.</text>
+  </g>
+  <g transform="translate(800,236)">
+    <rect x="0" y="0" width="340" height="328" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <text x="22" y="38" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">3. FIX / SCI / ENG Scale</text>
+    <rect x="22" y="58" width="296" height="140" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="36" y="86" font-family="monospace" font-size="14" fill="#18181b">Raw:  0.0000475</text>
+    <text x="36" y="118" font-family="monospace" font-size="14" fill="#18181b">SCI:  4.75 x 10^-5</text>
+    <text x="36" y="150" font-family="monospace" font-size="15" font-weight="bold" fill="#4d7c0f">ENG:  47.5 x 10^-6</text>
+    <text x="36" y="180" font-family="monospace" font-size="13" fill="#3f3f46">Unit Match: 47.5 micro</text>
+    <rect x="22" y="216" width="90" height="36" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="67" y="239" font-family="monospace" font-size="14" font-weight="bold" fill="#18181b" text-anchor="middle">ENG</text>
+    <rect x="130" y="216" width="188" height="36" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="224" y="239" font-family="monospace" font-size="13" font-weight="bold" fill="#4d7c0f" text-anchor="middle">10^3 / 10^6 / 10^-6</text>
+    <text x="22" y="302" font-family="Arial, sans-serif" font-size="14" fill="#52525b">Tap ENG to snap into SI unit prefixes.</text>
+  </g>
+  <line x1="60" y1="594" x2="1140" y2="594" stroke="#e4e4e7" stroke-width="2"/>
+  <text x="60" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18181b">Step 1: Pre-Exam Display Verification</text>
+  <text x="1140" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#65a30d" text-anchor="end">M.Saikat Academy</text>
+</svg>
