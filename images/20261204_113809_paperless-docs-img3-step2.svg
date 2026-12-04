@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111c3a" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+    <pattern id="bpGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.7" opacity="0.45" />
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#bpGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <rect x="14" y="5" width="102" height="22" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1" />
+  <text x="65" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#38bdf8">STEP 2: NAMING</text>
+  <text x="134" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">TOKEN SCHEMA</text>
+  <text x="236" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">CODEBOOK</text>
+  <text x="322" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">MANAGE VERSIONS</text>
+  <text x="1182" y="20" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#10b981">ZERO-AMBIGUITY CONTROL</text>
+
+  
+  <g transform="translate(1118, 46)">
+    <circle cx="30" cy="30" r="28" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
+    <text x="30" y="9" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#facc15">N</text>
+    <text x="30" y="57" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">S</text>
+    <text x="54" y="33" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">E</text>
+    <text x="6" y="33" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">W</text>
+    <rect x="16" y="16" width="28" height="28" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1.3" />
+    <text x="30" y="33" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#facc15" letter-spacing="0.8">STEP 2: FILE NAMING &amp; VERSION CONTROL</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#38bdf8">DETERMINISTIC SCHEMA <tspan fill="#f8fafc">&#8212; PRJ01-ARC-FP-Rev03-20261122.pdf &amp; DRIVE VERSIONS</tspan></text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">5-TOKEN ENGINEERING FILENAME ANATOMY</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+
+  
+  <rect x="102" y="180" width="76" height="34" rx="4" fill="#0f2942" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="140" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="13.5" font-weight="700" fill="#38bdf8">PRJ01</text>
+  <text x="184" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#94a3b8">-</text>
+
+  <rect x="190" y="180" width="58" height="34" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.3" />
+  <text x="219" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="13.5" font-weight="700" fill="#6ee7b7">ARC</text>
+  <text x="254" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#94a3b8">-</text>
+
+  <rect x="260" y="180" width="46" height="34" rx="4" fill="#3b2f0b" stroke="#facc15" stroke-width="1.3" />
+  <text x="283" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="13.5" font-weight="700" fill="#facc15">FP</text>
+  <text x="312" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#94a3b8">-</text>
+
+  <rect x="318" y="180" width="74" height="34" rx="4" fill="#1c2541" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="355" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="13.5" font-weight="700" fill="#f8fafc">Rev03</text>
+  <text x="398" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#94a3b8">-</text>
+
+  <rect x="404" y="180" width="96" height="34" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.3" />
+  <text x="452" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#a7f3d0">20261122</text>
+
+  <rect x="504" y="180" width="48" height="34" rx="4" fill="#070d1f" stroke="#94a3b8" stroke-width="1" />
+  <text x="528" y="202" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#e2e8f0">.pdf</text>
+
+  
+  <rect x="102" y="228" width="450" height="74" rx="5" fill="#070d1f" stroke="#1e3a5f" stroke-width="1" />
+  <text x="114" y="246" font-family="Consolas, monospace" font-size="11" fill="#38bdf8">1. PRJ01 : Project ID   |  2. ARC : Discipline   |  3. FP : Doc Type</text>
+  <text x="114" y="266" font-family="Consolas, monospace" font-size="11" fill="#facc15">4. Rev03 : Zero-Padded Revision (P01..P99 Drafts, Rev00+ Issue)</text>
+  <text x="114" y="286" font-family="Consolas, monospace" font-size="11" fill="#10b981">5. 20261122 : ISO Date (YYYYMMDD) -&gt; Automatic Chronological Sort</text>
+
+  <rect x="147" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">HYPHEN-DELIMITED &amp; MACHINE SORTABLE</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">STANDARD DISCIPLINE &amp; DOC TYPE CODEBOOK</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+
+  
+  <rect x="626" y="176" width="218" height="22" fill="#070d1f" stroke="#38bdf8" stroke-width="1" />
+  <text x="636" y="191" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">CODE | DISCIPLINE</text>
+  <rect x="626" y="198" width="218" height="104" fill="#0d1730" stroke="#1e3a5f" stroke-width="1" />
+  <text x="636" y="216" font-family="Consolas, monospace" font-size="11" fill="#10b981">ARC</text>
+  <text x="676" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Architectural Plans</text>
+  <text x="636" y="236" font-family="Consolas, monospace" font-size="11" fill="#10b981">STR</text>
+  <text x="676" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Structural Engineering</text>
+  <text x="636" y="256" font-family="Consolas, monospace" font-size="11" fill="#10b981">MEP</text>
+  <text x="676" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Mech / Elec / Plumbing</text>
+  <text x="636" y="276" font-family="Consolas, monospace" font-size="11" fill="#10b981">CIV</text>
+  <text x="676" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Civil &amp; Site Grading</text>
+  <text x="636" y="295" font-family="Consolas, monospace" font-size="11" fill="#10b981">GEN</text>
+  <text x="676" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">General / Registers</text>
+
+  
+  <rect x="858" y="176" width="218" height="22" fill="#070d1f" stroke="#facc15" stroke-width="1" />
+  <text x="868" y="191" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#facc15">CODE | DOCUMENT TYPE</text>
+  <rect x="858" y="198" width="218" height="104" fill="#0d1730" stroke="#1e3a5f" stroke-width="1" />
+  <text x="868" y="216" font-family="Consolas, monospace" font-size="11" fill="#facc15">FP</text>
+  <text x="908" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Floor Plan Drawing</text>
+  <text x="868" y="236" font-family="Consolas, monospace" font-size="11" fill="#facc15">SEC</text>
+  <text x="908" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Section / Elevation</text>
+  <text x="868" y="256" font-family="Consolas, monospace" font-size="11" fill="#facc15">CAL</text>
+  <text x="908" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Calculation Sheet</text>
+  <text x="868" y="276" font-family="Consolas, monospace" font-size="11" fill="#facc15">RFI</text>
+  <text x="908" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Request for Info</text>
+  <text x="868" y="295" font-family="Consolas, monospace" font-size="11" fill="#facc15">REG</text>
+  <text x="908" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e2e8f0">Drawing Register</text>
+
+  <rect x="671" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">UNIFIED PROJECT-WIDE CODEBOOK</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">ELIMINATE "FINAL_V2" VERSION CHAOS</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="102" y="424" width="218" height="122" rx="5" fill="#2a1215" stroke="#ef4444" stroke-width="1.3" />
+  <text x="114" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fca5a5">X  REJECTED FILENAMES</text>
+  <text x="114" y="466" font-family="Consolas, monospace" font-size="10.8" fill="#fecaca">FloorPlan_Final.pdf</text>
+  <text x="114" y="486" font-family="Consolas, monospace" font-size="10.8" fill="#fecaca">FloorPlan_Final_v2.pdf</text>
+  <text x="114" y="506" font-family="Consolas, monospace" font-size="10.8" fill="#fecaca">Plan NEW &amp; Fixed (1).pdf</text>
+  <text x="114" y="526" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#fca5a5">Spaces, &amp;, and vague suffixes</text>
+  <text x="114" y="539" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#fca5a5">break scripts &amp; sorting.</text>
+
+  <rect x="334" y="424" width="218" height="122" rx="5" fill="#062e24" stroke="#10b981" stroke-width="1.3" />
+  <text x="346" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#6ee7b7">OK  APPROVED SEQUENCE</text>
+  <text x="346" y="466" font-family="Consolas, monospace" font-size="10.3" fill="#d1fae5">PRJ01-ARC-FP-P01-20261102</text>
+  <text x="346" y="486" font-family="Consolas, monospace" font-size="10.3" fill="#d1fae5">PRJ01-ARC-FP-Rev00-20261110</text>
+  <text x="346" y="506" font-family="Consolas, monospace" font-size="10.3" fill="#a7f3d0">PRJ01-ARC-FP-Rev03-20261122</text>
+  <text x="346" y="526" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#6ee7b7">Zero spaces, zero ambiguity,</text>
+  <text x="346" y="539" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#6ee7b7">instant latest-version clarity.</text>
+
+  <rect x="147" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">NEVER NAME A FILE "FINAL_V2"</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">GOOGLE DRIVE "MANAGE VERSIONS" STACK</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="424" width="450" height="32" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.3" />
+  <text x="640" y="444" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#a7f3d0">v3 (CURRENT)</text>
+  <text x="748" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ecfdf5">Issued 2026-11-22 | [x] Keep forever</text>
+
+  <rect x="626" y="464" width="450" height="28" rx="4" fill="#1c2541" stroke="#38bdf8" stroke-width="1" />
+  <text x="640" y="482" font-family="Consolas, monospace" font-size="11" fill="#38bdf8">v2 (PRIOR)</text>
+  <text x="748" y="482" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Issued 2026-11-15 | 30-day auto-purge unless pinned</text>
+
+  <rect x="626" y="498" width="450" height="28" rx="4" fill="#0d1730" stroke="#94a3b8" stroke-width="1" />
+  <text x="640" y="516" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">v1 (BASELINE)</text>
+  <text x="748" y="516" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">Issued 2026-11-08 | [x] Keep forever (Contract)</text>
+
+  <text x="626" y="546" font-family="Consolas, monospace" font-size="11" fill="#facc15">URL LOCKED: Shared client link always opens latest version!</text>
+
+  <rect x="671" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">PRESERVE SINGLE PERMANENT FILE URL</text>
+
+  
+  <g transform="translate(22, 545)">
+    <line x1="16" y1="54" x2="16" y2="10" stroke="#10b981" stroke-width="2" />
+    <polygon points="16,4 12,12 20,12" fill="#10b981" />
+    <text x="16" y="0" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#10b981">Y</text>
+    <line x1="16" y1="54" x2="54" y2="54" stroke="#ef4444" stroke-width="2" />
+    <polygon points="60,54 52,50 52,58" fill="#ef4444" />
+    <text x="65" y="57" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#ef4444">X</text>
+    <line x1="16" y1="54" x2="2" y2="66" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="-4" y="70" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="18" y="637" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">COMMAND:</text>
+  <text x="92" y="637" font-family="Consolas, monospace" font-size="12" fill="#38bdf8">PRJ01-ARC-FP-Rev03-20261122.pdf | File info -&gt; Manage versions -&gt; Keep forever</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#0b132b" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
