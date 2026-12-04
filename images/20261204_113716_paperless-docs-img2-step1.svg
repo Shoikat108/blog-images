@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111c3a" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+    <pattern id="bpGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.7" opacity="0.45" />
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#bpGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <rect x="14" y="5" width="84" height="22" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1" />
+  <text x="56" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#38bdf8">STEP 1: CDE</text>
+  <text x="116" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">FOLDER TREE</text>
+  <text x="210" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">RBAC MATRIX</text>
+  <text x="304" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">PROMOTION GATES</text>
+  <text x="1182" y="20" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#10b981">ISO-19650 STANDARD</text>
+
+  
+  <g transform="translate(1118, 46)">
+    <circle cx="30" cy="30" r="28" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
+    <text x="30" y="9" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#facc15">N</text>
+    <text x="30" y="57" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">S</text>
+    <text x="54" y="33" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">E</text>
+    <text x="6" y="33" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94a3b8">W</text>
+    <rect x="16" y="16" width="28" height="28" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1.3" />
+    <text x="30" y="33" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#facc15" letter-spacing="0.8">STEP 1: ISO-19650 GOOGLE DRIVE FOLDER TREE</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#38bdf8">COMMON DATA ENVIRONMENT (CDE) <tspan fill="#f8fafc">&#8212; FOLDER STATES &amp; ROLE-BASED PERMISSIONS</tspan></text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">MASTER PROJECT TEMPLATE HIERARCHY</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  <rect x="102" y="176" width="265" height="22" rx="4" fill="#1c2541" stroke="#38bdf8" stroke-width="1" />
+  <text x="112" y="191" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#f8fafc">_TEMPLATE_PRJ00_ISO19650/</text>
+  <text x="380" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#94a3b8">Max Depth: 4 Levels</text>
+
+  <line x1="118" y1="198" x2="118" y2="296" stroke="#38bdf8" stroke-width="1.3" />
+  <line x1="118" y1="214" x2="138" y2="214" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="144" y="218" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#38bdf8">01_WIP/</text>
+  <text x="218" y="218" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">[ARC] [STR] [MEP] [CAL] [SITE]</text>
+
+  <line x1="118" y1="240" x2="138" y2="240" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="144" y="244" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#facc15">02_SHARED/</text>
+  <text x="236" y="244" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">[QA_Review] [Consultants]</text>
+
+  <line x1="118" y1="266" x2="138" y2="266" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="144" y="270" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#10b981">03_PUBLISHED/</text>
+  <text x="254" y="270" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">[Approved_Submittals]</text>
+
+  <line x1="118" y1="292" x2="138" y2="292" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="144" y="296" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#94a3b8">04_ARCHIVE/</text>
+  <text x="242" y="296" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">[Superseded_Revisions]</text>
+
+  <rect x="147" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">KEEP PATH &lt; 260 CHARS FOR DESKTOP SYNC</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">ROLE-BASED ACCESS CONTROL (RBAC) MATRIX</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="626" y="176" width="450" height="24" fill="#070d1f" stroke="#38bdf8" stroke-width="1" />
+  <text x="636" y="192" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">CDE FOLDER</text>
+  <text x="762" y="192" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">DRAFTER</text>
+  <text x="862" y="192" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">QA / ENG</text>
+  <text x="976" y="192" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">CLIENT</text>
+  
+  <rect x="626" y="200" width="450" height="25" fill="#111c3a" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="636" y="217" font-family="Consolas, monospace" font-size="11" fill="#f8fafc">01_WIP</text>
+  <text x="762" y="217" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#10b981">Editor</text>
+  <text x="862" y="217" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#38bdf8">Viewer</text>
+  <text x="976" y="217" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ef4444">No Access</text>
+
+  <rect x="626" y="225" width="450" height="25" fill="#0d1730" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="636" y="242" font-family="Consolas, monospace" font-size="11" fill="#f8fafc">02_SHARED</text>
+  <text x="762" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#38bdf8">Viewer</text>
+  <text x="862" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#facc15">Commenter</text>
+  <text x="976" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ef4444">No Access</text>
+
+  <rect x="626" y="250" width="450" height="25" fill="#111c3a" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="636" y="267" font-family="Consolas, monospace" font-size="11" fill="#f8fafc">03_PUBLISHED</text>
+  <text x="762" y="267" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#38bdf8">Viewer</text>
+  <text x="862" y="267" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#38bdf8">Viewer</text>
+  <text x="976" y="267" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#10b981">Viewer Only</text>
+
+  <rect x="626" y="275" width="450" height="25" fill="#0d1730" stroke="#1e3a5f" stroke-width="0.8" />
+  <text x="636" y="292" font-family="Consolas, monospace" font-size="11" fill="#f8fafc">04_ARCHIVE</text>
+  <text x="762" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">No Access</text>
+  <text x="862" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#38bdf8">Viewer</text>
+  <text x="976" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ef4444">PM Locked</text>
+
+  <rect x="671" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">LEAST-PRIVILEGE PERMISSION MODEL</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">ONE-WAY DOCUMENT PROMOTION GATES</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="102" y="432" width="90" height="48" rx="5" fill="#1c2541" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="147" y="453" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#38bdf8">01_WIP</text>
+  <text x="147" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#cbd5e1">Drafting</text>
+
+  <line x1="192" y1="456" x2="220" y2="456" stroke="#10b981" stroke-width="2" />
+  <polygon points="222,456 214,451 214,461" fill="#10b981" />
+  <text x="206" y="446" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#facc15">QA</text>
+
+  <rect x="222" y="432" width="98" height="48" rx="5" fill="#1c2541" stroke="#facc15" stroke-width="1.2" />
+  <text x="271" y="453" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#facc15">02_SHARED</text>
+  <text x="271" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#cbd5e1">Coord Check</text>
+
+  <line x1="320" y1="456" x2="348" y2="456" stroke="#10b981" stroke-width="2" />
+  <polygon points="350,456 342,451 342,461" fill="#10b981" />
+  <text x="334" y="446" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#10b981">SIGN</text>
+
+  <rect x="350" y="432" width="106" height="48" rx="5" fill="#064e3b" stroke="#10b981" stroke-width="1.2" />
+  <text x="403" y="453" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#a7f3d0">03_PUBLISHED</text>
+  <text x="403" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#d1fae5">Approved</text>
+
+  <line x1="456" y1="456" x2="478" y2="456" stroke="#94a3b8" stroke-width="2" />
+  <polygon points="480,456 472,451 472,461" fill="#94a3b8" />
+
+  <rect x="480" y="432" width="72" height="48" rx="5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="516" y="453" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">04_ARC</text>
+  <text x="516" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#94a3b8">Old Rev</text>
+
+  <rect x="102" y="498" width="450" height="48" rx="5" fill="#070d1f" stroke="#ef4444" stroke-width="1" />
+  <text x="116" y="518" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fca5a5">GOLDEN RULE: NEVER EDIT INSIDE 03_PUBLISHED</text>
+  <text x="116" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Revise in 01_WIP, re-approve via 02_SHARED, move prior issue to 04_ARCHIVE.</text>
+
+  <rect x="147" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">CONTROLLED LIFECYCLE TRANSITIONS</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15">PRE-SHARE PERMISSION VERIFICATION CHECK</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <rect x="626" y="426" width="450" height="26" rx="4" fill="#0d1730" stroke="#10b981" stroke-width="1" />
+  <text x="640" y="443" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#10b981">[OK]</text>
+  <text x="680" y="443" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#f8fafc">Set General Access on 03_PUBLISHED to Restricted / Viewer</text>
+
+  <rect x="626" y="458" width="450" height="26" rx="4" fill="#0d1730" stroke="#10b981" stroke-width="1" />
+  <text x="640" y="475" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#10b981">[OK]</text>
+  <text x="680" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#f8fafc">Uncheck "Editors can change permissions and share"</text>
+
+  <rect x="626" y="490" width="450" height="26" rx="4" fill="#0d1730" stroke="#10b981" stroke-width="1" />
+  <text x="640" y="507" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#10b981">[OK]</text>
+  <text x="680" y="507" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#f8fafc">Verify no external email inherited access to 01_WIP</text>
+
+  <rect x="626" y="522" width="450" height="26" rx="4" fill="#0d1730" stroke="#38bdf8" stroke-width="1" />
+  <text x="640" y="539" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#38bdf8">[TEST]</text>
+  <text x="692" y="539" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#e0f2fe">Open share URL in Incognito Window before client email</text>
+
+  <rect x="671" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0b132b">ZERO-LEAK SHARING SECURITY AUDIT</text>
+
+  
+  <g transform="translate(22, 545)">
+    <line x1="16" y1="54" x2="16" y2="10" stroke="#10b981" stroke-width="2" />
+    <polygon points="16,4 12,12 20,12" fill="#10b981" />
+    <text x="16" y="0" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#10b981">Y</text>
+    <line x1="16" y1="54" x2="54" y2="54" stroke="#ef4444" stroke-width="2" />
+    <polygon points="60,54 52,50 52,58" fill="#ef4444" />
+    <text x="65" y="57" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#ef4444">X</text>
+    <line x1="16" y1="54" x2="2" y2="66" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="-4" y="70" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="18" y="637" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">COMMAND:</text>
+  <text x="92" y="637" font-family="Consolas, monospace" font-size="12" fill="#38bdf8">01_WIP | 02_SHARED | 03_PUBLISHED | 04_ARCHIVE | Manage Access -&gt; Restricted / Viewer</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#0b132b" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
