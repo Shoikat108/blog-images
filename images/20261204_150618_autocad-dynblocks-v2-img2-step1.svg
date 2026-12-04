@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f0f9ff"/>
+  <rect x="44" y="34" width="1112" height="588" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+  <text x="80" y="84" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#0f172a">Step 1 Flowchart: Enter Block Editor &amp; Plan Grip Parameters</text>
+  <text x="80" y="112" font-family="Arial,sans-serif" font-size="15" fill="#0369a1">Clean Layer 0 preparation and parameter planning inside BEDIT before attaching actions</text>
+
+  
+  <rect x="76" y="156" width="230" height="126" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="106" cy="186" r="14" fill="#0284c7"/>
+  <text x="106" y="191" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text x="130" y="192" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Run BEDIT</text>
+  <text x="94" y="222" font-family="Arial,sans-serif" font-size="13" fill="#334155">Open isolated canvas.</text>
+  <text x="94" y="244" font-family="Arial,sans-serif" font-size="13" fill="#334155">Set UNITS: 0.00 mm.</text>
+  <text x="94" y="266" font-family="Arial,sans-serif" font-size="13" fill="#334155">Dock Authoring Palettes.</text>
+
+  <line x1="306" y1="219" x2="346" y2="219" stroke="#0284c7" stroke-width="3"/>
+  <polygon points="356,219 342,211 342,227" fill="#0284c7"/>
+
+  <rect x="358" y="156" width="230" height="126" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="388" cy="186" r="14" fill="#0284c7"/>
+  <text x="388" y="191" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="412" y="192" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Verify Layer 0</text>
+  <text x="376" y="222" font-family="Arial,sans-serif" font-size="13" fill="#334155">Keep frames on Layer 0.</text>
+  <text x="376" y="244" font-family="Arial,sans-serif" font-size="13" fill="#334155">Lock origin at hinge or</text>
+  <text x="376" y="266" font-family="Arial,sans-serif" font-size="13" fill="#334155">wall centerline point.</text>
+
+  <line x1="588" y1="219" x2="628" y2="219" stroke="#0284c7" stroke-width="3"/>
+  <polygon points="638,219 624,211 624,227" fill="#0284c7"/>
+
+  <rect x="640" y="156" width="230" height="126" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="670" cy="186" r="14" fill="#0284c7"/>
+  <text x="670" y="191" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <text x="694" y="192" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Place Parameters</text>
+  <text x="658" y="222" font-family="Arial,sans-serif" font-size="13" fill="#334155">Pick Linear, Flip, Rotate,</text>
+  <text x="658" y="244" font-family="Arial,sans-serif" font-size="13" fill="#334155">Alignment &amp; Visibility</text>
+  <text x="658" y="266" font-family="Arial,sans-serif" font-size="13" fill="#334155">from Parameters tab.</text>
+
+  <line x1="870" y1="219" x2="910" y2="219" stroke="#0284c7" stroke-width="3"/>
+  <polygon points="920,219 906,211 906,227" fill="#0284c7"/>
+
+  <rect x="922" y="156" width="202" height="126" rx="12" fill="#0284c7"/>
+  <circle cx="952" cy="186" r="14" fill="#ffffff"/>
+  <text x="952" y="191" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0284c7">4</text>
+  <text x="976" y="192" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Trim Grips</text>
+  <text x="940" y="222" font-family="Arial,sans-serif" font-size="13" fill="#e0f2fe">Set Number of Grips</text>
+  <text x="940" y="244" font-family="Arial,sans-serif" font-size="13" fill="#e0f2fe">to 1 on Linear so</text>
+  <text x="940" y="266" font-family="Arial,sans-serif" font-size="13" fill="#e0f2fe">origin stays anchored.</text>
+
+  
+  <rect x="76" y="320" width="1048" height="270" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="102" y="356" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a">Authoring Palettes: 5 Essential Parameters &amp; Iconic Grip Symbols</text>
+
+  <rect x="102" y="378" width="184" height="186" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <polygon points="214,414 190,402 190,426" fill="#0284c7"/>
+  <line x1="146" y1="414" x2="190" y2="414" stroke="#0284c7" stroke-width="3"/>
+  <text x="194" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0369a1">Linear</text>
+  <text x="194" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">Controls width or</text>
+  <text x="194" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">depth along 1 axis</text>
+  <text x="194" y="534" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0284c7">1 Grip Recommended</text>
+
+  <rect x="305" y="378" width="184" height="186" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <polygon points="397,396 382,424 412,424" fill="#0284c7"/>
+  <text x="397" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0369a1">Flip</text>
+  <text x="397" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">Mirrors door swing</text>
+  <text x="397" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">across center axis</text>
+  <text x="397" y="534" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0284c7">Left / Right / In / Out</text>
+
+  <rect x="508" y="378" width="184" height="186" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="600" cy="412" r="13" fill="none" stroke="#0284c7" stroke-width="3"/>
+  <circle cx="600" cy="412" r="5" fill="#0284c7"/>
+  <text x="600" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0369a1">Rotate</text>
+  <text x="600" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">Rotates leaf angle or</text>
+  <text x="600" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">fixture orientation</text>
+  <text x="600" y="534" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0284c7">45 / 90 deg Stops</text>
+
+  <rect x="711" y="378" width="184" height="186" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <polygon points="818,412 790,398 790,426" fill="#0284c7"/>
+  <line x1="778" y1="428" x2="828" y2="428" stroke="#475569" stroke-width="2"/>
+  <text x="803" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0369a1">Alignment</text>
+  <text x="803" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">Auto-snaps block to</text>
+  <text x="803" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">angled wall edges</text>
+  <text x="803" y="534" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0284c7">No Action Needed</text>
+
+  <rect x="914" y="378" width="184" height="186" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <polygon points="991,402 1021,402 1006,424" fill="#0284c7"/>
+  <text x="1006" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0369a1">Visibility</text>
+  <text x="1006" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">Switches door types</text>
+  <text x="1006" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#475569">inside 1 single block</text>
+  <text x="1006" y="534" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0284c7">Dropdown Menu</text>
+
+  <text x="600" y="652" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0369a1">M.Saikat Academy</text>
+</svg>
