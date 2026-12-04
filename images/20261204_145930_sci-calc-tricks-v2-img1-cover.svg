@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="1144" height="619" rx="18" fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+  <rect x="28" y="28" width="1144" height="106" rx="18" fill="#18181b"/>
+  <rect x="28" y="114" width="1144" height="20" fill="#18181b"/>
+  <rect x="60" y="54" width="170" height="26" rx="6" fill="#65a30d"/>
+  <text x="145" y="72" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">SMART STUDY LAB</text>
+  <text x="60" y="114" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">Scientific Calculator Accuracy: 4-Step Exam Workflow</text>
+  <rect x="860" y="52" width="276" height="58" rx="8" fill="#d9e4d1" stroke="#65a30d" stroke-width="2"/>
+  <text x="876" y="74" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b">D  Math  STO  ANS</text>
+  <text x="1120" y="98" font-family="monospace" font-size="22" font-weight="bold" fill="#18181b" text-anchor="end">9.80665000</text>
+  <g transform="translate(56,170)">
+    <rect x="0" y="0" width="252" height="390" rx="14" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="252" height="8" rx="4" fill="#65a30d"/>
+    <circle cx="38" cy="44" r="18" fill="#18181b"/>
+    <text x="38" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#bef264" text-anchor="middle">1</text>
+    <text x="68" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Mode Lock</text>
+    <text x="20" y="92" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Verify DEG vs RAD</text>
+    <text x="20" y="116" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Enable MathIO Display</text>
+    <text x="20" y="140" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Format ENG 10^3 / 10^6</text>
+    <rect x="20" y="176" width="84" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="62" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f" text-anchor="middle">SHIFT</text>
+    <text x="116" y="198" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#52525b" text-anchor="middle">&#8594;</text>
+    <rect x="130" y="176" width="96" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="178" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#18181b" text-anchor="middle">SETUP</text>
+    <rect x="20" y="240" width="212" height="118" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="32" y="266" font-family="monospace" font-size="13" font-weight="bold" fill="#18181b">1:MthIO  3:Deg</text>
+    <text x="32" y="294" font-family="monospace" font-size="15" fill="#18181b">sin(30) = 1/2</text>
+    <text x="32" y="324" font-family="monospace" font-size="13" fill="#3f3f46">STATUS: LOCKED</text>
+  </g>
+  <g transform="translate(334,170)">
+    <rect x="0" y="0" width="252" height="390" rx="14" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="252" height="8" rx="4" fill="#18181b"/>
+    <circle cx="38" cy="44" r="18" fill="#18181b"/>
+    <text x="38" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#bef264" text-anchor="middle">2</text>
+    <text x="68" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Memory &amp; ANS</text>
+    <text x="20" y="92" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Chain previous ANS</text>
+    <text x="20" y="116" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Store into A / B / C / M</text>
+    <text x="20" y="140" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Zero 2-decimal drift</text>
+    <rect x="20" y="176" width="76" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="58" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#18181b" text-anchor="middle">STO</text>
+    <text x="110" y="198" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#52525b" text-anchor="middle">&#8594;</text>
+    <rect x="126" y="176" width="104" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="178" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f" text-anchor="middle">SLOT A</text>
+    <rect x="20" y="240" width="212" height="118" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="32" y="268" font-family="monospace" font-size="14" fill="#18181b">Ans &#8594; A</text>
+    <text x="32" y="298" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b">A = 1.7320508</text>
+    <text x="32" y="328" font-family="monospace" font-size="13" fill="#3f3f46">FULL PRECISION</text>
+  </g>
+  <g transform="translate(612,170)">
+    <rect x="0" y="0" width="252" height="390" rx="14" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="252" height="8" rx="4" fill="#65a30d"/>
+    <circle cx="38" cy="44" r="18" fill="#18181b"/>
+    <text x="38" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#bef264" text-anchor="middle">3</text>
+    <text x="68" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Solver Modes</text>
+    <text x="20" y="92" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">SOLVE Newton roots</text>
+    <text x="20" y="116" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">EQN &amp; TABLE graphing</text>
+    <text x="20" y="140" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">CMPLX Polar &amp; Rect</text>
+    <rect x="20" y="176" width="84" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="62" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f" text-anchor="middle">SHIFT</text>
+    <text x="116" y="198" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#52525b" text-anchor="middle">&#8594;</text>
+    <rect x="130" y="176" width="96" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="178" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#18181b" text-anchor="middle">CALC</text>
+    <rect x="20" y="240" width="212" height="118" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="32" y="268" font-family="monospace" font-size="14" fill="#18181b">2X^2 - 5X + 2 = 0</text>
+    <text x="32" y="298" font-family="monospace" font-size="15" font-weight="bold" fill="#18181b">X = 2 , 0.5</text>
+    <text x="32" y="328" font-family="monospace" font-size="13" fill="#3f3f46">L - R = 0</text>
+  </g>
+  <g transform="translate(890,170)">
+    <rect x="0" y="0" width="254" height="390" rx="14" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="0" y="0" width="254" height="8" rx="4" fill="#18181b"/>
+    <circle cx="38" cy="44" r="18" fill="#18181b"/>
+    <text x="38" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#bef264" text-anchor="middle">4</text>
+    <text x="68" y="50" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18181b">Sanity Check</text>
+    <text x="20" y="92" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Verify physical sign</text>
+    <text x="20" y="116" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Check 10^n exponent</text>
+    <text x="20" y="140" font-family="Arial, sans-serif" font-size="15" fill="#3f3f46">Match sig-fig count</text>
+    <rect x="20" y="176" width="96" height="34" rx="6" fill="#ffffff" stroke="#a1a1aa" stroke-width="2"/>
+    <text x="68" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#18181b" text-anchor="middle">REPLAY</text>
+    <text x="128" y="198" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#52525b" text-anchor="middle">&#8594;</text>
+    <rect x="142" y="176" width="92" height="34" rx="6" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+    <text x="188" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f" text-anchor="middle">AUDIT</text>
+    <rect x="20" y="240" width="214" height="118" rx="8" fill="#dce5d5" stroke="#71717a" stroke-width="1.5"/>
+    <text x="32" y="268" font-family="monospace" font-size="14" fill="#18181b">[+] Sign Verified</text>
+    <text x="32" y="298" font-family="monospace" font-size="14" fill="#18181b">[+] 10^3 Scale OK</text>
+    <text x="32" y="328" font-family="monospace" font-size="14" font-weight="bold" fill="#4d7c0f">[+] 3 Sig Figs OK</text>
+  </g>
+  <line x1="56" y1="596" x2="1144" y2="596" stroke="#e4e4e7" stroke-width="2"/>
+  <text x="56" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18181b">Precision Graphite &amp; Lime Schematic</text>
+  <text x="1144" y="624" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#65a30d" text-anchor="end">M.Saikat Academy</text>
+</svg>
