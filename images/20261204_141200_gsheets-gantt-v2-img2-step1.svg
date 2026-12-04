@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <rect x="44" y="36" width="1112" height="576" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="74" y="64" width="118" height="30" rx="15" fill="#0f9d58"/>
+  <text x="133" y="84" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">STEP 1 FLOW</text>
+  <text x="208" y="86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#0f172a">WBS Structure &amp; Working-Day Date Engine</text>
+
+  <rect x="74" y="132" width="230" height="164" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+  <text x="94" y="164" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0a7a43">INPUTS (COLS A-D)</text>
+  <text x="94" y="198" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a">Task ID: 1.2</text>
+  <text x="94" y="226" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" fill="#334155">Owner: Maya K.</text>
+  <text x="94" y="254" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" fill="#334155">Start (D5): Fri May 08</text>
+  <text x="94" y="280" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" fill="#334155">Duration (F5): 3 days</text>
+
+  <line x1="304" y1="214" x2="368" y2="214" stroke="#0f9d58" stroke-width="3"/>
+  <polygon points="368,206 384,214 368,222" fill="#0f9d58"/>
+
+  <rect x="386" y="120" width="388" height="188" rx="14" fill="#0f172a"/>
+  <text x="410" y="154" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#6ee7b7">WORKDAY FORMULA ENGINE (CELL E5)</text>
+  <rect x="410" y="170" width="340" height="44" rx="8" fill="#1e293b"/>
+  <text x="580" y="198" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#ffffff">=WORKDAY(D5, MAX(0, F5-1), Holidays)</text>
+  <text x="410" y="246" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#cbd5e1">1. Starts on Fri May 08 (Day 1)</text>
+  <text x="410" y="270" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#cbd5e1">2. Skips Sat May 09 &amp; Sun May 10</text>
+  <text x="410" y="294" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#cbd5e1">3. Skips Settings!$A$2:$A$15 holidays</text>
+
+  <line x1="774" y1="214" x2="838" y2="214" stroke="#0f9d58" stroke-width="3"/>
+  <polygon points="838,206 854,214 838,222" fill="#0f9d58"/>
+
+  <rect x="856" y="132" width="270" height="164" rx="12" fill="#ecfdf5" stroke="#0f9d58" stroke-width="2"/>
+  <text x="878" y="164" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0a7a43">OUTPUT &amp; HANDOFF</text>
+  <text x="878" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#0f172a">End: Tue May 12</text>
+  <text x="878" y="236" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" fill="#334155">Next Task (D6) chains via:</text>
+  <rect x="878" y="248" width="224" height="32" rx="6" fill="#ffffff" stroke="#bbf7d0"/>
+  <text x="990" y="269" text-anchor="middle" font-family="Consolas,monospace" font-size="13" fill="#0f172a">=WORKDAY(E5, 1, Holidays)</text>
+
+  <rect x="74" y="344" width="1052" height="236" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="98" y="380" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a">Calendar Proof: 3-Day Task Starting Friday</text>
+
+  <rect x="98" y="406" width="190" height="142" rx="10" fill="#0f9d58"/>
+  <text x="193" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">FRI MAY 08</text>
+  <text x="193" y="486" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">DAY 1</text>
+  <text x="193" y="522" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#dcfce7">Active Workday</text>
+
+  <rect x="302" y="406" width="190" height="142" rx="10" fill="#e2e8f0"/>
+  <text x="397" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#475569">SAT MAY 09</text>
+  <text x="397" y="486" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#64748b">SKIPPED</text>
+  <text x="397" y="522" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#64748b">Weekend</text>
+
+  <rect x="506" y="406" width="190" height="142" rx="10" fill="#e2e8f0"/>
+  <text x="601" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#475569">SUN MAY 10</text>
+  <text x="601" y="486" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#64748b">SKIPPED</text>
+  <text x="601" y="522" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#64748b">Weekend</text>
+
+  <rect x="710" y="406" width="190" height="142" rx="10" fill="#0f9d58"/>
+  <text x="805" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">MON MAY 11</text>
+  <text x="805" y="486" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">DAY 2</text>
+  <text x="805" y="522" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#dcfce7">Active Workday</text>
+
+  <rect x="914" y="406" width="190" height="142" rx="10" fill="#0a7a43"/>
+  <text x="1009" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">TUE MAY 12</text>
+  <text x="1009" y="486" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">DAY 3 (END)</text>
+  <text x="1009" y="522" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#bbf7d0">Milestone Complete</text>
+
+  <text x="600" y="648" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#64748b">M.Saikat Academy</text>
+</svg>
