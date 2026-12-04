@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="gridSmall" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.55" opacity="0.45"/>
+    </pattern>
+    <pattern id="gridMajor" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#gridSmall)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#gridMajor)"/>
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f"/>
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1"/>
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <rect x="16" y="5" width="76" height="22" rx="4" fill="#132544" stroke="#38bdf8" stroke-width="1"/>
+    <text x="54" y="20" text-anchor="middle" fill="#38bdf8">OVERVIEW</text>
+    <text x="128" y="20" fill="#94a3b8">RECALL</text>
+    <text x="200" y="20" fill="#94a3b8">FSRS-CALENDAR</text>
+    <text x="322" y="20" fill="#94a3b8">INTERLEAVE</text>
+    <text x="418" y="20" fill="#94a3b8">RAG-AUDIT</text>
+    <text x="1184" y="20" text-anchor="end" fill="#64748b">SMART STUDY // POST 02</text>
+  </g>
+
+  
+  <g transform="translate(1118, 42)">
+    <circle cx="32" cy="32" r="28" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+    <text x="32" y="9" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#38bdf8">N</text>
+    <text x="32" y="61" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">S</text>
+    <text x="58" y="35" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">E</text>
+    <text x="6" y="35" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">W</text>
+    <rect x="16" y="16" width="32" height="32" rx="3" fill="#132544" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="32" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 560)" font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <line x1="12" y1="36" x2="12" y2="4" stroke="#10b981" stroke-width="2"/>
+    <polygon points="12,0 8,8 16,8" fill="#10b981"/>
+    <text x="18" y="10" fill="#10b981">Y</text>
+    <line x1="12" y1="36" x2="46" y2="36" stroke="#f43f5e" stroke-width="2"/>
+    <polygon points="50,36 42,32 42,40" fill="#f43f5e"/>
+    <text x="53" y="40" fill="#f43f5e">X</text>
+    <line x1="12" y1="36" x2="-2" y2="48" stroke="#38bdf8" stroke-width="2"/>
+    <text x="-10" y="54" fill="#38bdf8">Z</text>
+    <circle cx="12" cy="36" r="2.5" fill="#facc15"/>
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="30" font-weight="800" fill="#facc15" letter-spacing="0.8">ACTIVE RECALL &amp; SPACED REPETITION GUIDE</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="16" font-weight="700">
+    <tspan fill="#38bdf8">4-STEP STEM BLUEPRINT</tspan>
+    <tspan fill="#f8fafc">  |  Master Engineering Exams with Zero Passive Re-Reading</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">01. CLOSED-BOOK RECALL PROMPTS</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <rect x="104" y="196" width="110" height="70" rx="5" fill="#132544" stroke="#64748b" stroke-width="1.2"/>
+  <text x="159" y="220" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#cbd5e1">RAW LECTURE</text>
+  <text x="159" y="236" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#cbd5e1">NOTES</text>
+  <text x="159" y="254" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">&lt;24h Distill</text>
+  
+  <path d="M 214 231 L 246 231 M 246 194 L 246 268 M 246 194 L 268 194 M 246 231 L 268 231 M 246 268 L 268 268" stroke="#38bdf8" stroke-width="1.6" fill="none"/>
+  <polygon points="274,194 266,190 266,198" fill="#38bdf8"/>
+  <polygon points="274,231 266,227 266,235" fill="#38bdf8"/>
+  <polygon points="274,268 266,264 266,272" fill="#38bdf8"/>
+  
+  <rect x="276" y="178" width="272" height="30" rx="4" fill="#112a46" stroke="#10b981" stroke-width="1.2"/>
+  <text x="288" y="197" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#e0f2fe">Atomic Cards: 1 Fact, &lt;=15 Words</text>
+  <rect x="276" y="216" width="272" height="30" rx="4" fill="#112a46" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="288" y="235" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#e0f2fe">Cloze Eqs: {{c1::Law + Limits}}</text>
+  <rect x="276" y="254" width="272" height="30" rx="4" fill="#112a46" stroke="#facc15" stroke-width="1.2"/>
+  <text x="288" y="273" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#e0f2fe">Blank-Sheet Derivation (10 Min)</text>
+  
+  <rect x="142" y="314" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 1: ATOMIC PROMPTS &amp; DERIVATION</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">02. 1-3-7-21-45 SPACED CALENDAR</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <line x1="654" y1="286" x2="1062" y2="286" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="654" y1="184" x2="654" y2="286" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="654" y1="204" x2="1062" y2="204" stroke="#10b981" stroke-width="1" stroke-dasharray="4,4" opacity="0.8"/>
+  <text x="648" y="208" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" fill="#10b981">90%</text>
+  <text x="648" y="288" text-anchor="end" font-family="Consolas, monospace" font-size="9.5" fill="#94a3b8">0%</text>
+  
+  <path d="M 654 190 Q 705 268 790 278 T 1054 282" fill="none" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="980" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#fb7185">No Review Decay</text>
+  
+  <path d="M 654 190 Q 674 222 694 230 L 694 190 Q 726 216 756 222 L 756 190 Q 798 210 838 214 L 838 190 Q 894 205 944 208 L 944 190 Q 1004 200 1054 203" fill="none" stroke="#38bdf8" stroke-width="2.3"/>
+  
+  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#e0f2fe" text-anchor="middle">
+    <circle cx="694" cy="190" r="3.5" fill="#facc15"/><text x="694" y="301">D1</text>
+    <circle cx="756" cy="190" r="3.5" fill="#facc15"/><text x="756" y="301">D3</text>
+    <circle cx="838" cy="190" r="3.5" fill="#facc15"/><text x="838" y="301">D7</text>
+    <circle cx="944" cy="190" r="3.5" fill="#facc15"/><text x="944" y="301">D21</text>
+    <circle cx="1054" cy="203" r="3.5" fill="#10b981"/><text x="1054" y="301">D45</text>
+  </g>
+  <text x="875" y="182" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">FSRS Target: 0.90 | T-7 Buffer</text>
+  
+  <rect x="666" y="314" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 2: LEITNER &amp; ANKI FSRS LOOP</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">03. INTERLEAVED STEM DRILLS</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <text x="102" y="434" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fb7185">BLOCKED (WEAK TRANSFER):</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="102" y="441" width="58" height="24" rx="3" fill="#3b1627" stroke="#f43f5e"/><text x="131" y="457" fill="#fda4af">CH 1</text>
+    <rect x="166" y="441" width="58" height="24" rx="3" fill="#3b1627" stroke="#f43f5e"/><text x="195" y="457" fill="#fda4af">CH 1</text>
+    <rect x="230" y="441" width="58" height="24" rx="3" fill="#3b1627" stroke="#f43f5e"/><text x="259" y="457" fill="#fda4af">CH 2</text>
+    <rect x="294" y="441" width="58" height="24" rx="3" fill="#3b1627" stroke="#f43f5e"/><text x="323" y="457" fill="#fda4af">CH 2</text>
+    <rect x="358" y="441" width="58" height="24" rx="3" fill="#3b1627" stroke="#f43f5e"/><text x="387" y="457" fill="#fda4af">CH 3</text>
+    <rect x="422" y="441" width="58" height="24" rx="3" fill="#3b1627" stroke="#f43f5e"/><text x="451" y="457" fill="#fda4af">CH 3</text>
+  </g>
+  
+  <text x="102" y="486" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">INTERLEAVED (EXAM READY):</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="102" y="493" width="58" height="24" rx="3" fill="#0d3a36" stroke="#10b981"/><text x="131" y="509" fill="#a7f3d0">CH 1</text>
+    <rect x="166" y="493" width="58" height="24" rx="3" fill="#112d4e" stroke="#38bdf8"/><text x="195" y="509" fill="#bae6fd">CH 3</text>
+    <rect x="230" y="493" width="58" height="24" rx="3" fill="#362c11" stroke="#facc15"/><text x="259" y="509" fill="#fef08a">CH 2</text>
+    <rect x="294" y="493" width="58" height="24" rx="3" fill="#0d3a36" stroke="#10b981"/><text x="323" y="509" fill="#a7f3d0">CH 1</text>
+    <rect x="358" y="493" width="58" height="24" rx="3" fill="#362c11" stroke="#facc15"/><text x="387" y="509" fill="#fef08a">CH 2</text>
+    <rect x="422" y="493" width="58" height="24" rx="3" fill="#112d4e" stroke="#38bdf8"/><text x="451" y="509" fill="#bae6fd">CH 3</text>
+  </g>
+  
+  <rect x="102" y="527" width="448" height="24" rx="4" fill="#132544" stroke="#38bdf8" stroke-width="1"/>
+  <text x="326" y="543" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#e0f2fe">3-Min Recall Cap  |  10-Min Formula-Free Warmup</text>
+  
+  <rect x="142" y="560" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 3: MIXED-CHAPTER PROBLEM SETS</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">04. WEEKLY RETRIEVAL AUDITS</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="626" y="424" width="136" height="44" rx="5" fill="#3b1627" stroke="#f43f5e" stroke-width="1.4"/>
+    <text x="694" y="443" text-anchor="middle" fill="#fda4af">RED (&lt;65%)</text>
+    <text x="694" y="459" text-anchor="middle" fill="#f8fafc" font-size="10">48h Sprint</text>
+
+    <rect x="783" y="424" width="136" height="44" rx="5" fill="#362c11" stroke="#facc15" stroke-width="1.4"/>
+    <text x="851" y="443" text-anchor="middle" fill="#fef08a">AMBER (65-84%)</text>
+    <text x="851" y="459" text-anchor="middle" fill="#f8fafc" font-size="10">3-Day Re-Test</text>
+
+    <rect x="940" y="424" width="136" height="44" rx="5" fill="#0d3a36" stroke="#10b981" stroke-width="1.4"/>
+    <text x="1008" y="443" text-anchor="middle" fill="#a7f3d0">GREEN (&gt;=85%)</text>
+    <text x="1008" y="459" text-anchor="middle" fill="#f8fafc" font-size="10">FSRS Maintain</text>
+  </g>
+  
+  <rect x="626" y="484" width="136" height="32" rx="4" fill="#132544" stroke="#38bdf8"/>
+  <text x="694" y="504" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#e0f2fe">Sunday Audit</text>
+  <line x1="762" y1="500" x2="778" y2="500" stroke="#38bdf8" stroke-width="1.8"/>
+  <polygon points="783,500 775,496 775,504" fill="#38bdf8"/>
+  <rect x="783" y="484" width="136" height="32" rx="4" fill="#132544" stroke="#facc15"/>
+  <text x="851" y="504" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#fef08a">Mistake Log</text>
+  <line x1="919" y1="500" x2="935" y2="500" stroke="#38bdf8" stroke-width="1.8"/>
+  <polygon points="940,500 932,496 932,504" fill="#38bdf8"/>
+  <rect x="940" y="484" width="136" height="32" rx="4" fill="#132544" stroke="#10b981"/>
+  <text x="1008" y="504" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#a7f3d0">Timed Mocks</text>
+  <text x="851" y="540" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#94a3b8">Mock Calibration: T-14d  -&gt;  T-7d  -&gt;  T-3d (&gt;=85%)</text>
+  
+  <rect x="666" y="560" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">STEP 4: RAG AUDIT &amp; MISTAKE LOOPS</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f"/>
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1"/>
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <tspan fill="#facc15">COMMAND:</tspan>
+    <tspan fill="#38bdf8">  ATOMIC_RECALL   |   FSRS_1-3-7-21-45   |   INTERLEAVE_DRILL   |   RAG_48H_SPRINT   |   MOCK_CALIBRATE</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050a18"/>
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe" letter-spacing="0.8">M.Saikat Academy</text>
+</svg>
