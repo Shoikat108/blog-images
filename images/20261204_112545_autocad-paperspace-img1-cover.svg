@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111d3a" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+    <pattern id="bpGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#bpGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <rect x="14" y="6" width="62" height="20" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="0.8" />
+    <text x="45" y="20" fill="#38bdf8" text-anchor="middle">Home</text>
+    <text x="108" y="20" fill="#94a3b8" text-anchor="middle">Insert</text>
+    <text x="166" y="20" fill="#94a3b8" text-anchor="middle">Annotate</text>
+    <rect x="208" y="6" width="66" height="20" rx="3" fill="#0284c7" />
+    <text x="241" y="20" fill="#ffffff" text-anchor="middle">Layout</text>
+    <text x="312" y="20" fill="#94a3b8" text-anchor="middle">Output</text>
+    <text x="372" y="20" fill="#94a3b8" text-anchor="middle">View</text>
+    <text x="1184" y="20" fill="#64748b" text-anchor="end" font-family="Consolas, monospace">A-101_FLOOR_PLAN.DWG [PAPER SPACE]</text>
+  </g>
+
+  
+  <g transform="translate(1118, 42)">
+    <circle cx="34" cy="34" r="31" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45" />
+    <rect x="16" y="16" width="36" height="36" rx="4" fill="#111d3a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="34" y="38" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">TOP</text>
+    <text x="34" y="11" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">N</text>
+    <text x="34" y="65" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">S</text>
+    <text x="7" y="37" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">W</text>
+    <text x="61" y="37" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">E</text>
+  </g>
+
+  
+  <text x="600" y="76" fill="#facc15" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="28" font-weight="800" text-anchor="middle" letter-spacing="0.8">AUTOCAD PAPER SPACE LAYOUT &amp; VIEWPORTS</text>
+  <text x="600" y="106" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" letter-spacing="0.5">
+    <tspan fill="#38bdf8">1:100 PDF PLOTTING IN 4 STEPS</tspan>
+    <tspan fill="#64748b">  |  </tspan>
+    <tspan fill="#f8fafc">METRIC (MM) &amp; IMPERIAL (1/4&quot;=1'-0&quot;) PRECISION GUIDE</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">STEP 1: CONFIGURE PAPER SPACE PAGE SETUP</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="104" y="178" width="174" height="122" rx="3" fill="#070d1f" stroke="#38bdf8" stroke-width="1.5" />
+  <rect x="112" y="186" width="158" height="106" fill="none" stroke="#10b981" stroke-width="1" stroke-dasharray="4,3" />
+  <rect x="116" y="190" width="102" height="72" fill="#0f2942" stroke="#38bdf8" stroke-width="1" />
+  <text x="167" y="222" fill="#f8fafc" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">ISO FULL BLEED</text>
+  <text x="167" y="238" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">A3: 420x297 mm</text>
+  <text x="167" y="253" fill="#10b981" font-family="Consolas, monospace" font-size="10" text-anchor="middle">A4: 297x210 mm</text>
+  <rect x="224" y="266" width="42" height="22" fill="#1e293b" stroke="#facc15" stroke-width="0.9" />
+  <text x="245" y="280" fill="#facc15" font-family="Consolas, monospace" font-size="8.5" text-anchor="middle">1:1</text>
+  
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">
+    <text x="294" y="196"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> UNITS: Decimal 0.00 mm / Arch 1/4&quot;</text>
+    <text x="294" y="220"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Plotter: DWG To PDF.pc3</text>
+    <text x="294" y="244"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Plot Area: Layout | Offset: 0,0</text>
+    <text x="294" y="268"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Paper Scale: 1:1 (True Paper)</text>
+    <text x="294" y="292"><tspan fill="#10b981" font-weight="700">&gt;</tspan> Orientation: Landscape</text>
+  </g>
+  <rect x="132" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="330" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">PAGESETUP | DWG TO PDF.PC3 | 1:1 LAYOUT</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">STEP 2: TITLE BLOCK &amp; NON-PLOT LAYER</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="628" y="178" width="180" height="122" rx="3" fill="#070d1f" stroke="#38bdf8" stroke-width="1.3" />
+  <rect x="638" y="186" width="160" height="106" fill="none" stroke="#f8fafc" stroke-width="1.2" />
+  <rect x="722" y="254" width="76" height="38" fill="#1e293b" stroke="#facc15" stroke-width="1.1" />
+  <text x="760" y="270" fill="#facc15" font-family="Consolas, monospace" font-size="8.5" font-weight="700" text-anchor="middle">TITLE BLOCK</text>
+  <text x="760" y="284" fill="#38bdf8" font-family="Consolas, monospace" font-size="8" text-anchor="middle">FIELDS: AUTO</text>
+  <circle cx="628" cy="300" r="4.5" fill="#10b981" />
+  <text x="646" y="290" fill="#10b981" font-family="Consolas, monospace" font-size="10" font-weight="700">ORIGIN (0,0)</text>
+  <rect x="648" y="196" width="104" height="52" fill="none" stroke="#e879f9" stroke-width="1.5" stroke-dasharray="5,3" />
+  <text x="700" y="226" fill="#e879f9" font-family="Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle">A-VPORT (NO-PLOT)</text>
+  
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">
+    <text x="824" y="196"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> XREF / INSERT Block at 0,0,0</text>
+    <text x="824" y="220"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Layer A-TTLB: Plot = ON</text>
+    <text x="824" y="244"><tspan fill="#e879f9" font-weight="700">&gt;</tspan> Layer A-VPORT: Plot = OFF</text>
+    <text x="824" y="268"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Avoid Defpoints for Viewports</text>
+    <text x="824" y="292"><tspan fill="#10b981" font-weight="700">&gt;</tspan> Dynamic FIELD Attributes</text>
+  </g>
+  <rect x="656" y="314" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="330" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">XREF AT 0,0 | A-VPORT NO-PLOT | FIELDS</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">STEP 3: CREATE, SCALE &amp; LOCK MVIEW</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+  
+  <rect x="104" y="424" width="174" height="122" rx="3" fill="#070d1f" stroke="#e879f9" stroke-width="1.5" stroke-dasharray="5,3" />
+  
+  <rect x="122" y="438" width="108" height="72" fill="#0f2942" stroke="#38bdf8" stroke-width="1.5" />
+  <line x1="176" y1="438" x2="176" y2="510" stroke="#38bdf8" stroke-width="1.2" />
+  <line x1="122" y1="474" x2="230" y2="474" stroke="#38bdf8" stroke-width="1.2" />
+  
+  <rect x="236" y="434" width="34" height="34" rx="5" fill="#10b981" />
+  <text x="253" y="456" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle">LOCK</text>
+  <text x="191" y="534" fill="#facc15" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">SCALE 1:100 | 1/4&quot;=1'-0&quot;</text>
+  
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">
+    <text x="294" y="442"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> MVIEW: Rectangular / Polygonal</text>
+    <text x="294" y="466"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Metric 1:100 (ZOOM 1/100XP)</text>
+    <text x="294" y="490"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Imperial 1/4&quot;=1'-0&quot; (1:48)</text>
+    <text x="294" y="514"><tspan fill="#10b981" font-weight="700">&gt;</tspan> Display Locked = YES</text>
+    <text x="294" y="538"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> VPCLIP &amp; VPLAYER Freeze</text>
+  </g>
+  <rect x="132" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="576" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">MVIEW | 1:100 LOCKED | VPCLIP | VPLAYER</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">STEP 4: BATCH PUBLISH VECTOR PDFS</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+  
+  <g transform="translate(628, 424)">
+    <rect x="0" y="6" width="84" height="26" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="42" y="23" fill="#e0f2fe" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">A-101 PLAN</text>
+    <rect x="0" y="40" width="84" height="26" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="42" y="57" fill="#e0f2fe" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">A-102 ELEV</text>
+    <rect x="0" y="74" width="84" height="26" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="42" y="91" fill="#e0f2fe" font-family="Consolas, monospace" font-size="10.5" text-anchor="middle">A-103 SECT</text>
+    <path d="M 90 53 L 114 53" stroke="#10b981" stroke-width="2.5" />
+    <polygon points="114,47 124,53 114,59" fill="#10b981" />
+    <rect x="128" y="16" width="60" height="76" rx="5" fill="#070d1f" stroke="#facc15" stroke-width="1.6" />
+    <text x="158" y="46" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">PDF</text>
+    <text x="158" y="64" fill="#10b981" font-family="Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle">600 DPI</text>
+    <text x="158" y="80" fill="#38bdf8" font-family="Consolas, monospace" font-size="8.5" text-anchor="middle">VECTOR</text>
+  </g>
+  
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">
+    <text x="828" y="442"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> PUBLISH Multi-Sheet PDF</text>
+    <text x="828" y="466"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Exclude Model Tab from Queue</text>
+    <text x="828" y="490"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> Apply monochrome.ctb Pens</text>
+    <text x="828" y="514"><tspan fill="#10b981" font-weight="700">&gt;</tspan> Vector Quality: 600 DPI</text>
+    <text x="828" y="538"><tspan fill="#38bdf8" font-weight="700">&gt;</tspan> 100% Scale &amp; Margin Audit</text>
+  </g>
+  <rect x="656" y="560" width="390" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="576" fill="#0b132b" font-family="Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">PUBLISH | MONOCHROME.CTB | 600 DPI AUDIT</text>
+
+  
+  <g transform="translate(22, 548)">
+    <line x1="12" y1="54" x2="12" y2="10" stroke="#10b981" stroke-width="2" />
+    <polygon points="8,14 12,4 16,14" fill="#10b981" />
+    <text x="12" y="0" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">Y</text>
+    <line x1="12" y1="54" x2="54" y2="54" stroke="#ef4444" stroke-width="2" />
+    <polygon points="50,50 60,54 50,58" fill="#ef4444" />
+    <text x="64" y="58" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <circle cx="12" cy="54" r="3.5" fill="#38bdf8" />
+    <text x="2" y="64" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+  </g>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" />
+  <text x="22" y="637" font-family="Consolas, Courier New, monospace" font-size="12.5">
+    <tspan fill="#facc15" font-weight="700">Command: </tspan>
+    <tspan fill="#38bdf8">UNITS</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">PAGESETUP</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">XREF (0,0)</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">LAYER (A-VPORT)</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">MVIEW</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">VPCLIP</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#38bdf8">VPLAYER</tspan><tspan fill="#64748b"> &gt; </tspan>
+    <tspan fill="#10b981" font-weight="700">PUBLISH (600 DPI PDF)</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050914" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
