@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="smallGrid2" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.7" opacity="0.32" />
+    </pattern>
+    <pattern id="majorGrid2" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#smallGrid2)" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.16" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad2)" />
+  <rect width="1200" height="675" fill="url(#majorGrid2)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1.2" />
+  <text x="26" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">OVERVIEW</text>
+  <rect x="108" y="5" width="88" height="22" rx="4" fill="#0f294a" stroke="#38bdf8" stroke-width="1" />
+  <text x="152" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#38bdf8">2D RATIOS</text>
+  <text x="218" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">CIRCLES</text>
+  <text x="296" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">3D SOLIDS</text>
+  <text x="386" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">10-SEC AUDIT</text>
+  <text x="1182" y="20" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748b">STEP 1 / 4 | PLANE GEOMETRY</text>
+
+  
+  <g transform="translate(1148, 76)">
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45" />
+    <text x="0" y="-31" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#facc15">N</text>
+    <text x="0" y="38" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">S</text>
+    <text x="34" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">E</text>
+    <text x="-34" y="3" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">W</text>
+    <rect x="-17" y="-17" width="34" height="34" rx="3" fill="#1c2541" stroke="#38bdf8" stroke-width="1.4" />
+    <text x="0" y="4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#e0f2fe">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 592)">
+    <line x1="0" y1="0" x2="0" y2="-36" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-40 -4,-33 4,-33" fill="#10b981" />
+    <text x="0" y="-44" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">Y</text>
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="40,0 33,-4 33,4" fill="#ef4444" />
+    <text x="46" y="4" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#ef4444">X</text>
+    <line x1="0" y1="0" x2="22" y2="-22" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="3,2" />
+    <text x="29" y="-25" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">Z</text>
+    <circle cx="0" cy="0" r="3" fill="#f8fafc" />
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#facc15" letter-spacing="0.6">STEP 1: 2D TRIANGLE &amp; POLYGON RAPID RATIOS</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14.8" font-weight="700">
+    <tspan fill="#38bdf8">ZERO SQUARE-ROOT GRIND  |  </tspan>
+    <tspan fill="#f8fafc">TRIPLETS · SPECIAL TRIANGLES · EQUILATERAL · REGULAR POLYGONS</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">1. CORE PYTHAGOREAN TRIPLETS (×k SCALING)</text>
+  <line x1="98" y1="167" x2="556" y2="167" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <rect x="102" y="176" width="450" height="24" rx="4" fill="#13294b" />
+  <text x="120" y="192" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">PRIMITIVE</text>
+  <text x="234" y="192" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">COMMON EXAM MULTIPLES</text>
+  <text x="458" y="192" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">HYP (c)</text>
+  
+  <g font-family="Consolas, monospace" font-size="12.8" fill="#e2e8f0">
+    <text x="120" y="220" fill="#facc15" font-weight="700">3 - 4 - 5</text>
+    <text x="234" y="220">6-8-10, 9-12-15, 15-20-25</text>
+    <text x="466" y="220" fill="#10b981" font-weight="700">5k</text>
+    <line x1="102" y1="229" x2="552" y2="229" stroke="#1e3a5f" stroke-width="0.8" />
+
+    <text x="120" y="248" fill="#facc15" font-weight="700">5 - 12 - 13</text>
+    <text x="234" y="248">10-24-26, 15-36-39</text>
+    <text x="466" y="248" fill="#10b981" font-weight="700">13k</text>
+    <line x1="102" y1="257" x2="552" y2="257" stroke="#1e3a5f" stroke-width="0.8" />
+
+    <text x="120" y="276" fill="#facc15" font-weight="700">8 - 15 - 17</text>
+    <text x="234" y="276">16-30-34, 24-45-51</text>
+    <text x="466" y="276" fill="#10b981" font-weight="700">17k</text>
+    <line x1="102" y1="285" x2="552" y2="285" stroke="#1e3a5f" stroke-width="0.8" />
+
+    <text x="120" y="303" fill="#facc15" font-weight="700">7 - 24 - 25</text>
+    <text x="234" y="303">14-48-50, 21-72-75</text>
+    <text x="466" y="303" fill="#10b981" font-weight="700">25k</text>
+  </g>
+  <rect x="147" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">FACTOR OUT GCD TO REVEAL TRIPLETS</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">2. SPECIAL 30°-60°-90° &amp; 45°-45°-90° RATIOS</text>
+  <line x1="622" y1="167" x2="1080" y2="167" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(646, 184)">
+    <polygon points="0,104 146,104 0,20" fill="#13294b" stroke="#38bdf8" stroke-width="2" />
+    <rect x="0" y="92" width="12" height="12" fill="none" stroke="#10b981" stroke-width="1.4" />
+    <text x="10" y="42" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">60°</text>
+    <text x="104" y="98" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">30°</text>
+    <text x="-16" y="66" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">x</text>
+    <text x="72" y="121" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">x√3</text>
+    <text x="86" y="54" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38bdf8">2x</text>
+  </g>
+  
+  <g transform="translate(914, 184)">
+    <polygon points="0,104 104,104 0,0" fill="#13294b" stroke="#10b981" stroke-width="2" />
+    <rect x="0" y="92" width="12" height="12" fill="none" stroke="#38bdf8" stroke-width="1.4" />
+    <text x="8" y="28" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">45°</text>
+    <text x="68" y="98" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">45°</text>
+    <text x="-16" y="58" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">x</text>
+    <text x="52" y="121" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">x</text>
+    <text x="64" y="48" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#10b981">x√2</text>
+  </g>
+  <rect x="671" y="316" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="332" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">1 : √3 : 2  &amp;  1 : 1 : √2  (NO TRIG NEEDED)</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">3. EQUILATERAL TRIANGLE CONSTANTS</text>
+  <line x1="98" y1="413" x2="556" y2="413" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(114, 430)">
+    <polygon points="62,6 6,104 118,104" fill="#13294b" stroke="#38bdf8" stroke-width="2" />
+    <line x1="62" y1="6" x2="62" y2="104" stroke="#facc15" stroke-width="1.6" stroke-dasharray="4,3" />
+    <circle cx="62" cy="71" r="3.5" fill="#10b981" />
+    <text x="72" y="54" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#facc15">h</text>
+    <text x="24" y="54" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">a</text>
+    <text x="62" y="120" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">a (all 60°)</text>
+  </g>
+  
+  <g font-family="Consolas, monospace" font-size="13" fill="#e2e8f0">
+    <text x="266" y="448" fill="#38bdf8" font-weight="700">Height h :</text>
+    <text x="358" y="448">(√3 / 2)a ≈ 0.866a</text>
+    <text x="266" y="476" fill="#38bdf8" font-weight="700">Area A   :</text>
+    <text x="358" y="476">(√3 / 4)a² ≈ 0.433a²</text>
+    <text x="266" y="504" fill="#38bdf8" font-weight="700">Inradius :</text>
+    <text x="358" y="504">r = h / 3 = a / (2√3)</text>
+    <text x="266" y="532" fill="#38bdf8" font-weight="700">Circum R :</text>
+    <text x="358" y="532">R = 2h / 3 = 2r</text>
+  </g>
+  <rect x="147" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">HEXAGON AREA = 6 × EQUILATERAL (0.433a²)</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1832" fill-opacity="0.94" stroke="#10b981" stroke-width="1.8" />
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#facc15">4. REGULAR POLYGON ANGLE SHORTCUTS</text>
+  <line x1="622" y1="413" x2="1080" y2="413" stroke="#1e3a5f" stroke-width="1.2" />
+  
+  <g transform="translate(690, 486)">
+    <polygon points="48,0 24,-42 -24,-42 -48,0 -24,42 24,42" fill="#13294b" stroke="#10b981" stroke-width="2" />
+    <line x1="24" y1="42" x2="62" y2="42" stroke="#facc15" stroke-width="1.6" stroke-dasharray="3,2" />
+    <text x="0" y="5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">n = 6</text>
+    <text x="48" y="36" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#facc15">60°</text>
+    <text x="-8" y="32" font-family="Consolas, monospace" font-size="11" fill="#e2e8f0">120°</text>
+  </g>
+  
+  <g font-family="Consolas, monospace" font-size="12.8" fill="#e2e8f0">
+    <text x="772" y="446" fill="#38bdf8" font-weight="700">Int. Sum :</text>
+    <text x="862" y="446">(n - 2) × 180°</text>
+    <text x="772" y="474" fill="#38bdf8" font-weight="700">Ext. Each:</text>
+    <text x="862" y="474">360° / n  (Fastest!)</text>
+    <text x="772" y="502" fill="#38bdf8" font-weight="700">Int. Each:</text>
+    <text x="862" y="502">180° - (360° / n)</text>
+    <text x="772" y="530" fill="#38bdf8" font-weight="700">Diagonals:</text>
+    <text x="862" y="530">n(n - 3) / 2</text>
+  </g>
+  <rect x="671" y="562" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">FIND EXTERIOR (360°/n) FIRST, THEN SUBTRACT</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1" opacity="0.55" />
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#38bdf8">COMMAND:</text>
+  <text x="92" y="637" font-family="Consolas, monospace" font-size="12.5" fill="#f8fafc">TRIPLET(3,4,5)  |  RATIO_30_60_90  |  EQ_AREA(0.433*a^2)  |  EXT_ANGLE(360/n)</text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0" letter-spacing="0.6">M.Saikat Academy</text>
+</svg>
