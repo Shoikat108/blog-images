@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f5f3ff"/>
+  <rect x="36" y="32" width="1128" height="611" rx="22" fill="#ffffff" stroke="#ddd6fe" stroke-width="3"/>
+  <rect x="36" y="32" width="1128" height="118" rx="22" fill="#4c1d95"/>
+  <rect x="36" y="120" width="1128" height="30" fill="#4c1d95"/>
+  <rect x="72" y="54" width="188" height="30" rx="15" fill="#0d9488"/>
+  <text x="166" y="74" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">QUANTITATIVE MATH LAB</text>
+  <text x="72" y="124" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="#ffffff">Algebra, Ratios &amp; Linear Equation Shortcuts: 4-Step Guide</text>
+
+  <rect x="72" y="182" width="246" height="370" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+  <rect x="92" y="204" width="94" height="28" rx="14" fill="#0d9488"/>
+  <text x="139" y="223" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 1</text>
+  <text x="92" y="264" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">Ratio Chaining</text>
+  <text x="92" y="292" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">&amp; Alligation</text>
+  <rect x="92" y="322" width="206" height="92" rx="10" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="195" y="356" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#4c1d95" text-anchor="middle">A:B &amp; B:C -&gt; A:B:C</text>
+  <text x="195" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#0f766e" text-anchor="middle">X-Cross Mixture Ratio</text>
+  <text x="92" y="454" font-family="Arial, sans-serif" font-size="15" fill="#334155">Link shared terms via</text>
+  <text x="92" y="478" font-family="Arial, sans-serif" font-size="15" fill="#334155">N-pattern and balance</text>
+  <text x="92" y="502" font-family="Arial, sans-serif" font-size="15" fill="#334155">weighted deviations.</text>
+
+  <rect x="342" y="182" width="246" height="370" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="362" y="204" width="94" height="28" rx="14" fill="#4c1d95"/>
+  <text x="409" y="223" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 2</text>
+  <text x="362" y="264" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">15-Sec Linear</text>
+  <text x="362" y="292" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">Elimination</text>
+  <rect x="362" y="322" width="206" height="92" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="465" y="356" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">ax+by &amp; bx+ay</text>
+  <text x="465" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#4c1d95" text-anchor="middle">Add &amp; Subtract Trick</text>
+  <text x="362" y="454" font-family="Arial, sans-serif" font-size="15" fill="#334155">Exploit swapped pairs,</text>
+  <text x="362" y="478" font-family="Arial, sans-serif" font-size="15" fill="#334155">scale small factors, and</text>
+  <text x="362" y="502" font-family="Arial, sans-serif" font-size="15" fill="#334155">skip fraction clutter.</text>
+
+  <rect x="612" y="182" width="246" height="370" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+  <rect x="632" y="204" width="94" height="28" rx="14" fill="#0d9488"/>
+  <text x="679" y="223" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 3</text>
+  <text x="632" y="264" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">Identities &amp;</text>
+  <text x="632" y="292" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#4c1d95">Vieta's Roots</text>
+  <rect x="632" y="322" width="206" height="92" rx="10" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="735" y="356" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#4c1d95" text-anchor="middle">a^2 - b^2 = (a+b)(a-b)</text>
+  <text x="735" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#0f766e" text-anchor="middle">Sum -b/a | Prod c/a</text>
+  <text x="632" y="454" font-family="Arial, sans-serif" font-size="15" fill="#334155">Multiply fast mentally</text>
+  <text x="632" y="478" font-family="Arial, sans-serif" font-size="15" fill="#334155">and read quadratic root</text>
+  <text x="632" y="502" font-family="Arial, sans-serif" font-size="15" fill="#334155">combos on sight.</text>
+
+  <rect x="882" y="182" width="246" height="370" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="902" y="204" width="94" height="28" rx="14" fill="#4c1d95"/>
+  <text x="949" y="223" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 4</text>
+  <text x="902" y="264" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">Smart Plug-In</text>
+  <text x="902" y="292" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">&amp; Verification</text>
+  <rect x="902" y="322" width="206" height="92" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="1005" y="356" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Test 0, 1, 2 or 100</text>
+  <text x="1005" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#4c1d95" text-anchor="middle">Boundary &amp; Unit Audit</text>
+  <text x="902" y="454" font-family="Arial, sans-serif" font-size="15" fill="#334155">Verify variable MCQs</text>
+  <text x="902" y="478" font-family="Arial, sans-serif" font-size="15" fill="#334155">with clean numbers and</text>
+  <text x="902" y="502" font-family="Arial, sans-serif" font-size="15" fill="#334155">eliminate traps rapidly.</text>
+
+  <line x1="72" y1="584" x2="1128" y2="584" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="72" y="616" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#4c1d95">Smart Study Series: High-Speed Quantitative Shortcuts</text>
+  <text x="1128" y="616" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#0d9488" text-anchor="end">M.Saikat Academy</text>
+</svg>
