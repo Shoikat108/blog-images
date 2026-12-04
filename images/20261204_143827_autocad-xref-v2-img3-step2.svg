@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <marker id="arr3b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr3r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f0fdfa"/>
+  <rect x="24" y="24" width="1152" height="627" rx="18" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <rect x="24" y="24" width="1152" height="80" rx="18" fill="#134e4a"/>
+  <rect x="24" y="88" width="1152" height="16" fill="#134e4a"/>
+  <rect x="24" y="100" width="1152" height="6" fill="#0284c7"/>
+  <text x="60" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Step 2: Overlay vs Attachment &amp; Relative Path Routing</text>
+  <text x="60" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ccfbf1">Why team base plans require Overlay mode and portable relative paths</text>
+
+  
+  <rect x="55" y="135" width="525" height="315" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <rect x="55" y="135" width="525" height="40" rx="12" fill="#0f766e"/>
+  <text x="317" y="161" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">OVERLAY MODE (RECOMMENDED)</text>
+
+  <rect x="85" y="205" width="135" height="68" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <text x="152" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#134e4a">Arch.dwg</text>
+  <text x="152" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Overlays Struct</text>
+
+  <rect x="415" y="205" width="135" height="68" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <text x="482" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#134e4a">Struct.dwg</text>
+  <text x="482" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Overlays Arch</text>
+
+  <line x1="220" y1="228" x2="405" y2="228" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr3b)"/>
+  <line x1="415" y1="252" x2="230" y2="252" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr3b)"/>
+
+  <rect x="200" y="318" width="235" height="64" rx="10" fill="#134e4a"/>
+  <text x="317" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Master Sheet.dwg</text>
+  <text x="317" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ccfbf1">Clean 1-level links, zero loops</text>
+
+  <line x1="165" y1="273" x2="255" y2="314" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr3b)"/>
+  <line x1="470" y1="273" x2="380" y2="314" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr3b)"/>
+  <text x="317" y="422" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Result: Nested overlays ignored. Zero circular error.</text>
+
+  
+  <rect x="620" y="135" width="525" height="315" rx="14" fill="#fff1f2" stroke="#dc2626" stroke-width="2"/>
+  <rect x="620" y="135" width="525" height="40" rx="12" fill="#b91c1c"/>
+  <text x="882" y="161" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">ATTACHMENT MODE (CIRCULAR LOOP RISK)</text>
+
+  <rect x="650" y="205" width="135" height="68" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="717" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Arch.dwg</text>
+  <text x="717" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Attaches Struct</text>
+
+  <rect x="980" y="205" width="135" height="68" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="1047" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Struct.dwg</text>
+  <text x="1047" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Attaches Arch</text>
+
+  <line x1="785" y1="228" x2="970" y2="228" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr3r)"/>
+  <line x1="980" y1="252" x2="795" y2="252" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr3r)"/>
+
+  <rect x="755" y="318" width="255" height="64" rx="10" fill="#991b1b"/>
+  <text x="882" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Circular Reference Warning</text>
+  <text x="882" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#fecaca">Arch pulls Struct pulling Arch...</text>
+
+  <line x1="730" y1="273" x2="820" y2="314" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr3r)"/>
+  <line x1="1035" y1="273" x2="945" y2="314" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr3r)"/>
+  <text x="882" y="422" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Result: Duplicate geometry and slow reloads.</text>
+
+  
+  <rect x="55" y="472" width="1090" height="112" rx="12" fill="#f0fdfa" stroke="#0284c7" stroke-dasharray="6 4" stroke-width="2"/>
+  <text x="85" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#134e4a">Always Select Relative Path + Insertion at 0,0,0 (Scale 1:1)</text>
+  <rect x="85" y="522" width="500" height="44" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="102" y="549" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">GOOD: ..\01_XREF_Base\A-Base_Plan.dwg</text>
+  <rect x="615" y="522" width="500" height="44" rx="8" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="632" y="549" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#b91c1c">AVOID: C:\Users\Name\Desktop\A-Base.dwg</text>
+
+  <line x1="60" y1="608" x2="1140" y2="608" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="60" y="633" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#134e4a">Step 2: Attach XREFs Safely</text>
+  <text x="1140" y="633" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0284c7">M.Saikat Academy</text>
+</svg>
