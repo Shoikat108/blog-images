@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#1e293b"/>
+  <rect x="0" y="10" width="360" height="6" fill="#ea580c"/>
+
+  <rect x="60" y="48" width="210" height="32" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="165" y="69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ea580c">SMART STUDY FRAMEWORK</text>
+
+  <text x="60" y="128" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#1e293b">Probability, Counting &amp; Data Interpretation</text>
+  <text x="60" y="168" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#475569">Solve Quantitative Exam Problems in 4 Repeatable Steps</text>
+  <line x1="60" y1="190" x2="260" y2="190" stroke="#ea580c" stroke-width="4"/>
+
+  
+  <rect x="60" y="225" width="250" height="230" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="60" y="225" width="250" height="8" rx="4" fill="#1e293b"/>
+  <circle cx="96" cy="268" r="18" fill="#1e293b"/>
+  <text x="96" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ffffff">1</text>
+  <text x="126" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#1e293b">nPr vs nCr</text>
+  <text x="80" y="316" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ea580c">Order Matters?</text>
+  <text x="80" y="346" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Yes = nPr Arrangements</text>
+  <text x="80" y="372" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">No = nCr Committees</text>
+  <text x="80" y="398" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Slots = Multiply Rule</text>
+  <rect x="80" y="416" width="170" height="26" rx="6" fill="#e2e8f0"/>
+  <text x="165" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Run the Swap Test</text>
+
+  <rect x="335" y="225" width="250" height="230" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <rect x="335" y="225" width="250" height="8" rx="4" fill="#ea580c"/>
+  <circle cx="371" cy="268" r="18" fill="#ea580c"/>
+  <text x="371" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ffffff">2</text>
+  <text x="401" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#1e293b">At Least One</text>
+  <text x="355" y="316" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ea580c">1 - P(None)</text>
+  <text x="355" y="346" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Independent AND: x</text>
+  <text x="355" y="372" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Exclusive OR: +</text>
+  <text x="355" y="398" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Overlap OR: - P(Both)</text>
+  <rect x="355" y="416" width="185" height="26" rx="6" fill="#fed7aa"/>
+  <text x="447" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#9a3412">Skip Multi-Case Sums</text>
+
+  <rect x="610" y="225" width="250" height="230" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+  <rect x="610" y="225" width="250" height="8" rx="4" fill="#0d9488"/>
+  <circle cx="646" cy="268" r="18" fill="#0d9488"/>
+  <text x="646" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ffffff">3</text>
+  <text x="676" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#1e293b">20-Sec DI Scan</text>
+  <text x="630" y="316" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0d9488">3.6 deg = 1% Slice</text>
+  <text x="630" y="346" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Read Axis Units First</text>
+  <text x="630" y="372" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Compare Bar Slopes</text>
+  <text x="630" y="398" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Estimate Ratios Fast</text>
+  <rect x="630" y="416" width="190" height="26" rx="6" fill="#ccfbf1"/>
+  <text x="725" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#115e59">Avoid Long Division</text>
+
+  <rect x="885" y="225" width="255" height="230" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="885" y="225" width="255" height="8" rx="4" fill="#1e293b"/>
+  <circle cx="921" cy="268" r="18" fill="#1e293b"/>
+  <text x="921" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ffffff">4</text>
+  <text x="951" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#1e293b">Trap Shield</text>
+  <text x="905" y="316" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ea580c">3 Classic Traps</text>
+  <text x="905" y="346" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">With vs Without Repl.</text>
+  <text x="905" y="372" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">% Points vs % Change</text>
+  <text x="905" y="398" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Base Year Denominator</text>
+  <rect x="905" y="416" width="205" height="26" rx="6" fill="#e2e8f0"/>
+  <text x="1007" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Verify Final Bounds</text>
+
+  
+  <polygon points="315,340 330,332 330,348" fill="#ea580c" transform="rotate(180 322 340)"/>
+  <polygon points="590,340 605,332 605,348" fill="#0d9488" transform="rotate(180 597 340)"/>
+  <polygon points="865,340 880,332 880,348" fill="#1e293b" transform="rotate(180 872 340)"/>
+
+  
+  <rect x="60" y="486" width="1080" height="106" rx="12" fill="#1e293b"/>
+  <text x="100" y="528" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#ea580c">nPr = r! x nCr</text>
+  <text x="100" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#cbd5e1">Swap Test decides in 3 sec</text>
+  <line x1="410" y1="508" x2="410" y2="572" stroke="#475569" stroke-width="1.5"/>
+
+  <text x="445" y="528" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#5eead4">P(At Least 1) = 1 - P(0)</text>
+  <text x="445" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#cbd5e1">One branch instead of four</text>
+  <line x1="790" y1="508" x2="790" y2="572" stroke="#475569" stroke-width="1.5"/>
+
+  <text x="825" y="528" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#ffffff">360 deg = 100%</text>
+  <text x="825" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#cbd5e1">Every 3.6 deg equals 1% share</text>
+
+  
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="60" y="650" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">M.Saikat Academy</text>
+  <text x="1140" y="650" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Smart Study Quantitative Series</text>
+</svg>
