@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fffdf7"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#064e3b"/>
+  <rect x="48" y="38" width="164" height="30" rx="15" fill="#d97706"/>
+  <text x="130" y="58" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">STEP 4 VELOCITY</text>
+  <text x="48" y="106" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#064e3b">Track Deep-Work Hours &amp; Calibrate Weekly Velocity</text>
+  <text x="48" y="138" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" fill="#4b5563">Count completed 50-minute cycles to stay inside the 18 to 24 true deep-hour zone every week</text>
+
+  
+  <rect x="48" y="168" width="670" height="432" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+  <text x="74" y="202" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#064e3b">SAMPLE WEEKLY TALLY SHEET (TOTAL: 21.0 TRUE DEEP HOURS)</text>
+
+  
+  <rect x="108" y="264" width="582" height="58" fill="#ecfdf5"/>
+  <line x1="108" y1="264" x2="690" y2="264" stroke="#047857" stroke-dasharray="6 4" stroke-width="1.5"/>
+  <line x1="108" y1="322" x2="690" y2="322" stroke="#047857" stroke-dasharray="6 4" stroke-width="1.5"/>
+  <text x="684" y="254" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#047857" text-anchor="end">Daily Sweet Spot: 3.0 to 4.0 hrs/day</text>
+
+  <line x1="108" y1="510" x2="690" y2="510" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="96" y="268" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="end">4h</text>
+  <text x="96" y="326" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="end">3h</text>
+  <text x="96" y="388" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="end">2h</text>
+  <text x="96" y="450" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" fill="#4b5563" text-anchor="end">1h</text>
+
+  
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    
+    <rect x="128" y="293" width="52" height="217" rx="8" fill="#064e3b"/>
+    <text x="154" y="285" fill="#064e3b">3.5</text>
+    <text x="154" y="534" fill="#374151">MON</text>
+
+    
+    <rect x="210" y="324" width="52" height="186" rx="8" fill="#064e3b"/>
+    <text x="236" y="316" fill="#064e3b">3.0</text>
+    <text x="236" y="534" fill="#374151">TUE</text>
+
+    
+    <rect x="292" y="355" width="52" height="155" rx="8" fill="#047857"/>
+    <text x="318" y="347" fill="#047857">2.5</text>
+    <text x="318" y="534" fill="#374151">WED</text>
+
+    
+    <rect x="374" y="293" width="52" height="217" rx="8" fill="#064e3b"/>
+    <text x="400" y="285" fill="#064e3b">3.5</text>
+    <text x="400" y="534" fill="#374151">THU</text>
+
+    
+    <rect x="456" y="324" width="52" height="186" rx="8" fill="#064e3b"/>
+    <text x="482" y="316" fill="#064e3b">3.0</text>
+    <text x="482" y="534" fill="#374151">FRI</text>
+
+    
+    <rect x="538" y="262" width="52" height="248" rx="8" fill="#d97706"/>
+    <text x="564" y="254" fill="#b45309">4.0</text>
+    <text x="564" y="534" fill="#374151">SAT</text>
+
+    
+    <rect x="620" y="417" width="52" height="93" rx="8" fill="#a7f3d0"/>
+    <text x="646" y="409" fill="#064e3b">1.5</text>
+    <text x="646" y="534" fill="#374151">SUN</text>
+  </g>
+  <text x="399" y="574" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#4b5563" text-anchor="middle">Rule: 1 tally mark = 1 completed 50-minute uninterrupted cycle</text>
+
+  
+  <rect x="742" y="168" width="410" height="432" rx="16" fill="#ecfdf5" stroke="#064e3b" stroke-width="2"/>
+  <rect x="742" y="168" width="410" height="52" rx="16" fill="#064e3b"/>
+  <rect x="742" y="200" width="410" height="20" fill="#064e3b"/>
+  <text x="768" y="201" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">SUNDAY 15-MIN RETROSPECTIVE</text>
+
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="768" y="240" width="358" height="72" rx="10" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="786" y="268" font-size="15" font-weight="700" fill="#064e3b">1. Sum Weekly Deep Hours</text>
+    <text x="786" y="292" font-size="13" fill="#4b5563">Check score against 18 to 24 hr benchmark.</text>
+
+    <rect x="768" y="326" width="358" height="72" rx="10" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="786" y="354" font-size="15" font-weight="700" fill="#064e3b">2. Audit Failed Time Blocks</text>
+    <text x="786" y="378" font-size="13" fill="#4b5563">Spot which hours had fatigue or phone slips.</text>
+
+    <rect x="768" y="412" width="358" height="72" rx="10" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="786" y="440" font-size="15" font-weight="700" fill="#064e3b">3. Rebalance Buffer Slots</text>
+    <text x="786" y="464" font-size="13" fill="#4b5563">Shift hard topics into proven peak windows.</text>
+
+    <rect x="768" y="502" width="358" height="72" rx="12" fill="#d97706"/>
+    <text x="947" y="534" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">TARGET: 18-24 HRS / WEEK</text>
+    <text x="947" y="556" font-size="13" fill="#fffbeb" text-anchor="middle">Steady velocity beats last-minute cramming</text>
+  </g>
+
+  <line x1="48" y1="628" x2="1152" y2="628" stroke="#d1d5db" stroke-width="1"/>
+  <text x="48" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#064e3b">M.Saikat Academy</text>
+  <text x="1152" y="652" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="end">Step 4: Deep-Work Velocity Tracker</text>
+</svg>
