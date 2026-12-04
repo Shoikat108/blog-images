@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="28" y="24" width="1144" height="627" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+
+  <rect x="64" y="54" width="166" height="30" rx="15" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.5"/>
+  <text x="147" y="74" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7c3aed">STEP 2: DAILY LOOP</text>
+  <text x="250" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#24292f">The 4-Command Daily Git Commit Cycle</text>
+
+  <rect x="64" y="122" width="232" height="225" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="86" y="144" width="116" height="26" rx="13" fill="#24292f"/>
+  <text x="144" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">1. INSPECT</text>
+  <text x="86" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#24292f">git status</text>
+  <text x="86" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">Check modified scripts</text>
+  <text x="86" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">and catch untracked</text>
+  <text x="86" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">scratch files first.</text>
+  <rect x="86" y="302" width="188" height="28" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="98" y="321" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#16a34a">modified: rebar.py</text>
+
+  <line x1="296" y1="234" x2="330" y2="234" stroke="#7c3aed" stroke-width="3.5"/>
+  <polygon points="330,227 344,234 330,241" fill="#7c3aed"/>
+
+  <rect x="346" y="122" width="232" height="225" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="368" y="144" width="116" height="26" rx="13" fill="#7c3aed"/>
+  <text x="426" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">2. STAGE</text>
+  <text x="368" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#24292f">git add &lt;file&gt;</text>
+  <text x="368" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">Pick only tested files</text>
+  <text x="368" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">for the staging index</text>
+  <text x="368" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">before committing.</text>
+  <rect x="368" y="302" width="188" height="28" rx="6" fill="#ffffff" stroke="#d8b4fe"/>
+  <text x="380" y="321" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#7c3aed">staged: rebar.py</text>
+
+  <line x1="578" y1="234" x2="612" y2="234" stroke="#16a34a" stroke-width="3.5"/>
+  <polygon points="612,227 626,234 612,241" fill="#16a34a"/>
+
+  <rect x="628" y="122" width="232" height="225" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <rect x="650" y="144" width="116" height="26" rx="13" fill="#16a34a"/>
+  <text x="708" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">3. COMMIT</text>
+  <text x="650" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#24292f">git commit -m</text>
+  <text x="650" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">Write clear imperative</text>
+  <text x="650" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">notes describing what</text>
+  <text x="650" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">changed and why.</text>
+  <rect x="650" y="302" width="188" height="28" rx="6" fill="#ffffff" stroke="#86efac"/>
+  <text x="662" y="321" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#16a34a">"Add shear check"</text>
+
+  <line x1="860" y1="234" x2="894" y2="234" stroke="#24292f" stroke-width="3.5"/>
+  <polygon points="894,227 908,234 894,241" fill="#24292f"/>
+
+  <rect x="910" y="122" width="226" height="225" rx="12" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <rect x="932" y="144" width="116" height="26" rx="13" fill="#24292f"/>
+  <text x="990" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">4. AUDIT</text>
+  <text x="932" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#24292f">git log --oneline</text>
+  <text x="932" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">Review commit hashes</text>
+  <text x="932" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">and verify milestones</text>
+  <text x="932" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#57606a">before pushing.</text>
+  <rect x="932" y="302" width="182" height="28" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="944" y="321" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#24292f">c4f92a1 (HEAD)</text>
+
+  <rect x="64" y="382" width="1072" height="194" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="92" y="416" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#24292f">Local Commit History Timeline (git log --oneline)</text>
+  <line x1="120" y1="478" x2="1080" y2="478" stroke="#24292f" stroke-width="4"/>
+
+  <circle cx="190" cy="478" r="14" fill="#24292f" stroke="#ffffff" stroke-width="3"/>
+  <text x="190" y="514" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#24292f">7a10d4b</text>
+  <text x="190" y="538" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Init repo &amp; .gitignore</text>
+
+  <circle cx="465" cy="478" r="14" fill="#7c3aed" stroke="#ffffff" stroke-width="3"/>
+  <text x="465" y="514" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#7c3aed">9b21e88</text>
+  <text x="465" y="538" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Add README &amp; units guide</text>
+
+  <circle cx="745" cy="478" r="14" fill="#7c3aed" stroke="#ffffff" stroke-width="3"/>
+  <text x="745" y="514" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#7c3aed">3d88a12</text>
+  <text x="745" y="538" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Fix metric conversion bug</text>
+
+  <circle cx="1010" cy="478" r="16" fill="#16a34a" stroke="#ffffff" stroke-width="3"/>
+  <text x="1010" y="514" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#16a34a">c4f92a1 (HEAD)</text>
+  <text x="1010" y="538" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#57606a">Add ACI 318 shear check</text>
+
+  <text x="600" y="622" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#57606a">M.Saikat Academy</text>
+</svg>
