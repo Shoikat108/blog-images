@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="gridSmall2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.55" opacity="0.45"/>
+    </pattern>
+    <pattern id="gridMajor2" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#gridSmall2)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="675" fill="url(#bgGrad2)"/>
+  <rect width="1200" height="675" fill="url(#gridMajor2)"/>
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f"/>
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1"/>
+  <g font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <text x="24" y="20" fill="#94a3b8">OVERVIEW</text>
+    <rect x="104" y="5" width="114" height="22" rx="4" fill="#132544" stroke="#38bdf8" stroke-width="1"/>
+    <text x="161" y="20" text-anchor="middle" fill="#38bdf8">STEP 1: RECALL</text>
+    <text x="236" y="20" fill="#94a3b8">FSRS-CALENDAR</text>
+    <text x="358" y="20" fill="#94a3b8">INTERLEAVE</text>
+    <text x="454" y="20" fill="#94a3b8">RAG-AUDIT</text>
+    <text x="1184" y="20" text-anchor="end" fill="#64748b">ENCODING SPEC // SHEET 01</text>
+  </g>
+
+  
+  <g transform="translate(1118, 42)">
+    <circle cx="32" cy="32" r="28" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,3" opacity="0.65"/>
+    <text x="32" y="9" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#38bdf8">N</text>
+    <text x="32" y="61" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">S</text>
+    <text x="58" y="35" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">E</text>
+    <text x="6" y="35" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748b">W</text>
+    <rect x="16" y="16" width="32" height="32" rx="3" fill="#132544" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="32" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">TOP</text>
+  </g>
+
+  
+  <g transform="translate(26, 560)" font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <line x1="12" y1="36" x2="12" y2="4" stroke="#10b981" stroke-width="2"/>
+    <polygon points="12,0 8,8 16,8" fill="#10b981"/>
+    <text x="18" y="10" fill="#10b981">Y</text>
+    <line x1="12" y1="36" x2="46" y2="36" stroke="#f43f5e" stroke-width="2"/>
+    <polygon points="50,36 42,32 42,40" fill="#f43f5e"/>
+    <text x="53" y="40" fill="#f43f5e">X</text>
+    <line x1="12" y1="36" x2="-2" y2="48" stroke="#38bdf8" stroke-width="2"/>
+    <text x="-10" y="54" fill="#38bdf8">Z</text>
+    <circle cx="12" cy="36" r="2.5" fill="#facc15"/>
+  </g>
+
+  
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="29" font-weight="800" fill="#facc15" letter-spacing="0.6">STEP 1: CONVERT NOTES INTO RECALL PROMPTS</text>
+  <text x="600" y="106" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="16" font-weight="700">
+    <tspan fill="#38bdf8">ACTIVE ENCODING</tspan>
+    <tspan fill="#f8fafc">  |  Atomic Question Cards, Cloze Deletions &amp; Blank-Sheet Derivation</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="102" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">A. ATOMIC QUESTION CARD ANATOMY</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <rect x="102" y="178" width="214" height="118" rx="6" fill="#132544" stroke="#38bdf8" stroke-width="1.4"/>
+  <rect x="102" y="178" width="214" height="24" rx="6" fill="#1c355e"/>
+  <text x="209" y="194" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">CARD FRONT (CUE)</text>
+  <text x="114" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">State Carnot thermal</text>
+  <text x="114" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">efficiency &amp; temp unit:</text>
+  <text x="114" y="264" font-family="Consolas, monospace" font-size="10.5" fill="#10b981">Rule: 1 concept only</text>
+  <text x="114" y="280" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">Read time: &lt;= 8 sec</text>
+  
+  <line x1="316" y1="237" x2="332" y2="237" stroke="#facc15" stroke-width="2"/>
+  <polygon points="338,237 330,232 330,242" fill="#facc15"/>
+  
+  <rect x="338" y="178" width="214" height="118" rx="6" fill="#0d3a36" stroke="#10b981" stroke-width="1.4"/>
+  <rect x="338" y="178" width="214" height="24" rx="6" fill="#134e4a"/>
+  <text x="445" y="194" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#a7f3d0">CARD BACK (ANSWER)</text>
+  <text x="350" y="222" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#facc15">eta = 1 - (Tc / Th)</text>
+  <text x="350" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#e0f2fe">Tc, Th in Kelvin (K)</text>
+  <text x="350" y="264" font-family="Consolas, monospace" font-size="10.5" fill="#a7f3d0">Length: &lt;= 15 words</text>
+  <text x="350" y="280" font-family="Consolas, monospace" font-size="10.5" fill="#a7f3d0">Includes SI unit check</text>
+  
+  <rect x="142" y="314" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">1. ONE FACT PER ATOMIC CARD</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="626" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">B. CLOZE DELETIONS FOR EQUATIONS</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <rect x="626" y="178" width="450" height="66" rx="6" fill="#070d1f" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="640" y="200" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#94a3b8">BERNOULLI EQUATION (CTRL+SHIFT+C):</text>
+  <text x="640" y="220" font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <tspan fill="#f8fafc">P + </tspan>
+    <tspan fill="#facc15">{{c1::0.5*rho*v^2}}</tspan>
+    <tspan fill="#f8fafc"> + </tspan>
+    <tspan fill="#38bdf8">{{c2::rho*g*z}}</tspan>
+    <tspan fill="#f8fafc"> = const</tspan>
+  </text>
+  <text x="640" y="236" font-family="Consolas, monospace" font-size="10.8" fill="#10b981">Valid: {{c3::inviscid, steady, incompressible}}</text>
+  
+  <rect x="626" y="254" width="218" height="44" rx="5" fill="#0d3a36" stroke="#10b981"/>
+  <text x="638" y="272" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#a7f3d0">DO MASK:</text>
+  <text x="638" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10.8" fill="#e0f2fe">Exponents, signs, assumptions</text>
+  <rect x="858" y="254" width="218" height="44" rx="5" fill="#3b1627" stroke="#f43f5e"/>
+  <text x="870" y="272" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#fda4af">AVOID MASKING:</text>
+  <text x="870" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10.8" fill="#ffe4e6">Full paragraphs or trivial words</text>
+  
+  <rect x="666" y="314" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">2. TARGETED FORMULA CLOZE</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="102" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">C. BLANK-SHEET DERIVATION PROTOCOL</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+    <rect x="102" y="428" width="98" height="62" rx="5" fill="#132544" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="151" y="450" fill="#38bdf8">1. LAW</text>
+    <text x="151" y="468" fill="#e0f2fe" font-size="9.5">Start from</text>
+    <text x="151" y="481" fill="#e0f2fe" font-size="9.5">1st principles</text>
+    <line x1="200" y1="459" x2="214" y2="459" stroke="#38bdf8" stroke-width="1.6"/>
+    <polygon points="219,459 212,455 212,463" fill="#38bdf8"/>
+
+    <rect x="219" y="428" width="98" height="62" rx="5" fill="#132544" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="268" y="450" fill="#facc15">2. LIMITS</text>
+    <text x="268" y="468" fill="#e0f2fe" font-size="9.5">State every</text>
+    <text x="268" y="481" fill="#e0f2fe" font-size="9.5">assumption</text>
+    <line x1="317" y1="459" x2="331" y2="459" stroke="#38bdf8" stroke-width="1.6"/>
+    <polygon points="336,459 329,455 329,463" fill="#38bdf8"/>
+
+    <rect x="336" y="428" width="98" height="62" rx="5" fill="#132544" stroke="#10b981" stroke-width="1.3"/>
+    <text x="385" y="450" fill="#10b981">3. DERIVE</text>
+    <text x="385" y="468" fill="#e0f2fe" font-size="9.5">10-min solo</text>
+    <text x="385" y="481" fill="#e0f2fe" font-size="9.5">black ink</text>
+    <line x1="434" y1="459" x2="448" y2="459" stroke="#38bdf8" stroke-width="1.6"/>
+    <polygon points="453,459 446,455 446,463" fill="#38bdf8"/>
+
+    <rect x="453" y="428" width="99" height="62" rx="5" fill="#3b1627" stroke="#f43f5e" stroke-width="1.3"/>
+    <text x="502" y="450" fill="#fda4af">4. AUDIT</text>
+    <text x="502" y="468" fill="#ffe4e6" font-size="9.5">Mark gaps</text>
+    <text x="502" y="481" fill="#ffe4e6" font-size="9.5">in red pen</text>
+  </g>
+  <rect x="102" y="506" width="450" height="36" rx="5" fill="#112a46" stroke="#1e3a5f"/>
+  <text x="327" y="528" text-anchor="middle" font-family="Consolas, monospace" font-size="11.2" font-weight="700" fill="#e0f2fe">Use for: Beam Bending, Laplace Proofs, Thermo Cycles</text>
+  
+  <rect x="142" y="560" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="327" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">3. ZERO-HINT DERIVATION DRILL</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1b35" fill-opacity="0.92" stroke="#10b981" stroke-width="1.8"/>
+  <text x="626" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#facc15">D. 7-DAY RETENTION BENCHMARK</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1"/>
+  
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <text x="626" y="437" fill="#cbd5e1">Passive Re-Read</text>
+    <rect x="772" y="424" width="248" height="18" rx="3" fill="#132544"/>
+    <rect x="772" y="424" width="52" height="18" rx="3" fill="#f43f5e"/>
+    <text x="1030" y="437" fill="#fda4af">20%</text>
+
+    <text x="626" y="467" fill="#cbd5e1">Highlighting Only</text>
+    <rect x="772" y="454" width="248" height="18" rx="3" fill="#132544"/>
+    <rect x="772" y="454" width="64" height="18" rx="3" fill="#fb923c"/>
+    <text x="1030" y="467" fill="#fdba74">25%</text>
+
+    <text x="626" y="497" fill="#e0f2fe">Atomic Cloze Cards</text>
+    <rect x="772" y="484" width="248" height="18" rx="3" fill="#132544"/>
+    <rect x="772" y="484" width="204" height="18" rx="3" fill="#38bdf8"/>
+    <text x="1030" y="497" fill="#38bdf8">82%</text>
+
+    <text x="626" y="527" fill="#e0f2fe">Blank-Sheet Derive</text>
+    <rect x="772" y="514" width="248" height="18" rx="3" fill="#132544"/>
+    <rect x="772" y="514" width="226" height="18" rx="3" fill="#10b981"/>
+    <text x="1030" y="527" fill="#10b981">91%</text>
+  </g>
+  
+  <rect x="666" y="560" width="370" height="24" rx="12" fill="#38bdf8"/>
+  <text x="851" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0b132b">4. VERIFIED ACTIVE RETENTION GAIN</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f"/>
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1"/>
+  <text x="20" y="637" font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <tspan fill="#facc15">COMMAND:</tspan>
+    <tspan fill="#38bdf8">  ANKI_CLOZE (CTRL+SHIFT+C)   |   ATOMIC_SPLIT   |   IMAGE_OCCLUSION   |   BLANK_SHEET_10M</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#050a18"/>
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="600" y="666" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe" letter-spacing="0.8">M.Saikat Academy</text>
+</svg>
