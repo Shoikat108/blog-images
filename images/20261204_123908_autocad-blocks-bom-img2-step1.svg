@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111c3a" />
+      <stop offset="100%" stop-color="#0a1124" />
+    </linearGradient>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+  <rect width="1200" height="675" fill="url(#bpGrid)" />
+
+  
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f" />
+  <line x1="0" y1="32" x2="1200" y2="32" stroke="#1e3a5f" stroke-width="1" />
+  <rect x="14" y="6" width="54" height="20" rx="3" fill="#0284c7" />
+  <text x="41" y="20" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Home</text>
+  <text x="96" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Insert</text>
+  <text x="150" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Layers</text>
+  <text x="206" y="20" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Block</text>
+  <text x="1182" y="20" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" text-anchor="end">STEP1_A_DOOR_900.dwg [Layer: 0]</text>
+
+  
+  <g transform="translate(1148, 78)">
+    <circle cx="0" cy="0" r="30" fill="#070d1f" fill-opacity="0.7" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,2" />
+    <rect x="-15" y="-15" width="30" height="30" fill="#1e293b" stroke="#38bdf8" stroke-width="1.4" rx="2" />
+    <text x="0" y="4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">TOP</text>
+    <text x="0" y="-20" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">N</text>
+    <text x="0" y="27" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">S</text>
+    <text x="22" y="3" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">E</text>
+    <text x="-22" y="3" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">W</text>
+  </g>
+
+  
+  <g transform="translate(26, 588)">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#ef4444" stroke-width="2" />
+    <polygon points="36,0 30,-3.5 30,3.5" fill="#ef4444" />
+    <text x="42" y="4" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700">X</text>
+    <line x1="0" y1="0" x2="0" y2="-36" stroke="#10b981" stroke-width="2" />
+    <polygon points="0,-36 -3.5,-30 3.5,-30" fill="#10b981" />
+    <text x="-4" y="-42" fill="#10b981" font-family="Consolas, monospace" font-size="11" font-weight="700">Y</text>
+    <line x1="0" y1="0" x2="-13" y2="13" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="-22" y="22" fill="#38bdf8" font-family="Consolas, monospace" font-size="10" font-weight="700">Z</text>
+    <rect x="-3" y="-3" width="6" height="6" fill="#0b132b" stroke="#f8fafc" stroke-width="1.2" />
+  </g>
+
+  
+  <text x="600" y="76" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" text-anchor="middle" letter-spacing="0.8">STEP 1: LAYER 0 GEOMETRY &amp; PRECISION BASE POINTS</text>
+  <text x="600" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle">
+    <tspan fill="#38bdf8">BLOCK DEFINITION STANDARDS</tspan>
+    <tspan fill="#f8fafc">  |  BYLAYER INHERITANCE, HINGE ORIGIN &amp; UNIFORM SCALING</tspan>
+  </text>
+
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">1. LAYER 0 + BYLAYER INHERITANCE RULE</text>
+  <line x1="102" y1="166" x2="552" y2="166" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(102, 180)">
+    
+    <rect x="0" y="0" width="216" height="118" rx="6" fill="#070d1f" stroke="#10b981" stroke-width="1.4" />
+    <text x="108" y="20" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">CORRECT: LAYER 0</text>
+    <rect x="16" y="32" width="184" height="28" rx="4" fill="#0f2942" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="108" y="50" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" text-anchor="middle">Insert on A-DOOR &#8594; Cyan</text>
+    <rect x="16" y="70" width="184" height="28" rx="4" fill="#2b121c" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="4,2" />
+    <text x="108" y="88" fill="#fca5a5" font-family="Consolas, monospace" font-size="11" text-anchor="middle">Insert on A-DEMO &#8594; Red</text>
+
+    
+    <rect x="234" y="0" width="216" height="118" rx="6" fill="#070d1f" stroke="#ef4444" stroke-width="1.4" />
+    <text x="342" y="20" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">AVOID: HARDCODED</text>
+    <text x="342" y="48" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" text-anchor="middle">Geometry stuck on</text>
+    <text x="342" y="66" fill="#facc15" font-family="Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">Layer "Walls" / Explicit</text>
+    <text x="342" y="90" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Ignores host plot style!</text>
+  </g>
+
+  <rect x="147" y="314" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="330" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">DRAFT ON LAYER 0  |  ALL PROPERTIES BYLAYER</text>
+
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="158" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">2. LOGICAL INSERTION BASE POINT (HINGE)</text>
+  <line x1="626" y1="166" x2="1076" y2="166" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(642, 178)">
+    
+    <rect x="20" y="88" width="38" height="20" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5" />
+    <rect x="168" y="88" width="38" height="20" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5" />
+    
+    <rect x="58" y="6" width="10" height="90" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2" />
+    <path d="M 68 6 A 100 100 0 0 1 168 96" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5,3" />
+    
+    <rect x="52" y="90" width="12" height="12" fill="none" stroke="#10b981" stroke-width="2.2" />
+    <circle cx="58" cy="96" r="16" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="3,2" />
+    
+    <line x1="74" y1="96" x2="225" y2="36" stroke="#10b981" stroke-width="1.5" />
+    <rect x="225" y="16" width="206" height="44" rx="5" fill="#070d1f" stroke="#10b981" stroke-width="1.3" />
+    <text x="237" y="34" fill="#10b981" font-family="Consolas, monospace" font-size="11.5" font-weight="700">SNAP: HINGE ENDPOINT</text>
+    <text x="237" y="50" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11">Seats directly on wall jamb</text>
+    
+    <rect x="225" y="70" width="206" height="44" rx="5" fill="#070d1f" stroke="#ef4444" stroke-width="1.3" />
+    <text x="237" y="88" fill="#ef4444" font-family="Consolas, monospace" font-size="11.5" font-weight="700">NEVER LEAVE AT (0,0)</text>
+    <text x="237" y="104" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11">Avoids off-screen insertion</text>
+  </g>
+
+  <rect x="671" y="314" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="330" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">PICK POINT ON-SCREEN  |  ENDPOINT OSNAP</text>
+
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="102" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">3. BLOCK (B) DEFINITION DIALOG CHECKLIST</text>
+  <line x1="102" y1="412" x2="552" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(102, 424)" font-family="Consolas, monospace" font-size="12">
+    <rect x="0" y="0" width="450" height="122" rx="6" fill="#070d1f" stroke="#1e3a5f" stroke-width="1.2" />
+    <text x="16" y="24" fill="#94a3b8">Block Name:</text>
+    <text x="176" y="24" fill="#facc15" font-weight="700">A_DOOR_900</text>
+    <line x1="12" y1="33" x2="438" y2="33" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="52" fill="#94a3b8">Objects Action:</text>
+    <text x="176" y="52" fill="#f8fafc">Convert to block [SELECTED]</text>
+    <line x1="12" y1="61" x2="438" y2="61" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="80" fill="#94a3b8">Scale Uniformly:</text>
+    <text x="176" y="80" fill="#10b981" font-weight="700">[X] ENABLED (Prevents Distortion)</text>
+    <line x1="12" y1="89" x2="438" y2="89" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="108" fill="#94a3b8">Block Unit:</text>
+    <text x="176" y="108" fill="#38bdf8" font-weight="700">Millimeters (or Inches)</text>
+  </g>
+
+  <rect x="147" y="560" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="327" y="576" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">BLOCK (B)  |  UNIFORM SCALE &amp; CLEAN NAMING</text>
+
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="url(#panelGrad)" stroke="#10b981" stroke-width="2" />
+  <text x="626" y="404" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">4. UNITS &amp; INSUNITS ZERO-ERROR MATCHING</text>
+  <line x1="626" y1="412" x2="1076" y2="412" stroke="#1e3a5f" stroke-width="1" />
+
+  <g transform="translate(626, 424)" font-family="Consolas, monospace" font-size="11.5">
+    <rect x="0" y="0" width="450" height="122" rx="6" fill="#070d1f" stroke="#1e3a5f" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="450" height="28" rx="6" fill="#162447" />
+    <text x="16" y="19" fill="#38bdf8" font-weight="700">STANDARD</text>
+    <text x="132" y="19" fill="#38bdf8" font-weight="700">TYPE / PREC</text>
+    <text x="272" y="19" fill="#38bdf8" font-weight="700">INSERT UNIT</text>
+    <text x="378" y="19" fill="#38bdf8" font-weight="700">INSUNITS</text>
+    
+    <text x="16" y="54" fill="#10b981" font-weight="700">METRIC</text>
+    <text x="132" y="54" fill="#f8fafc">Decimal 0.00</text>
+    <text x="272" y="54" fill="#f8fafc">Millimeters</text>
+    <text x="394" y="54" fill="#facc15" font-weight="700">4</text>
+    <line x1="12" y1="68" x2="438" y2="68" stroke="#1e293b" stroke-width="1" />
+    
+    <text x="16" y="92" fill="#38bdf8" font-weight="700">IMPERIAL</text>
+    <text x="132" y="92" fill="#f8fafc">Arch 0'-0 1/16"</text>
+    <text x="272" y="92" fill="#f8fafc">Inches</text>
+    <text x="394" y="92" fill="#facc15" font-weight="700">1</text>
+    <text x="16" y="114" fill="#94a3b8" font-size="10.5">Matched Source &amp; Target INSUNITS = Exact 1:1 True-Scale Insertion</text>
+  </g>
+
+  <rect x="671" y="560" width="360" height="24" rx="12" fill="#38bdf8" />
+  <text x="851" y="576" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">UNITS  |  PREVENT 25.4x SCALING MISMATCH</text>
+
+  
+  <rect x="0" y="618" width="1200" height="30" fill="#070d1f" />
+  <line x1="0" y1="618" x2="1200" y2="618" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="18" y="637" font-family="Consolas, monospace" font-size="12.5">
+    <tspan fill="#facc15" font-weight="700">Command: </tspan>
+    <tspan fill="#38bdf8">UNITS</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">LAYER (0)</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">OVERKILL</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#10b981" font-weight="700">BLOCK (B)</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">PROPERTIES (PR)</tspan>
+    <tspan fill="#64748b"> &#8594; </tspan>
+    <tspan fill="#38bdf8">INSERT (I)</tspan>
+  </text>
+
+  
+  <rect x="0" y="648" width="1200" height="27" fill="#040814" />
+  <line x1="0" y1="648" x2="1200" y2="648" stroke="#1e3a5f" stroke-width="1" />
+  <text x="600" y="666" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">M.Saikat Academy</text>
+</svg>
