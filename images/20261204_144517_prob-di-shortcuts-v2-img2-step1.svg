@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1e293b"/>
+
+  <text x="60" y="64" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1e293b">Step 1: Permutations vs Combinations Decision Tree</text>
+  <text x="60" y="96" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Ask one question before writing any formula: Does swapping two items create a new outcome?</text>
+  <line x1="60" y1="114" x2="240" y2="114" stroke="#ea580c" stroke-width="3.5"/>
+
+  
+  <rect x="370" y="136" width="460" height="72" rx="12" fill="#1e293b"/>
+  <text x="600" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#ffffff">THE SWAP TEST: Does Order Matter?</text>
+  <text x="600" y="194" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#cbd5e1">Compare (Alice, Bob) vs (Bob, Alice)</text>
+
+  
+  <path d="M 480 208 L 480 242 L 295 242 L 295 274" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <path d="M 720 208 L 720 242 L 905 242 L 905 274" fill="none" stroke="#0d9488" stroke-width="3"/>
+
+  <rect x="235" y="228" width="120" height="28" rx="14" fill="#ea580c"/>
+  <text x="295" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ffffff">YES: ORDER</text>
+
+  <rect x="845" y="228" width="120" height="28" rx="14" fill="#0d9488"/>
+  <text x="905" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#ffffff">NO: GROUP</text>
+
+  
+  <rect x="60" y="274" width="490" height="316" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <text x="90" y="316" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#1e293b">Permutations (nPr)</text>
+  <text x="90" y="344" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ea580c">Arrangements, Codes, Ranks, Seating</text>
+
+  <rect x="90" y="362" width="430" height="50" rx="8" fill="#ffffff" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="305" y="393" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#1e293b">nPr = n! / (n - r)!</text>
+
+  <text x="90" y="442" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Slot-Filling Rule (for constraints):</text>
+  
+  <rect x="90" y="458" width="90" height="48" rx="6" fill="#1e293b"/>
+  <text x="135" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">6</text>
+  <text x="196" y="489" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#ea580c">x</text>
+  <rect x="212" y="458" width="90" height="48" rx="6" fill="#1e293b"/>
+  <text x="257" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">5</text>
+  <text x="318" y="489" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#ea580c">x</text>
+  <rect x="334" y="458" width="90" height="48" rx="6" fill="#1e293b"/>
+  <text x="379" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">4</text>
+  <text x="442" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ea580c">= 120</text>
+
+  <text x="90" y="538" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Example: 1st, 2nd, 3rd prize from 6 runners = 120 ways</text>
+  <text x="90" y="564" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#9a3412">Tip: Fill the most restricted slot first!</text>
+
+  
+  <rect x="650" y="274" width="490" height="316" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+  <text x="680" y="316" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#1e293b">Combinations (nCr)</text>
+  <text x="680" y="344" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0d9488">Committees, Teams, Handshakes, Subsets</text>
+
+  <rect x="680" y="362" width="430" height="50" rx="8" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="895" y="393" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#1e293b">nCr = nPr / r! = n! / (r!(n - r)!)</text>
+
+  <text x="680" y="442" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Divide Out Internal Repeats (r!):</text>
+  <rect x="680" y="458" width="430" height="48" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <text x="895" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0f766e">(6 x 5 x 4) / (3 x 2 x 1) = 120 / 6 = 20</text>
+
+  <text x="680" y="538" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Example: Unranked 3-person team from 6 people = 20 ways</text>
+  <text x="680" y="564" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#115e59">Check: nPr is always r! times larger than nCr</text>
+
+  
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="60" y="650" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">M.Saikat Academy</text>
+  <text x="1140" y="650" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Step 1: Counting Decision Flow</text>
+</svg>
