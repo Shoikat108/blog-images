@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#fafafa"/>
+  <rect x="36" y="28" width="1128" height="619" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="64" y="54" width="230" height="28" rx="14" fill="#ffe4e6"/>
+  <text x="179" y="73" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#be123c" text-anchor="middle" letter-spacing="1.2">PORTFOLIO WORKFLOW</text>
+  <text x="64" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#312e81">PowerPoint Technical &amp; CAD Portfolio in 4 Steps</text>
+  <text x="64" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#475569">Turn dense engineering files into crisp 16:9 studio slides and locked client PDFs</text>
+  <line x1="64" y1="180" x2="1136" y2="180" stroke="#e2e8f0" stroke-width="2"/>
+
+  
+  <rect x="64" y="206" width="248" height="370" rx="14" fill="#fafafa" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="64" y="206" width="248" height="8" rx="4" fill="#312e81"/>
+  <circle cx="96" cy="246" r="16" fill="#312e81"/>
+  <text x="96" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="122" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#312e81">16:9 Slide Master</text>
+  <rect x="84" y="276" width="208" height="118" rx="8" fill="#1e1b4b"/>
+  <rect x="96" y="288" width="184" height="94" rx="4" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="108" y="302" width="110" height="12" rx="3" fill="#ffffff"/>
+  <rect x="108" y="324" width="150" height="8" rx="3" fill="#a5b4fc"/>
+  <rect x="108" y="340" width="90" height="24" rx="4" fill="#f43f5e"/>
+  <text x="84" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e1b4b">13.333 x 7.5 in Grid</text>
+  <text x="84" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Lock 0.65 in safe guides</text>
+  <text x="84" y="472" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Dark navy divider master</text>
+  <text x="84" y="494" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Light clean content frame</text>
+  <rect x="84" y="524" width="208" height="32" rx="6" fill="#eef2ff"/>
+  <text x="188" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#312e81" text-anchor="middle">Consistent Alignment</text>
+
+  
+  <rect x="336" y="206" width="248" height="370" rx="14" fill="#fafafa" stroke="#fecdd3" stroke-width="2"/>
+  <rect x="336" y="206" width="248" height="8" rx="4" fill="#f43f5e"/>
+  <circle cx="368" cy="246" r="16" fill="#f43f5e"/>
+  <text x="368" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="394" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#312e81">CAD Vector Export</text>
+  <rect x="356" y="276" width="208" height="118" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="374" y="294" width="172" height="82" fill="none" stroke="#312e81" stroke-width="2"/>
+  <line x1="374" y1="335" x2="546" y2="335" stroke="#312e81" stroke-width="1.5"/>
+  <line x1="450" y1="294" x2="450" y2="376" stroke="#312e81" stroke-width="1.5"/>
+  <circle cx="500" cy="316" r="14" fill="none" stroke="#f43f5e" stroke-width="2"/>
+  <text x="356" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e1b4b">300 DPI PNG / SVG</text>
+  <text x="356" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Remove CAD gridlines</text>
+  <text x="356" y="472" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Tight white-space crop</text>
+  <text x="356" y="494" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Clean transparent edges</text>
+  <rect x="356" y="524" width="208" height="32" rx="6" fill="#fff1f2"/>
+  <text x="460" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#be123c" text-anchor="middle">Razor-Sharp Linework</text>
+
+  
+  <rect x="608" y="206" width="248" height="370" rx="14" fill="#fafafa" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="608" y="206" width="248" height="8" rx="4" fill="#312e81"/>
+  <circle cx="640" cy="246" r="16" fill="#312e81"/>
+  <text x="640" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="666" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#312e81">1-Idea Hierarchy</text>
+  <rect x="628" y="276" width="208" height="118" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="640" y="288" width="160" height="12" rx="3" fill="#312e81"/>
+  <rect x="640" y="310" width="84" height="70" rx="6" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="682" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#f43f5e" text-anchor="middle">-18%</text>
+  <text x="682" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#312e81" text-anchor="middle">STEEL MASS</text>
+  <rect x="734" y="310" width="88" height="70" rx="6" fill="#fafafa" stroke="#cbd5e1"/>
+  <rect x="744" y="324" width="68" height="8" rx="2" fill="#94a3b8"/>
+  <rect x="744" y="340" width="54" height="8" rx="2" fill="#94a3b8"/>
+  <rect x="744" y="356" width="60" height="8" rx="2" fill="#94a3b8"/>
+  <text x="628" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e1b4b">Max 45 Words / Slide</text>
+  <text x="628" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Bold action headline</text>
+  <text x="628" y="472" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Callout metric boxes</text>
+  <text x="628" y="494" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">18pt+ sans-serif type</text>
+  <rect x="628" y="524" width="208" height="32" rx="6" fill="#eef2ff"/>
+  <text x="732" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#312e81" text-anchor="middle">3-Second Clarity</text>
+
+  
+  <rect x="880" y="206" width="256" height="370" rx="14" fill="#fafafa" stroke="#fecdd3" stroke-width="2"/>
+  <rect x="880" y="206" width="256" height="8" rx="4" fill="#f43f5e"/>
+  <circle cx="912" cy="246" r="16" fill="#f43f5e"/>
+  <text x="912" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="938" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#312e81">Preflight &amp; PDF</text>
+  <rect x="900" y="276" width="216" height="118" rx="8" fill="#312e81"/>
+  <rect x="920" y="294" width="176" height="24" rx="4" fill="#4338ca"/>
+  <text x="932" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">[OK] Compress 220 ppi</text>
+  <rect x="920" y="324" width="176" height="24" rx="4" fill="#4338ca"/>
+  <text x="932" y="341" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">[OK] Embed All Fonts</text>
+  <rect x="920" y="354" width="176" height="24" rx="4" fill="#f43f5e"/>
+  <text x="932" y="371" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">[OK] Export Client PDF</text>
+  <text x="900" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e1b4b">Zero Layout Drift</text>
+  <text x="900" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Compact email-safe size</text>
+  <text x="900" y="472" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Locked typography</text>
+  <text x="900" y="494" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Tested PPTX backup copy</text>
+  <rect x="900" y="524" width="216" height="32" rx="6" fill="#fff1f2"/>
+  <text x="1008" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#be123c" text-anchor="middle">Client-Ready Delivery</text>
+
+  
+  <text x="64" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b">16:9 Studio Standard: Clean Slides, Clear Engineering</text>
+  <text x="1136" y="622" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#312e81" text-anchor="end">M.Saikat Academy</text>
+</svg>
