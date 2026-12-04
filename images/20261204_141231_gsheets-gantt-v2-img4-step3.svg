@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <rect x="44" y="36" width="1112" height="576" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="74" y="64" width="128" height="30" rx="15" fill="#0f9d58"/>
+  <text x="138" y="84" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">STEP 3 KPI VIEW</text>
+  <text x="218" y="86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#0f172a">SPARKLINE Bars, COUNTIF Status &amp; Weighted Progress</text>
+
+  <rect x="74" y="120" width="520" height="236" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="98" y="152" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#0a7a43">IN-CELL SPARKLINE BAR CHART</text>
+  <rect x="98" y="168" width="472" height="36" rx="8" fill="#0f172a"/>
+  <text x="334" y="191" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#6ee7b7">=SPARKLINE(I5, {"charttype","bar";"max",1;"color1","#0f9d58"})</text>
+
+  <text x="98" y="236" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a">1.1 Spec Sign-off (100%)</text>
+  <rect x="292" y="222" width="260" height="18" rx="9" fill="#dcfce7"/>
+  <rect x="292" y="222" width="260" height="18" rx="9" fill="#0f9d58"/>
+
+  <text x="98" y="278" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a">2.1 Core API (80%)</text>
+  <rect x="292" y="264" width="260" height="18" rx="9" fill="#e2e8f0"/>
+  <rect x="292" y="264" width="208" height="18" rx="9" fill="#0f9d58"/>
+
+  <text x="98" y="320" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a">2.2 QA Suite (35%)</text>
+  <rect x="292" y="306" width="260" height="18" rx="9" fill="#fee2e2"/>
+  <rect x="292" y="306" width="91" height="18" rx="9" fill="#dc2626"/>
+
+  <rect x="616" y="120" width="510" height="236" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="640" y="152" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#0a7a43">COUNTIF STATUS SUMMARY CARDS</text>
+  <rect x="640" y="168" width="462" height="36" rx="8" fill="#ffffff" stroke="#bbf7d0"/>
+  <text x="871" y="191" text-anchor="middle" font-family="Consolas,monospace" font-size="13" fill="#0f172a">=COUNTIF($H$5:$H$40, "Done")</text>
+
+  <rect x="640" y="222" width="142" height="112" rx="10" fill="#ffffff" stroke="#86efac"/>
+  <text x="711" y="252" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#0a7a43">DONE</text>
+  <text x="711" y="298" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#0f9d58">9</text>
+
+  <rect x="800" y="222" width="142" height="112" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="871" y="252" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#475569">IN PROGRESS</text>
+  <text x="871" y="298" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#0f172a">5</text>
+
+  <rect x="960" y="222" width="142" height="112" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="1031" y="252" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#b91c1c">DELAYED</text>
+  <text x="1031" y="298" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" fill="#dc2626">2</text>
+
+  <rect x="74" y="382" width="1052" height="198" rx="12" fill="#0f172a"/>
+  <text x="102" y="418" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#6ee7b7">WHY WEIGHTED % COMPLETE BEATS SIMPLE AVERAGE</text>
+  <rect x="102" y="434" width="560" height="42" rx="8" fill="#1e293b"/>
+  <text x="382" y="460" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#ffffff">=SUMPRODUCT($F$5:$F$40, $I$5:$I$40)/SUM($F$5:$F$40)</text>
+  <text x="102" y="508" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#cbd5e1">Simple AVERAGE treats a 1-day review equal to a 10-day sprint.</text>
+  <text x="102" y="534" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#cbd5e1">SUMPRODUCT weights every percentage by actual Duration Days (Col F).</text>
+
+  <rect x="700" y="414" width="190" height="136" rx="10" fill="#1e293b"/>
+  <text x="795" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94a3b8">SIMPLE AVERAGE</text>
+  <text x="795" y="496" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="32" font-weight="800" fill="#f59e0b">71.7%</text>
+  <text x="795" y="528" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#94a3b8">Overstates progress</text>
+
+  <rect x="910" y="414" width="190" height="136" rx="10" fill="#0f9d58"/>
+  <text x="1005" y="446" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#dcfce7">WEIGHTED KPI</text>
+  <text x="1005" y="496" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="32" font-weight="800" fill="#ffffff">66.4%</text>
+  <text x="1005" y="528" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" fill="#dcfce7">True effort accuracy</text>
+
+  <text x="600" y="648" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#64748b">M.Saikat Academy</text>
+</svg>
