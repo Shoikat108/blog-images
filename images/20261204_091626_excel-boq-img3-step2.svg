@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b132b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.45"/></pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgGrad)"/><rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="32" fill="#070d1f"/>
+  <text x="48" y="20" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Home</text>
+  <text x="112" y="20" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Formulas</text>
+  <g transform="translate(1132, 92)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.45"/>
+    <rect x="-17" y="-17" width="34" height="34" rx="4" fill="#1c2541" stroke="#94a3b8" stroke-width="1.4"/>
+    <text x="0" y="4" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">TOP</text>
+  </g>
+  <text x="580" y="76" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle">STEP 2: CIVIL QUANTITY TAKEOFF FORMULAS</text>
+  <text x="580" y="106" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle">Concrete Volume, <tspan fill="#f8fafc">Brickwork, Rebar Weight (D2/162.2) &amp; Deductions</tspan></text>
+  
+  <rect x="82" y="132" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="327" y="162" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">1. CONCRETE &amp; CEMENT BAGS</text>
+  <g transform="translate(110, 184)">
+    <rect x="0" y="0" width="434" height="98" rx="6" fill="#0b132b" stroke="#38bdf8"/>
+    <text x="16" y="28" fill="#facc15" font-family="Consolas, monospace" font-size="13.5" font-weight="700">Dry Vol = Wet Vol * 1.54 (1:2:4 Mix)</text>
+    <text x="16" y="54" fill="#10b981" font-family="Consolas, monospace" font-size="13.5" font-weight="700">=ROUNDUP((E2*1.54/7)*28.8, 0)</text>
+    <text x="16" y="80" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">1 m3 Cement = 28.8 Bags (50 kg each)</text>
+  </g>
+  <rect x="217" y="330" width="220" height="30" rx="5" fill="#38bdf8"/><text x="327" y="350" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">ROUNDUP (CEMENT)</text>
+  
+  <rect x="606" y="132" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="851" y="162" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">2. BRICKWORK &amp; MORTAR DEDUCTION</text>
+  <g transform="translate(634, 184)">
+    <rect x="0" y="0" width="434" height="98" rx="6" fill="#0b132b" stroke="#10b981"/>
+    <text x="16" y="28" fill="#facc15" font-family="Consolas, monospace" font-size="13.5" font-weight="700">Net Wall = Gross - Doors - Windows</text>
+    <text x="16" y="54" fill="#38bdf8" font-family="Consolas, monospace" font-size="13.5" font-weight="700">=ROUND(NetVol * 500, 0)  [Bricks/m3]</text>
+    <text x="16" y="80" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">Deduct openings &gt; 0.10 m2 per ISO standard</text>
+  </g>
+  <rect x="731" y="330" width="240" height="30" rx="5" fill="#38bdf8"/><text x="851" y="350" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">NET VOLUME CHECK</text>
+  
+  <rect x="82" y="378" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="327" y="408" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">3. REBAR STEEL WEIGHT FORMULA</text>
+  <g transform="translate(110, 428)">
+    <rect x="0" y="0" width="434" height="98" rx="6" fill="#0b132b" stroke="#facc15"/>
+    <text x="16" y="28" fill="#facc15" font-family="Consolas, monospace" font-size="14" font-weight="700">Unit Weight (kg/m) = (D^2) / 162.2</text>
+    <text x="16" y="54" fill="#10b981" font-family="Consolas, monospace" font-size="13.5" font-weight="700">=ROUND(((Dia^2)/162.2)*CutLen*Bars, 2)</text>
+    <text x="16" y="80" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">12mm = 0.89 kg/m | 16mm = 1.58 kg/m</text>
+  </g>
+  <rect x="212" y="576" width="230" height="30" rx="5" fill="#38bdf8"/><text x="327" y="596" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">D2 / 162.2 STEEL</text>
+  
+  <rect x="606" y="378" width="490" height="218" rx="8" fill="#0d1832" stroke="#10b981" stroke-width="2"/>
+  <text x="851" y="408" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="800" text-anchor="middle">4. IFERROR &amp; CAD CSV IMPORT</text>
+  <g transform="translate(634, 428)">
+    <rect x="0" y="0" width="434" height="98" rx="6" fill="#0b132b" stroke="#38bdf8"/>
+    <text x="16" y="28" fill="#38bdf8" font-family="Consolas, monospace" font-size="13.5" font-weight="700">=IFERROR(ROUND(Formula, 2), 0)</text>
+    <text x="16" y="54" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">• Paste AutoCAD DATAEXTRACTION CSV lengths</text>
+    <text x="16" y="78" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="13">• Prevents #DIV/0! or #VALUE! breaking totals</text>
+  </g>
+  <rect x="736" y="576" width="230" height="30" rx="5" fill="#38bdf8"/><text x="851" y="596" fill="#0b132b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">IFERROR GUARD</text>
+  <rect x="0" y="618" width="1200" height="30" fill="#090f22"/>
+  <text x="16" y="638" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">Command: 'ROUND' ... 'ROUNDUP' ... 'IFERROR' ... 'DATAEXTRACTION'</text>
+  <rect x="0" y="648" width="1200" height="27" fill="#050914"/>
+  <text x="600" y="666" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">M.Saikat Academy</text>
+</svg>
