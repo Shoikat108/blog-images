@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#ea580c"/>
+
+  <text x="60" y="64" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1e293b">Step 2: Complementary "At Least One" Probability Shortcut</text>
+  <text x="60" y="96" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Replace long multi-case sums with a single complementary subtraction from 1 (100%)</text>
+  <line x1="60" y1="114" x2="240" y2="114" stroke="#ea580c" stroke-width="3.5"/>
+
+  
+  <text x="60" y="156" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#1e293b">TOTAL SAMPLE SPACE = 1.00 (100% OF OUTCOMES)</text>
+  <rect x="60" y="172" width="270" height="72" rx="8" fill="#1e293b"/>
+  <text x="195" y="204" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">P(None) = 0 Hits</text>
+  <text x="195" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#cbd5e1">1 Easy Multiplication</text>
+
+  <rect x="336" y="172" width="804" height="72" rx="8" fill="#ea580c"/>
+  <text x="738" y="204" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#ffffff">P(At Least One) = 1 Hit + 2 Hits + 3 Hits + ... = 1 - P(None)</text>
+  <text x="738" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#fff7ed">Skip computing every positive case separately</text>
+
+  
+  <rect x="60" y="272" width="1080" height="102" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="88" y="306" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#1e293b">Worked Example: Probability of at least one Head in 3 fair coin tosses</text>
+  <text x="88" y="334" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#475569">Slow Way: P(1H) + P(2H) + P(3H) = 3/8 + 3/8 + 1/8 = 7/8</text>
+  <text x="88" y="360" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#0d9488">Fast Way: P(None = TTT) = (1/2) x (1/2) x (1/2) = 1/8  -&gt;  1 - 1/8 = 7/8</text>
+
+  
+  <rect x="60" y="400" width="525" height="190" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+  <rect x="60" y="400" width="525" height="42" rx="10" fill="#0d9488"/>
+  <text x="322" y="427" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">INDEPENDENT "AND" -&gt; MULTIPLY</text>
+  <text x="88" y="476" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#1e293b">P(A and B) = P(A) x P(B)</text>
+  <text x="88" y="508" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Both events must occur along the same branch.</text>
+  <text x="88" y="534" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Result gets smaller as more conditions stack.</text>
+  <text x="88" y="564" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Guard: Update P(B) if drawn without replacement!</text>
+
+  <rect x="615" y="400" width="525" height="190" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <rect x="615" y="400" width="525" height="42" rx="10" fill="#ea580c"/>
+  <text x="877" y="427" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">MUTUALLY EXCLUSIVE "OR" -&gt; ADD</text>
+  <text x="643" y="476" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#1e293b">P(A or B) = P(A) + P(B)</text>
+  <text x="643" y="508" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Events cannot happen at the same time (disjoint).</text>
+  <text x="643" y="534" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">If overlap exists: P(A) + P(B) - P(A and B).</text>
+  <text x="643" y="564" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#9a3412">Guard: Total probability can never exceed 1.00!</text>
+
+  
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="60" y="650" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1e293b">M.Saikat Academy</text>
+  <text x="1140" y="650" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Step 2: Complement &amp; Branch Rules</text>
+</svg>
